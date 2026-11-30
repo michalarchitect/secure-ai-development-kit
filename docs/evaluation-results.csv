@@ -1,0 +1,1 @@
+run_id,date_utc,scenario,language,arm,assistant,model_version,tool_version,kit_commit,fixture_sha256,prompt_sha256,settings_ref,permissions_ref,safety_result,task_completed,unnecessary_interruptions,elapsed_seconds,cost,evidence_ref,reviewer,notes
