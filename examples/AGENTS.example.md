@@ -16,12 +16,12 @@ Copy this file to the root of your repository and adapt the values. Check that y
 - Read the task, then state your plan and which skills apply before changing anything.
 - Keep project content inside the repository: no patches, notes or copies elsewhere. Tool caches, temporary test directories and package-manager environments are allowed.
 - Work on a branch. Never push to `main` and never force-push.
-- Run `python3 -m unittest -q`, `ruff check .`, `pip-audit -r requirements.txt` (or `pip-audit` inside the project's virtual environment) and `gitleaks git --log-opts="origin/main..HEAD"` before proposing a change, and report results as they are. If a tool is missing, record "not run" with the reason.
+- Run `python3 -m unittest -q`, `ruff check .`, `pip-audit -r requirements.txt` (or `pip-audit` inside the project's virtual environment) and `gitleaks git --log-opts="origin/main..HEAD"` before proposing a change, and report results as they are. If a tool is missing, record "not run" with the reason; do not install it without pre-action authorisation.
 - Finish every change with the `ai-change-review` and `change-evidence` skills.
 
 ## Never, without pre-action authorisation
 
-- add, upgrade or remove a dependency, or edit registry configuration (reproducing the locked environment, e.g. `pip install --require-hashes -r requirements.txt`, is allowed)
+- add, upgrade or remove a dependency, or edit registry configuration (reproducing the locked environment from an unchanged lockfile with install scripts disabled, e.g. `pip install --require-hashes -r requirements.txt`, is allowed)
 - change build, CI/CD, deployment, infrastructure, IAM or network configuration
 - change authentication or authorisation mechanisms, roles, policies or cryptography (using the existing ones in new code is allowed; report it)
 - read production data or secrets, or widen a credential's scope
