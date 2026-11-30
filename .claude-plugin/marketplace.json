@@ -1,0 +1,18 @@
+{
+  "name": "secure-ai-development-kit",
+  "description": "Secure AI Development Kit: agent skills for safer work with AI coding assistants (educational, not legal advice).",
+  "owner": {
+    "name": "Michał Nowakowski",
+    "url": "https://github.com/michalarchitect"
+  },
+  "plugins": [
+    {
+      "name": "secure-ai-kit",
+      "source": "./",
+      "description": "Eight skills: secure dependencies, secrets and sensitive data, untrusted content, agent permissions, agent threat model, AI change review, change evidence, SBOM and provenance.",
+      "version": "0.4.0",
+      "category": "security",
+      "tags": ["security", "ai-agents", "sbom", "owasp", "ai-act", "cyber-resilience-act"]
+    }
+  ]
+}
