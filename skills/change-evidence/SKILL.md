@@ -21,7 +21,7 @@ An evidence record written by an assistant **documents** checks and decisions. I
 
 ## Procedure
 
-1. Copy `evidence-template.md`.
+1. Copy [evidence-template.md](evidence-template.md).
 2. Fill in the identification section: task reference, assistant or agent and model used, level of autonomy (developer-led assistance / agent-led development / goal-managed autonomous development, as described in ENISA section 2.2.2), human operator.
 3. Summarise what was requested and what was changed. List files. Flag any out-of-scope edit.
 4. List security-relevant areas touched (authentication, authorisation, cryptography, personal data, dependencies, CI/CD, infrastructure, agent configuration) or "none".
