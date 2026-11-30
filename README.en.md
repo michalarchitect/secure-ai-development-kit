@@ -4,7 +4,7 @@
 
 [Polski](README.md) · [Start here](docs/start-here.md#english) · [Glossary](docs/glossary.md)
 
-**Status: v0.3.1, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
+**Status: v0.4.0, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
 
 > **Educational material, not legal advice.** The kit is not legal advice or a legal opinion, creates no client relationship and does not replace a lawyer's assessment of a specific case. [Full disclaimers](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -37,6 +37,19 @@ Open materials for teams that build software with AI assistants and agents:
 - Non-technical readers: the labs need no programming.
 
 The kit is not designed to assess whether an organisation meets legal requirements; that needs case-specific analysis.
+
+## Install in Claude Code (plugin)
+
+In a Claude Code session:
+
+```text
+/plugin marketplace add michalarchitect/secure-ai-development-kit
+/plugin install secure-ai-kit@secure-ai-development-kit
+```
+
+Choose the scope (user, project or local) in the panel that opens. From a terminal: `claude plugin marketplace add michalarchitect/secure-ai-development-kit`, then `claude plugin install secure-ai-kit@secure-ai-development-kit --scope project`.
+
+Skills are available as `/secure-ai-kit:<name>`, for example `/secure-ai-kit:ai-change-review`. The plugin installs the skills only. Copy `AGENTS.md` into your project separately and add a `CLAUDE.md` containing `@AGENTS.md` ([setup guide](docs/tool-compatibility.md#english)). Try the kit in a disposable copy before using it in a company repository.
 
 ## Choose your path
 

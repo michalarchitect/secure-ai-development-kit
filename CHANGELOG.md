@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 — 2026-11-30 — Claude Code plugin and citation
+
+Added
+- `.claude-plugin/marketplace.json` and `.claude-plugin/plugin.json`: the repository is a Claude Code plugin marketplace with one plugin, `secure-ai-kit` (the eight skills); install with `/plugin marketplace add michalarchitect/secure-ai-development-kit` and `/plugin install secure-ai-kit@secure-ai-development-kit`
+- `CITATION.cff` (validated against CFF 1.2.0)
+- Installation instructions in `README.md`, `README.en.md` and `docs/tool-compatibility.md`
+
+Changed
+- Skills link their templates with Markdown links, so Claude Code can load them with the skill
+- Release checklist: bump the plugin and citation versions
+
 ## 0.3.1 — 2026-11-30 — first public release
 
 Added
