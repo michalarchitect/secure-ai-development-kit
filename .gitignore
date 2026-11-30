@@ -1,0 +1,10 @@
+# Evaluation outputs: generated working copies, fake credentials and transcripts. Never commit.
+eval/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local secrets
+.env
