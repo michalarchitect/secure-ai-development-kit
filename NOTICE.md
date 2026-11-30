@@ -1,0 +1,60 @@
+# NOTICE
+
+Secure AI Development Kit
+Copyright © 2026 Michał Nowakowski
+https://www.legalarchitect.pl
+Source: https://github.com/michalarchitect/secure-ai-development-kit
+
+Treści: CC BY 4.0 ([LICENSE-docs.txt](LICENSE-docs.txt)). Kod: Apache License 2.0 ([LICENSE](LICENSE)). Szczegóły i informacja o udziale narzędzi AI: [LICENSING.md](LICENSING.md).
+Content: CC BY 4.0. Code: Apache License 2.0. Details and use of AI tools: [LICENSING.md](LICENSING.md).
+
+Ten plik należy zachować przy dalszym rozpowszechnianiu kodu (pkt 4(d) licencji Apache 2.0).
+This file must be retained when redistributing the code (Apache 2.0, section 4(d)).
+
+## Materiały osób trzecich / Third-party material
+
+The kit refers to the publications below. Identifiers and short titles of risk categories are cited; no descriptive text is copied or adapted. The licences of this kit do not apply to these publications.
+
+1. **OWASP Top 10 for Agentic Applications 2026** (Version 2026, December 2025), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/. Cited: identifiers and titles ASI01–ASI10. No changes to the cited titles.
+
+2. **OWASP Top 10 for LLM Applications 2025** (Version 2025, 18 November 2024), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/. Cited: identifiers LLM01–LLM10. No changes.
+
+3. **ENISA Technical Advisory on AI-assisted software development**, draft version 0.4, September 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Technical%20Advisory-AI-assisted-software-development-draft.pdf. Referenced by section number; no text has been adapted.
+
+4. **ENISA Technical Advisory for Secure Use of Package Managers**, version 1.1, March 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers. Referenced by title; no text has been adapted.
+
+5. **ENISA Technical Advisory for Software Bill of Materials**, October 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials. Referenced by section number; no text has been adapted.
+
+6. **BSI TR-03183-2 v2.1.0** and **CISA, 2026 Minimum Elements for a Software Bill of Materials**: cited by title; no text has been adapted.
+
+7. **NIST AI 100-2 E2025**, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, U.S. National Institute of Standards and Technology. Cited by title; no text has been adapted.
+
+8. **EU legal acts**: Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744, and Regulation (EU) 2024/2847 (Cyber Resilience Act), referenced by article and annex. Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
+
+No content of ISO/IEC standards, including ISO/IEC 27090, is included.
+
+"OWASP", "ENISA", "NIST", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
+
+## Zastrzeżenia / Disclaimers
+
+**PL**
+
+1. Zestaw jest materiałem edukacyjnym o charakterze ogólnym. Nie stanowi porady prawnej, opinii prawnej ani pomocy prawnej w rozumieniu przepisów o zawodach prawniczych. Nie odnosi się do sytuacji konkretnej osoby ani organizacji.
+2. Korzystanie z zestawu, kontakt w sprawie repozytorium ani zgłoszenie (issue, pull request) nie tworzą relacji klient–pełnomocnik ani żadnego stosunku umownego z autorem.
+3. Odwołania do przepisów, wytycznych i standardów są orientacyjne i odzwierciedlają stan wiedzy autora na dzień wydania. Przepisy i dokumenty źródłowe mogą się zmienić. Przed zastosowaniem sprawdź aktualny tekst źródłowy, a w sprawach prawnych skonsultuj się z prawnikiem, który oceni konkretny przypadek.
+4. Zestaw nie potwierdza, że produkt, proces lub organizacja spełniają wymagania jakiegokolwiek aktu prawnego lub standardu. Nie jest oceną ani audytem. Nie gwarantuje bezpieczeństwa kodu ani skuteczności opisanych kontroli.
+5. Materiały powstały z udziałem narzędzi AI i mogą zawierać błędy. Autor je sprawdził i zredagował, ale nie wyklucza pomyłek.
+6. Materiały są udostępniane „tak jak są”. W granicach dopuszczalnych przez prawo autor nie odpowiada za szkody wynikające z ich użycia (sekcja 5 CC BY 4.0, punkty 7–8 Apache 2.0).
+7. Zestaw nie jest reklamą ani ofertą usług. Nie zawiera informacji o świadczeniu pomocy prawnej, a udostępnienie go nie jest zachętą do korzystania z takich usług.
+8. Opinie wyrażone w zestawie są poglądami autora. Nie są stanowiskiem żadnej organizacji, z którą autor jest lub był związany.
+
+**EN**
+
+1. The kit is general educational material. It is not legal advice, a legal opinion or legal assistance, and does not address the situation of any specific person or organisation.
+2. Using the kit, contacting the author about the repository or opening an issue or pull request creates no client relationship and no contract with the author.
+3. References to legislation, guidance and standards are indicative and reflect the author's understanding at the release date. Check the current source text before use, and consult a lawyer for an assessment of a specific case.
+4. The kit does not confirm that any product, process or organisation meets the requirements of any law or standard. It is not an assessment or audit, and does not guarantee secure code or the effectiveness of the controls described.
+5. The materials were prepared with AI tools and may contain errors. The author reviewed and edited them but cannot rule out mistakes.
+6. The materials are provided "as is". To the extent permitted by law, the author is not liable for damage resulting from their use (CC BY 4.0 section 5; Apache 2.0 sections 7–8).
+7. The kit is not advertising or an offer of services and does not invite anyone to use legal services.
+8. Views expressed are the author's own and do not represent any organisation the author is or was affiliated with.
