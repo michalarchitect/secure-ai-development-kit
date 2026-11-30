@@ -78,7 +78,7 @@ Przykład: AI dodaje wyświetlanie tytułu dokumentu. Test sprawdza też, czy in
 
 ## Dla zespołu i społeczności
 
-[Granice zabezpieczeń](docs/control-boundaries.md) · [Kto zatwierdza](docs/approval-matrix.md) · [Plan pilotażu](docs/pilot-and-roadmap.md) · [Materiały edukacyjne](docs/awareness.md) · [Jak pomóc](CONTRIBUTING.md)
+[Granice zabezpieczeń](docs/control-boundaries.md) · [Kto zatwierdza](docs/approval-matrix.md) · [Plan pilotażu](docs/pilot-and-roadmap.md) · [Materiały edukacyjne](docs/awareness.md) · [Przegląd bezpieczeństwa](docs/security-review.md) · [Jak pomóc](CONTRIBUTING.md)
 
 Źródła i mapowanie: [SOURCES.md](SOURCES.md), [NOTICE.md](NOTICE.md), [mapa zaleceń](docs/mapping.md), [AI Act](docs/ai-act-mapping.md). Odwołania do dokumentów nie oznaczają, że zestaw spełnia ich wymagania, ani że ich wydawcy go poparli.
 

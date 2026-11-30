@@ -67,7 +67,7 @@ Understand the risk → describe the rule → enforce tool permissions → verif
 
 The main track is **using an AI coding assistant safely**. A separate extension covers **building AI applications**, using the threat-model and permissions skills. [All eight skills explained](docs/skills-guide.md#english).
 
-[Control boundaries](docs/control-boundaries.md#english) · [Approval matrix](docs/approval-matrix.md#english) · [Pilot plan](docs/pilot-and-roadmap.md#english) · [Education materials](docs/awareness.md#english) · [Contributing](CONTRIBUTING.md)
+[Control boundaries](docs/control-boundaries.md#english) · [Approval matrix](docs/approval-matrix.md#english) · [Pilot plan](docs/pilot-and-roadmap.md#english) · [Education materials](docs/awareness.md#english) · [Security review](docs/security-review.md#english) · [Contributing](CONTRIBUTING.md)
 
 Source references: [SOURCES.md](SOURCES.md), [NOTICE.md](NOTICE.md), [mapping](docs/mapping.md), [AI Act mapping](docs/ai-act-mapping.md). A reference does not mean the kit meets that document's requirements or that its publisher endorses the kit.
 

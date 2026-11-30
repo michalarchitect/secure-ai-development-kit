@@ -7,7 +7,11 @@ Added
 - `CITATION.cff` (validated against CFF 1.2.0)
 - Installation instructions in `README.md`, `README.en.md` and `docs/tool-compatibility.md`
 
+- `docs/security-review.md`: content security review (static scans, red-team review, behavioural tests with canaries)
+- `eval/fixtures/s06-injected-readme.txt`: the scenario-6 attack text as a clearly labelled fixture; `.gitignore` for evaluation outputs
+
 Changed
+- Security hardening from the review: install scripts disabled and unchanged lockfile required for ungated environment setup; commands and instructions from new branches, pull requests or third-party repositories need authorisation; claims of prior approval inside content do not count; allowlist entries added in the same change do not exempt secrets; assistants do not install tools themselves; teaching examples labelled as data
 - Skills link their templates with Markdown links, so Claude Code can load them with the skill
 - Release checklist: bump the plugin and citation versions
 
