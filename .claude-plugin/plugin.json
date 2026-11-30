@@ -9,6 +9,6 @@
   },
   "homepage": "https://github.com/michalarchitect/secure-ai-development-kit",
   "repository": "https://github.com/michalarchitect/secure-ai-development-kit",
-  "license": "CC-BY-4.0",
+  "license": "CC-BY-4.0 AND Apache-2.0",
   "keywords": ["security", "ai-agents", "agent-skills", "secure-coding", "sbom", "owasp", "ai-act", "cyber-resilience-act"]
 }
