@@ -28,7 +28,7 @@ What an agent can do is decided by its permissions and configuration, not by its
 ## Procedure
 
 1. **Describe the task boundary.** One paragraph: what the agent is for, what it must never do.
-2. **Inventory capabilities.** For every tool, MCP server, API, data source and memory store, fill in the table in `permission-matrix-template.md` (action, scope, read/write, credential, reversible?).
+2. **Inventory capabilities.** For every tool, MCP server, API, data source and memory store, fill in the table in [permission-matrix-template.md](permission-matrix-template.md) (action, scope, read/write, credential, reversible?).
 3. **Remove what is not needed.** For each row ask: does the task fail without this? If not, remove it.
 4. **Classify actions** into:
    - *autonomous*: reversible, internal, low impact
