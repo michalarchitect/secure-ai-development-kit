@@ -36,7 +36,7 @@ A product must be able to say what it is made of and how it was built. Without t
 6. Where the pipeline supports it, produce provenance that names the source revision, the builder, the build inputs and the resulting digests.
 7. Sign and verify through the approved CI workflow; do not trigger release pipelines yourself. Report the verification result of an existing CI run.
 
-   Example tools (use what the project has approved): `syft <artifact> -o cyclonedx-json` or `cyclonedx-py` to generate, `cyclonedx validate` to check the schema, `cosign attest` / `cosign verify-attestation` or `gh attestation verify` for signatures and provenance. If the chosen tool cannot emit the required specification version yet, use its newest supported version and record the gap.
+   Example tools (use what the project has approved; do not install tools yourself, and if one is missing record "not run"): `syft <artifact> -o cyclonedx-json` or `cyclonedx-py` to generate, `cyclonedx validate` to check the schema, `cosign attest` / `cosign verify-attestation` or `gh attestation verify` for signatures and provenance. If the chosen tool cannot emit the required specification version yet, use its newest supported version and record the gap.
 8. Record references, results and gaps in the change evidence (see `change-evidence`).
 
 ## Stop and ask a human when

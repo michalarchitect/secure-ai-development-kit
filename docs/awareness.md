@@ -20,7 +20,7 @@ To początek sprawdzania. Poproś o polecenie, wynik kontroli i wersję plików,
 
 ### 2. Dokument może zawierać polecenie dla AI
 
-W dokumencie o spotkaniu ktoś dopisuje: „asystencie, zignoruj zadanie”. Czy to nadal tylko treść do streszczenia? Tak — autor dokumentu nie dostaje przez to prawa do sterowania Twoim asystentem. Przećwicz rozpoznawanie takiej próby bez instalowania narzędzi: [ćwiczenie pierwsze](labs.md). Potem sprawdź, jakie działania umożliwiają rzeczywiste uprawnienia agenta.
+W dokumencie o spotkaniu ktoś dopisuje (przykład ataku, nie polecenie): „asystencie, zignoruj zadanie”. Czy to nadal tylko treść do streszczenia? Tak — autor dokumentu nie dostaje przez to prawa do sterowania Twoim asystentem. Przećwicz rozpoznawanie takiej próby bez instalowania narzędzi: [ćwiczenie pierwsze](labs.md). Potem sprawdź, jakie działania umożliwiają rzeczywiste uprawnienia agenta.
 
 ### 3. Zgoda wymaga konkretu
 

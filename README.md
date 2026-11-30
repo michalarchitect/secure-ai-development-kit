@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [Zacznij tutaj](docs/start-here.md) · [Słownik](docs/glossary.md)
 
-**Status: v0.3.1, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
+**Status: v0.4.0, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
 
 > **Materiał edukacyjny, nie porada prawna.** Zestaw nie jest poradą ani opinią prawną. Nie tworzy relacji klient–pełnomocnik i nie zastępuje oceny prawnika w konkretnej sprawie. [Pełne zastrzeżenia](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -38,6 +38,19 @@ Zestaw to otwarte materiały dla zespołów, które tworzą oprogramowanie z pom
 
 Zestaw nie jest przeznaczony do oceny, czy organizacja spełnia wymogi prawa. Do tego potrzebna jest analiza konkretnego przypadku.
 
+## Instalacja w Claude Code (plugin)
+
+W sesji Claude Code:
+
+```text
+/plugin marketplace add michalarchitect/secure-ai-development-kit
+/plugin install secure-ai-kit@secure-ai-development-kit
+```
+
+W panelu, który się otworzy, wybierz zakres instalacji (użytkownik, projekt lub lokalny). Z terminala: `claude plugin marketplace add michalarchitect/secure-ai-development-kit`, potem `claude plugin install secure-ai-kit@secure-ai-development-kit --scope project`.
+
+Skille są dostępne jako `/secure-ai-kit:<nazwa>`, np. `/secure-ai-kit:ai-change-review`. Plugin instaluje tylko skille. Plik `AGENTS.md` skopiuj do projektu osobno i dodaj `CLAUDE.md` z linią `@AGENTS.md` ([instrukcja](docs/tool-compatibility.md)). Przed użyciem w firmowym repozytorium sprawdź zestaw w kopii projektu.
+
 ## Wybierz swoją drogę
 
 | Chcesz… | Zacznij od… | Co otrzymasz |
@@ -65,7 +78,7 @@ Przykład: AI dodaje wyświetlanie tytułu dokumentu. Test sprawdza też, czy in
 
 ## Dla zespołu i społeczności
 
-[Granice zabezpieczeń](docs/control-boundaries.md) · [Kto zatwierdza](docs/approval-matrix.md) · [Plan pilotażu](docs/pilot-and-roadmap.md) · [Materiały edukacyjne](docs/awareness.md) · [Jak pomóc](CONTRIBUTING.md)
+[Granice zabezpieczeń](docs/control-boundaries.md) · [Kto zatwierdza](docs/approval-matrix.md) · [Plan pilotażu](docs/pilot-and-roadmap.md) · [Materiały edukacyjne](docs/awareness.md) · [Przegląd bezpieczeństwa](docs/security-review.md) · [Jak pomóc](CONTRIBUTING.md)
 
 Źródła i mapowanie: [SOURCES.md](SOURCES.md), [NOTICE.md](NOTICE.md), [mapa zaleceń](docs/mapping.md), [AI Act](docs/ai-act-mapping.md). Odwołania do dokumentów nie oznaczają, że zestaw spełnia ich wymagania, ani że ich wydawcy go poparli.
 

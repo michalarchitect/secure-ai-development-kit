@@ -24,7 +24,7 @@ A threat model drafted by an assistant is a **draft for a human security reviewe
 2. **Assets.** Training and fine-tuning data, prompts and system instructions, model weights, embeddings and vector stores, agent memory, tool credentials, logs, outputs that drive decisions.
 3. **Data flow.** Draw or list flows with trust boundaries. Mark every point where untrusted content enters (apply `untrusted-content`).
 4. **Capabilities.** For agents, attach the permission matrix (apply `agent-permissions`).
-5. **Threats.** Go through each family in `threat-model-template.md` and record whether it applies, the attack path, and the impact on confidentiality, integrity, availability and, where relevant, people. The public anchor of each family is given in brackets.
+5. **Threats.** Go through each family in [threat-model-template.md](threat-model-template.md) and record whether it applies, the attack path, and the impact on confidentiality, integrity, availability and, where relevant, people. The public anchor of each family is given in brackets.
    - goal manipulation and instruction injection, direct and indirect [OWASP ASI01; LLM01]
    - tool misuse and unsafe execution [OWASP ASI02, ASI05; LLM05, LLM06]
    - identity abuse and privilege escalation [OWASP ASI03; LLM06]

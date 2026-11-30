@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use or adapt this kit, please cite it as below. Content is licensed under CC BY 4.0 and code under Apache 2.0; see LICENSING.md."
+type: software
+title: "Secure AI Development Kit"
+abstract: >-
+  Open, bilingual (Polish/English) educational materials for teams that build
+  software with AI coding assistants and agents: an AGENTS.md security
+  baseline, eight agent skills, templates, no-code labs, a code example with
+  tests and an evaluation method. References to ENISA, OWASP, the AI Act and
+  the Cyber Resilience Act are indicative. Educational material, not legal
+  advice.
+authors:
+  - given-names: "Michał"
+    family-names: "Nowakowski"
+    website: "https://www.legalarchitect.pl"
+version: "0.4.0"
+date-released: "2026-11-30"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/michalarchitect/secure-ai-development-kit"
+url: "https://github.com/michalarchitect/secure-ai-development-kit"
+keywords:
+  - AI security
+  - AI coding assistants
+  - agent skills
+  - AGENTS.md
+  - secure software development
+  - SBOM
+  - OWASP Agentic
+  - AI Act
+  - Cyber Resilience Act

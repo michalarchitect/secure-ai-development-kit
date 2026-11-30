@@ -9,6 +9,7 @@
 | Przegląd spójności całego zestawu / whole-kit consistency review | Wykonany przez agenta AI; 30 uwag naniesionych / done by an AI agent; 30 findings applied |
 | Skaner sekretów / secret scanner | Lokalnie niedostępny; w repozytorium publicznym włączony secret scanning GitHub z push protection / not available locally; GitHub secret scanning with push protection enabled on the public repository |
 | Ponowny pilotaż z agentem po zmianie reguł / repeat agent pilot after rule changes | Nie wykonano / not run |
+| Przegląd bezpieczeństwa treści 0.4.0 / content security review 0.4.0 | [Wynik / result](security-review.md) |
 
 ## Zapis historyczny wersji 0.2.0 / Historical record for 0.2.0
 
