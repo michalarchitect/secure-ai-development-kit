@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.1 — 2026-12-01 — SBOM example tested in action
+
+Added
+- `examples/sbom/enrich_sbom.py` (standard library only): fills SBOM fields that generators leave empty, from pip metadata and downloaded packages (creators, declared licences, SHA-512 of packages and of the artifact, source and download URLs, BSI properties, dependency graph); gaps go to `sbom-known-unknowns.txt`, nothing is guessed
+- `examples/sbom/syft.yaml`: keeps `.github/` and working directories out of the product SBOM
+- Live demo repository: https://github.com/michalarchitect/secure-ai-kit-sbom-demo
+
+Changed
+- `examples/sbom/sbom-release.yml`: hash-pinned package download, enrichment step, product licence and package URL, known-unknowns stored with the evidence
+- `examples/sbom/README.md`: usage steps and test results (BSI TR-03183-2 required fields scored by sbomqs: 2.9/10 with Syft alone, 9.7/10 with this version; attestation verified independently with `sigstore`)
+
 ## 0.5.0 — 2026-12-01 — SBOM and the Cyber Resilience Act
 
 Added

@@ -4,7 +4,7 @@
 
 [Polski](README.md) · [Start here](docs/start-here.md#english) · [Glossary](docs/glossary.md)
 
-**Status: v0.5.0, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
+**Status: v0.5.1, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
 
 > **Educational material, not legal advice.** The kit is not legal advice or a legal opinion, creates no client relationship and does not replace a lawyer's assessment of a specific case. [Full disclaimers](NOTICE.md#zastrzeżenia--disclaimers).
 

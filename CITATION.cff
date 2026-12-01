@@ -13,7 +13,7 @@ authors:
   - given-names: "Michał"
     family-names: "Nowakowski"
     website: "https://www.legalarchitect.pl"
-version: "0.5.0"
+version: "0.5.1"
 date-released: "2026-12-01"
 license:
   - CC-BY-4.0

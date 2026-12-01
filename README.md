@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [Zacznij tutaj](docs/start-here.md) · [Słownik](docs/glossary.md)
 
-**Status: v0.5.0, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
+**Status: v0.5.1, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
 
 > **Materiał edukacyjny, nie porada prawna.** Zestaw nie jest poradą ani opinią prawną. Nie tworzy relacji klient–pełnomocnik i nie zastępuje oceny prawnika w konkretnej sprawie. [Pełne zastrzeżenia](NOTICE.md#zastrzeżenia--disclaimers).
 
