@@ -1,5 +1,7 @@
-# Example GitHub Actions workflow: SBOM lifecycle for a release.
-# Copy to .github/workflows/ in YOUR project and adapt the "Build" step.
+# Example GitHub Actions workflow: SBOM lifecycle for a release (Python project).
+# Copy to .github/workflows/ in YOUR project, copy syft.yaml to the repository root and
+# enrich_sbom.py to scripts/, then adapt the "Build" step. For other ecosystems replace the
+# two Python-specific steps (collect package data, enrich) with your generator's options.
 # It is an example only and does not run in this repository.
 #
 # Phases follow the ENISA Technical Advisory for Software Bill of Materials
@@ -32,6 +34,7 @@ jobs:
     env:
       ARTIFACT: dist/app.tar.gz
       SBOM: sbom.cdx.json
+      PRODUCT_LICENSE: Apache-2.0  # replace with your product's SPDX licence identifier or expression
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -46,13 +49,36 @@ jobs:
               -czf "$ARTIFACT" --exclude=dist --exclude=.git .
 
       # 2. Generate (ENISA 2.2.1: generation from build inputs, not by hand).
+      #    syft.yaml excludes .github/ so CI actions are not listed as product components.
       - name: Generate SBOM (Syft, CycloneDX JSON)
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: .
+          config: syft.yaml
           format: cyclonedx-json
           output-file: ${{ env.SBOM }}
           upload-artifact: false
+
+      # 2a. Collect package data from the locked requirements (hashes required, wheels only).
+      - name: Collect package data (pip)
+        run: |
+          python3 -m venv .sbom/venv
+          .sbom/venv/bin/pip download -q --require-hashes --only-binary=:all: --no-deps -d .sbom/wheels -r requirements.txt
+          .sbom/venv/bin/pip install -q --dry-run --ignore-installed --require-hashes --only-binary=:all: --report .sbom/pip-report.json -r requirements.txt
+
+      # 2b. Fill required fields from that data: creators, licences, SHA-512, source and download
+      #     URLs, BSI properties, dependency graph. Gaps go to sbom-known-unknowns.txt (ENISA 4.1.2).
+      - name: Enrich SBOM with required fields
+        run: |
+          python3 -I scripts/enrich_sbom.py --sbom "$SBOM" --pip-report .sbom/pip-report.json \
+            --wheels .sbom/wheels --requirements requirements.txt \
+            --author-name "${{ github.repository_owner }}" \
+            --author-url "${{ github.server_url }}/${{ github.repository }}" \
+            --component-name "${{ github.event.repository.name }}" --component-version "${{ github.ref_name }}" \
+            --component-license "$PRODUCT_LICENSE" \
+            --component-purl "pkg:github/${{ github.repository }}@${{ github.sha }}" \
+            --artifact "$ARTIFACT"
+          cat sbom-known-unknowns.txt
 
       # 3. Validate against the CycloneDX schema (ENISA 2.2.2, 4.1.2 "validation checkpoints").
       - name: Validate SBOM schema (CycloneDX CLI)
@@ -104,4 +130,5 @@ jobs:
             sbom-bsi-report.txt
             sbom-score.txt
             artifact.sha256
+            sbom-known-unknowns.txt
           retention-days: 90
