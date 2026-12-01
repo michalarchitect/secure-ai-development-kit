@@ -1,5 +1,14 @@
 # Weryfikacja / Validation record
 
+## Kontrole wersji 0.5.1 / Checks for 0.5.1 (2026-12-01)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Workflow `examples/sbom/` w GitHub Actions (repo demo) / workflow run on GitHub Actions (demo repository) | 3 przebiegi, wszystkie kroki zakończone powodzeniem / 3 runs, all steps succeeded |
+| Wymagane pola BSI TR-03183-2 (sbomqs) / BSI required fields | 2,9 → 6,4 → 9,7 / 10 |
+| Atestacja SBOM, niezależna weryfikacja (`sigstore verify github`) / attestation, independent verification | OK; zły skrót i obce repozytorium odrzucone / wrong digest and other repository rejected |
+| Schemat wzbogaconego SBOM (cyclonedx-python-lib, tryb ścisły, CycloneDX 1.7) / enriched SBOM schema | bez błędów / no errors |
+
 ## Kontrole wersji 0.5.0 / Checks for 0.5.0 (2026-12-01)
 
 | Kontrola / Check | Wynik / Result |

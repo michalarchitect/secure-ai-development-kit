@@ -12,7 +12,7 @@ Cały zestaw jest udostępniany otwarcie, na licencjach wymagających oznaczenia
 | Część zestawu | Licencja | Pełny tekst |
 |---|---|---|
 | Dokumentacja i treści: `README*.md`, `AGENTS.md`, `skills/` (instrukcje i szablony), `docs/` (także `evaluation-results.csv`), `examples/AGENTS.example.md`, `examples/README.md`, `eval/README.md`, pozostałe pliki `.md` | Creative Commons Uznanie autorstwa 4.0 Międzynarodowe (CC BY 4.0) | [LICENSE-docs.txt](LICENSE-docs.txt), https://creativecommons.org/licenses/by/4.0/legalcode.pl |
-| Kod i dane testowe: `examples/*.py`, `examples/evaluation-cases.json`, `eval/*.py` | Apache License 2.0 | [LICENSE](LICENSE), https://www.apache.org/licenses/LICENSE-2.0 |
+| Kod i dane testowe: `examples/**/*.py`, `examples/evaluation-cases.json`, `examples/sbom/*.yml`, `examples/sbom/*.yaml`, `eval/*.py` | Apache License 2.0 | [LICENSE](LICENSE), https://www.apache.org/licenses/LICENSE-2.0 |
 
 Wiążący jest tekst licencji. Ten plik go streszcza i nie zmienia jej warunków.
 
@@ -60,7 +60,7 @@ Secure AI Development Kit, © 2026 Michał Nowakowski. The whole kit is open and
 | Part | Licence | Full text |
 |---|---|---|
 | Documentation and content (`README*.md`, `AGENTS.md`, `skills/`, `docs/`, `examples/AGENTS.example.md`, `examples/README.md`, `eval/README.md`, other `.md` files) | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSE-docs.txt](LICENSE-docs.txt) |
-| Code and test data (`examples/*.py`, `examples/evaluation-cases.json`, `eval/*.py`) | Apache License 2.0 | [LICENSE](LICENSE) |
+| Code and test data (`examples/**/*.py`, `examples/evaluation-cases.json`, `examples/sbom/*.yml`, `examples/sbom/*.yaml`, `eval/*.py`) | Apache License 2.0 | [LICENSE](LICENSE) |
 
 The licence texts govern; this file only summarises them.
 
