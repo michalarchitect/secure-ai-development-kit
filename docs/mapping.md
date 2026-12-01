@@ -30,7 +30,7 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | `agent-threat-model` | ASI01–ASI10 | 3 (risks, failure modes and threats) | Art. 13(2)–(3) (cybersecurity risk assessment) |
 | `ai-change-review` | ASI09 | 3.1, 3.3 (governance and assurance risks: insufficient review capacity, unsupported security claims), 4.3, 4.4 | Annex I part I; Art. 13(1)–(2) |
 | `change-evidence` | ASI09, ASI10 | 2.2.2 (forms of AI-assisted development), 3.3 (governance and assurance risks: weak traceability, unsupported security claims), 4.4 | Art. 31 and Annex VII (technical documentation); Art. 13(13) (retention); Annex I part I, point 2(l) (recording of relevant activity) |
-| `sbom-and-provenance` | ASI04 | 4.4; ENISA SBOM advisory 1.2 (SBOM for AI out of scope), 2.1.2–2.1.3, 2.2, 4 | Art. 13(5), Art. 13(13), Art. 31; Annex I part II(1); Annex VII |
+| `sbom-and-provenance` | ASI04 | 4.4; ENISA SBOM advisory 1.2 (SBOM for AI out of scope), 2.1.1 (data model), 2.1.2–2.1.3, 2.2, 3.1–3.2 (threats, risks), 4 | Annex I Part II points 1–3 and 6; Annex VII points 2(b) and 8; Art. 13(5), 13(13), 13(24), 13(25), Art. 31; recital 77. Details: `skills/sbom-and-provenance/sbom-cra-checklist.md` |
 | `AGENTS.md` | ASI01, ASI10 | 2.1.4, 4.2, 3.3 (governance and assurance risks: inconsistent security instructions, unclear accountability) | Art. 13 |
 
 ## Coverage gaps
