@@ -1,6 +1,6 @@
 # Sources and how they are used
 
-This kit is original work. It refers to the documents below by title, identifier and section number. It does not reproduce or adapt their text.
+This kit is original work. It refers to the documents below by title, identifier and section number. It does not reproduce their text; the only adaptations are of ENISA's SBOM advisory (CC BY 4.0), described in its entry below.
 
 ## Mapped sources
 
@@ -29,7 +29,7 @@ This kit is original work. It refers to the documents below by title, identifier
 
 - Publisher: European Union Agency for Cybersecurity (ENISA), October 2026 (final version)
 - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/, unless otherwise noted in the document. References must name ENISA as the source.
-- Use here: referenced by section number in `skills/sbom-and-provenance`. No text is copied or adapted. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials
+- Use here: referenced by section number in `skills/sbom-and-provenance`; Tables 1, 3, 5, 6 and 7 and sections 2.2.1–2.2.3 and 4.1 adapted (shortened, translated, extended with CRA references) in `skills/sbom-and-provenance/sbom-cra-checklist.md`, the threat-model template (section 5a) and `examples/sbom/`, as CC BY 4.0 allows with attribution and indication of changes. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials
 
 ### OWASP Top 10 for LLM Applications 2025
 

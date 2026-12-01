@@ -44,7 +44,7 @@ Skutki dla licencji:
 
 ## Materiały osób trzecich
 
-Zestaw odsyła do publikacji OWASP i ENISA oraz do aktów prawnych UE. Przytacza identyfikatory i krótkie tytuły kategorii ryzyka. Nie kopiuje ani nie opracowuje opisów z tych publikacji. Licencje tych publikacji i wymagane oznaczenia opisują [NOTICE.md](NOTICE.md) i [SOURCES.md](SOURCES.md). Licencje tego zestawu nie obejmują materiałów osób trzecich. Zestaw nie zawiera treści norm ISO/IEC.
+Zestaw odsyła do publikacji OWASP i ENISA oraz do aktów prawnych UE. Przytacza identyfikatory i krótkie tytuły kategorii ryzyka. Nie kopiuje ani nie opracowuje opisów z publikacji OWASP. Wybrane tabele i opisy z poradnika ENISA o SBOM (licencja CC BY 4.0) zostały zaadaptowane, ze wskazaniem źródła i zmian w [NOTICE.md](NOTICE.md). Licencje tych publikacji i wymagane oznaczenia opisują [NOTICE.md](NOTICE.md) i [SOURCES.md](SOURCES.md). Licencje tego zestawu nie obejmują materiałów osób trzecich. Zestaw nie zawiera treści norm ISO/IEC.
 
 ## Prawa autora i wyłączenie odpowiedzialności
 
@@ -68,6 +68,6 @@ The licence texts govern; this file only summarises them.
 
 **Use of AI tools:** the author prepared the materials with large language model tools: Claude models (Anthropic) and OpenAI tools (Codex for version 0.2.0, GPT-6.2 for selected first drafts), as recorded in the [changelog](CHANGELOG.md). Exception: the [contract and policy templates](docs/ai-contract-and-policy-templates.md) were generated entirely by Claude Fable 5.2, were not edited by the author and are provided as educational material only, as marked in the file. The author defined the scope, structure and approach, and selected, arranged, reviewed and edited the content. The licences apply to the extent the author holds rights. No exclusive rights are claimed in unprotected elements, such as passages without creative human contribution, ideas, facts, names, identifiers and legal references. The attribution request covers the kit as a whole, including its selection and arrangement. Verify the content before use.
 
-**Third-party material:** OWASP and ENISA publications and EU legal acts are referenced. Identifiers and short titles of risk categories are cited, and no descriptive text is copied or adapted. See [NOTICE.md](NOTICE.md) and [SOURCES.md](SOURCES.md). No ISO/IEC content is included.
+**Third-party material:** OWASP and ENISA publications and EU legal acts are referenced. Identifiers and short titles of risk categories are cited; no OWASP text is copied or adapted. Selected tables and descriptions from ENISA's SBOM advisory (CC BY 4.0) are adapted, with source and changes stated in NOTICE.md. See [NOTICE.md](NOTICE.md) and [SOURCES.md](SOURCES.md). No ISO/IEC content is included.
 
 **Author's rights and disclaimer:** the author's moral rights remain. No endorsement may be implied. The materials are provided "as is", without warranties and, to the extent permitted by law, without liability. They are educational, not legal advice or a legal opinion, and create no client relationship.
