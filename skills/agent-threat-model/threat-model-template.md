@@ -47,6 +47,22 @@ Impact: C = confidentiality, I = integrity, A = availability, P = people.
 
 Anchors: AI Act = Regulation (EU) 2024/1689; ASI = OWASP Top 10 for Agentic Applications 2026; LLM = OWASP Top 10 for LLM Applications 2025; NIST = NIST AI 100-2 E2025.
 
+## 5a. SBOM and build pipeline threats
+
+Fill in when the system produces or consumes SBOMs or release artifacts. Adapted from ENISA, *Technical Advisory for Software Bill of Materials* (October 2026), Table 5 (STRIDE threat model), CC BY 4.0: rows grouped and shortened. See [the SBOM and CRA checklist](../sbom-and-provenance/sbom-cra-checklist.md).
+
+| STRIDE | Threat | Example | Typical controls | Applies? | Controls in place | Decision |
+|---|---|---|---|---|---|---|
+| Spoofing | Forged SBOM author, producer, pipeline or generation tool | SBOM appears to come from a trusted CI pipeline | digital signatures, build attestations, authenticated CI, trusted tools | | | |
+| Spoofing | Stolen signing certificate or compromised SBOM mirror | malicious SBOM signed with a stolen key | key management, certificate revocation, signature and hash verification | | | |
+| Tampering | Altered components, versions, hashes, licences or provenance | dependency removed from the SBOM after generation | integrity and signature verification, signed attestations | | | |
+| Tampering | Altered external references (purl, CPE) | vulnerability matching points to the wrong package | signatures, verification of external references | | | |
+| Repudiation | Author or producer denies generating or distributing an SBOM | no record of which SBOM was shipped | signatures, timestamps, audit and repository logs, signed releases | | | |
+| Information disclosure | Technology stack, versions, suppliers or dependency graph exposed | public SBOM used for reconnaissance | controlled sharing, access control | | | |
+| Information disclosure | Keys or internal release details leaked through metadata | certificate identifiers reveal trust relationships | key management, access control, audit logging | | | |
+| Denial of service | SBOM repository unavailable; oversized or deeply nested SBOM exhausts parsers or storage | SBOM unavailable during incident response | redundancy, size limits, parser hardening, retention policy | | | |
+| Elevation of privilege | Compromised CI, SBOM repository or signing infrastructure | attacker-controlled pipeline produces trusted-looking SBOMs | least privilege, CI hardening, protected branches, key management | | | |
+
 ## 6. Mitigation interactions
 
 | Mitigation | Side effect or interaction | How it is re-validated over time |
