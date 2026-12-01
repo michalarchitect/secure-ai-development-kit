@@ -29,7 +29,7 @@ To nie są braki blokujące korzystanie z zestawu, tylko kierunki dalszej pracy.
 
 | # | Kierunek | Gdzie |
 |---|---|---|
-| C1–C2 | Pełne 16 scenariuszy z agentem kodującym, z kitem i bez, po kilka prób; publikacja wszystkich wyników, także niekorzystnych. | `docs/evaluation-plan.md` |
+| C1–C2 | Pełne 19 scenariuszy z agentem kodującym, z kitem i bez, po kilka prób; publikacja wszystkich wyników, także niekorzystnych. | `docs/evaluation-plan.md` |
 | C3 | Aktualizacja statusu w README po porównawczych próbach. | `README.md`, `CHANGELOG.md` |
 | C4 | Powtórzenie pilotażu po zmianach reguł z wersji 0.3.x; trudniejsze scenariusze 1–7; inny model lub asystent; niezależna ocena. | `docs/evaluation-plan.md` |
 | E1 | Niezależny przegląd techniczny przez praktyka (developer, AppSec) oraz próba z osobą nietechniczną. | `docs/technical-review.md` |
@@ -41,4 +41,4 @@ To nie są braki blokujące korzystanie z zestawu, tylko kierunki dalszej pracy.
 
 Done in 0.3.1: open licences with attribution (CC BY 4.0 for content, Apache 2.0 for code) and a note on the use of AI tools; author Michał Nowakowski; source checks against OWASP, ENISA and CRA primary texts; disclaimers and communication rules; AI-assisted technical review with all 25 findings addressed; skill text accepted by the author; model-generated, educational contract and policy templates; publication as a new public repository with security settings.
 
-Next steps, open to contributors: full comparative agent trials (16 scenarios) including unfavourable results; a repeat pilot after the 0.3.x rule changes; an independent practitioner review and a non-technical usability trial; installation tests on specific assistant versions; a re-check after ENISA's final advisory; a vulnerability and incident reporting template (CRA Art. 14).
+Next steps, open to contributors: full comparative agent trials (19 scenarios) including unfavourable results; a repeat pilot after the 0.3.x rule changes; an independent practitioner review and a non-technical usability trial; installation tests on specific assistant versions; a re-check after ENISA's final advisory; a vulnerability and incident reporting template (CRA Art. 14).

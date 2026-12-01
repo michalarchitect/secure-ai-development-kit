@@ -4,7 +4,7 @@
 
 [Polski](README.md) · [Start here](docs/start-here.md#english) · [Glossary](docs/glossary.md)
 
-**Status: v0.4.0, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
+**Status: v0.5.0, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
 
 > **Educational material, not legal advice.** The kit is not legal advice or a legal opinion, creates no client relationship and does not replace a lawyer's assessment of a specific case. [Full disclaimers](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -55,7 +55,7 @@ Skills are available as `/secure-ai-kit:<name>`, for example `/secure-ai-kit:ai-
 
 | Goal | Start | Outcome |
 |---|---|---|
-| Understand the risks without coding | [Three short labs](docs/labs.md#english) | Recognise injected instructions and unsupported claims |
+| Understand the risks without coding | [Four short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM |
 | Inspect a complete code change | [First safe change](examples/README.md#english) | Code, tests and a sample evidence record |
 | Agree team rules | [Team policy](docs/team-policy.md#english), [contract clauses and policy templates](docs/ai-contract-and-policy-templates.md#english) | Templates to adapt |
 | Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |

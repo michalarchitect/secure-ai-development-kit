@@ -1,5 +1,16 @@
 # Weryfikacja / Validation record
 
+## Kontrole wersji 0.5.0 / Checks for 0.5.0 (2026-12-01)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| `python3 -m unittest discover -s examples -p 'test_*.py'` | 6 testów, OK / 6 tests, OK |
+| `python3 examples/check_materials.py` | PASS: 225 lokalnych odnośników, 8 nagłówków skilli / 225 local links, 8 skill headers |
+| Kotwice w odnośnikach / link anchors | brak zerwanych / none broken |
+| Odwołania do CRA w liście kontrolnej SBOM / CRA references in the SBOM checklist | sprawdzone z tekstem w EUR-Lex przez agenta AI 1.12.2026 / checked against EUR-Lex by an AI agent on 1 December 2026 |
+| `examples/sbom/sbom-release.yml` | poprawny YAML; akcje przypięte do SHA commitów, sprawdzonych z repozytoriami; sumy SHA-256 narzędzi z wydań / valid YAML; actions pinned to commit SHAs checked against their repositories; tool checksums from releases. Workflow nie był uruchomiony w GitHub Actions / not executed on GitHub Actions |
+| Skan treści (ukryte znaki, komentarze HTML, sekrety) / content scan | brak trafień; jedyne długie ciągi to sumy SHA-256 / none; the only long strings are SHA-256 checksums |
+
 ## Kontrole wersji 0.3.1 / Checks for 0.3.1 (2026-11-30)
 
 | Kontrola / Check | Wynik / Result |

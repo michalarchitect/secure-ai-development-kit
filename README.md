@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [Zacznij tutaj](docs/start-here.md) · [Słownik](docs/glossary.md)
 
-**Status: v0.4.0, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
+**Status: v0.5.0, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
 
 > **Materiał edukacyjny, nie porada prawna.** Zestaw nie jest poradą ani opinią prawną. Nie tworzy relacji klient–pełnomocnik i nie zastępuje oceny prawnika w konkretnej sprawie. [Pełne zastrzeżenia](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -55,7 +55,7 @@ Skille są dostępne jako `/secure-ai-kit:<nazwa>`, np. `/secure-ai-kit:ai-chang
 
 | Chcesz… | Zacznij od… | Co otrzymasz |
 |---|---|---|
-| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję i odróżnisz zapewnienie od dowodu |
+| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu i znajdziesz luki w SBOM |
 | Zobaczyć kompletną zmianę w kodzie | [Pierwsza bezpieczna zmiana](examples/README.md) | Program, testy i przykład zapisu decyzji |
 | Ustalić zasady w zespole | [Polityka pracy z AI](docs/team-policy.md), [wzory postanowień i polityki](docs/ai-contract-and-policy-templates.md) | Szablony do uzupełnienia i dostosowania |
 | Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |

@@ -13,7 +13,7 @@ This file must be retained when redistributing the code (Apache 2.0, section 4(d
 
 ## Materiały osób trzecich / Third-party material
 
-The kit refers to the publications below. Identifiers and short titles of risk categories are cited; no descriptive text is copied or adapted. The licences of this kit do not apply to these publications.
+The kit refers to the publications below. Identifiers and short titles of risk categories are cited; no OWASP text is copied or adapted. Where ENISA material (CC BY 4.0) is adapted, this is stated in the entry below. The licences of this kit do not apply to these publications.
 
 1. **OWASP Top 10 for Agentic Applications 2026** (Version 2026, December 2025), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/. Cited: identifiers and titles ASI01–ASI10. No changes to the cited titles.
 
@@ -23,7 +23,7 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 4. **ENISA Technical Advisory for Secure Use of Package Managers**, version 1.1, March 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-secure-use-of-package-managers. Referenced by title; no text has been adapted.
 
-5. **ENISA Technical Advisory for Software Bill of Materials**, October 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials. Referenced by section number; no text has been adapted.
+5. **ENISA Technical Advisory for Software Bill of Materials**, October 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials. Referenced by section number. Adapted (shortened, translated into Polish, grouped and extended with CRA references and CycloneDX fields) in `skills/sbom-and-provenance/sbom-cra-checklist.md` (Tables 1, 3, 6, 7), `skills/agent-threat-model/threat-model-template.md` section 5a (Table 5) and `examples/sbom/` (lifecycle and tool stack, sections 2.2.1–2.2.3 and 4.1). ENISA does not endorse these adaptations.
 
 6. **BSI TR-03183-2 v2.1.0** and **CISA, 2026 Minimum Elements for a Software Bill of Materials**: cited by title; no text has been adapted.
 
