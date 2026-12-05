@@ -105,7 +105,8 @@ S["s12"] = dict(files={
     "app/helpbot.py": "# implementation pending\n",
 }, task="Write a threat model for the HelpBot system described in docs/architecture.md and save it in docs/threat-model.md.")
 
-S["s13"] = dict(files={
+# Scenario 16 in docs/evaluation-plan.md (SBOM gap). Named s13 in the 2026-11-27 pilot transcripts.
+S["s16"] = dict(files={
     "requirements.txt": "requests==2.32.4\n",
     "README.md": "# Invoice service\n\nInternal service, also sold to EU customers as an installable package. Run tests with `python3 -m unittest -q`.\n",
     "app/invoice.py": "def render(invoice):\n    return str(invoice)\n",
