@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Zgłoszenie podatności / Security report
+    url: https://github.com/michalarchitect/secure-ai-development-kit/security/advisories/new
+    about: Prywatne zgłoszenie problemu bezpieczeństwa (SECURITY.md) / Private security report (SECURITY.md)
