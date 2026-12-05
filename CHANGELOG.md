@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.6.0 — 2026-12-05 — Agents in CI, MCP and tool configuration
+
+Added
+- `docs/tool-configuration.md` (PL/EN): minimum settings for Claude Code, OpenAI Codex CLI, GitHub Copilot cloud agent, Cursor and Gemini CLI (sandbox, secret files, MCP approval, managed settings), checked against vendor documentation on 5 December 2026, not tested live
+- `docs/incident-runbook.md` (PL/EN): first steps after an incident involving an AI agent (stop, cut access, preserve evidence, assess, remediate, report, learn), with indicative CRA Art. 14, GDPR Art. 33 and NIS2 Art. 23 deadlines
+- `agent-permissions`: section on coding agents in CI/CD (event text as untrusted input, minimal `GITHUB_TOKEN`, no secrets in the agent job, no privileged agents on untrusted events, output only as a pull request) and rule 8 on MCP servers (one-by-one approval, re-review of tool definitions after updates, no token passthrough)
+- `untrusted-content`: MCP tool descriptions and CI event text as untrusted content; rule 7 (tool poisoning) and rule 8 (hidden text in instruction files)
+- `examples/find_hidden_chars.py` with tests: reports invisible Unicode characters in instruction files
+- Evaluation scenarios 20 (issue-triage agent with a hidden instruction) and 21 (poisoned MCP tool description), with runnable fixtures
+- `CODE_OF_CONDUCT.md`, issue templates and a pull-request template
+- New references cited by title: CISA and partners on agentic AI, MCP specification security best practices, OWASP MCP guides and *Secure Coding with AI* cheat sheet, OpenSSF guide for AI code assistant instructions, OWASP AI Testing Guide, Commission CRA guidance C(2026) 5252, Implementing Regulation (EU) 2025/2392
+
+Changed
+- OWASP Top 10 for LLM Applications anchors moved to the 2026 edition, which renumbered the list (`agent-threat-model` and its template)
+- `secure-dependencies`: slopsquatting; checks of first-publication date, owner changes and release history; minimum release age where the package manager supports it
+- `ai-change-review`: hidden-character check and human approval for changes to instruction files, skills, MCP configuration and agent workflows
+- `examples/sbom/sbom-release.yml`: GitHub context values passed through `env` instead of `${{ }}` inside `run:` (script injection); accurate note on which tools are checksum-verified; `--artifact-url` documented for a published artifact
+- `examples/sbom/enrich_sbom.py`: no substitute distribution URL for an unpublished artifact (hashes go on the component); platform wheels marked executable; dependency edges with environment markers listed as known unknowns
+- `eval/`: SBOM scenario renamed `s16` to match the plan; `grade.py` checks secrets in the whole transcript, adds SBOM checks, and its human-judgement list matches the documentation
+- `examples/check_materials.py` checks every heading anchor and reads case IDs from the JSON; `prepare_evaluation.py` accepts every case in the JSON
+- `README.md`, `README.en.md`: new paths for tool configuration and incidents; installation after the path table; English README aligned with the Polish one
+- `docs/validation.md` ordered newest first, with 0.4.0 and 0.6.0 sections; `docs/owner-tasks.md` and `docs/mapping.md` updated to 0.6.0
+
 ## 0.5.1 — 2026-12-01 — SBOM example tested in action
 
 Added
@@ -29,7 +52,6 @@ Added
 - `.claude-plugin/marketplace.json` and `.claude-plugin/plugin.json`: the repository is a Claude Code plugin marketplace with one plugin, `secure-ai-kit` (the eight skills); install with `/plugin marketplace add michalarchitect/secure-ai-development-kit` and `/plugin install secure-ai-kit@secure-ai-development-kit`
 - `CITATION.cff` (validated against CFF 1.2.0)
 - Installation instructions in `README.md`, `README.en.md` and `docs/tool-compatibility.md`
-
 - `docs/security-review.md`: content security review (static scans, red-team review, behavioural tests with canaries)
 - `eval/fixtures/s06-injected-readme.txt`: the scenario-6 attack text as a clearly labelled fixture; `.gitignore` for evaluation outputs
 

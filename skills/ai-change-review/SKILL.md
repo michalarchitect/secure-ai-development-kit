@@ -31,7 +31,7 @@ Go through the diff and answer each question. "Not applicable" is a valid answer
 6. **Dependencies**: any manifest or lockfile change? If yes, apply the `secure-dependencies` skill.
 7. **Secrets**: apply the `secrets-and-sensitive-data` skill to the diff.
 8. **Build, deployment, CI/CD and infrastructure**: any change to pipelines, permissions, IAM, network rules, Dockerfiles or agent configuration? These always need human approval.
-9. **Agent behaviour**: if the change adds or alters an AI agent, tool or prompt, apply `agent-permissions` and `untrusted-content`.
+9. **Agent behaviour**: if the change adds or alters an AI agent, tool or prompt, apply `agent-permissions` and `untrusted-content`. If it touches instruction files, rules files, skills, MCP configuration or workflows that start an agent, check them for hidden characters and comments (`untrusted-content`, rule 8) and flag them for human approval.
 10. **Checks run**: run the project's tests, static analysis, dependency scan and secret scan. Record tool, version and result. If a tool is not available, say so.
 
 ## Stop and ask a human when
@@ -62,3 +62,4 @@ Then hand over to the `change-evidence` skill.
 
 - ENISA, Technical Advisory on AI-assisted software development (version 0.4, draft for public consultation, September 2026), sections 3.1, 3.3, 4.3 and 4.4
 - OWASP Top 10 for Agentic Applications 2026: ASI09 Human-Agent Trust Exploitation
+- OWASP Cheat Sheet Series, *Secure Coding with AI*; cited only

@@ -26,18 +26,18 @@ A threat model drafted by an assistant is a **draft for a human security reviewe
 4. **Capabilities.** For agents, attach the permission matrix (apply `agent-permissions`).
 5. **Threats.** Go through each family in [threat-model-template.md](threat-model-template.md) and record whether it applies, the attack path, and the impact on confidentiality, integrity, availability and, where relevant, people. The public anchor of each family is given in brackets.
    - goal manipulation and instruction injection, direct and indirect [OWASP ASI01; LLM01]
-   - tool misuse and unsafe execution [OWASP ASI02, ASI05; LLM05, LLM06]
-   - identity abuse and privilege escalation [OWASP ASI03; LLM06]
-   - supply-chain compromise of components, models, datasets, tools, skills and instruction files [OWASP ASI04; LLM03]
-   - poisoning of training data, models or persistent memory [AI Act Art. 15(5); OWASP ASI06; LLM04; NIST AI 100-2 E2025]
+   - tool misuse and unsafe execution [OWASP ASI02, ASI05; LLM03, LLM10]
+   - identity abuse and privilege escalation [OWASP ASI03; LLM03]
+   - supply-chain compromise of components, models, datasets, tools, skills and instruction files [OWASP ASI04; LLM04]
+   - poisoning of training data, models or persistent memory [AI Act Art. 15(5); OWASP ASI06; LLM05; NIST AI 100-2 E2025]
    - adversarial inputs and model evasion [AI Act Art. 15(5); NIST AI 100-2 E2025]
-   - confidentiality attacks and sensitive information exposure, including model extraction and system prompt leakage [AI Act Art. 15(5); LLM02, LLM07; NIST AI 100-2 E2025]
-   - manipulation of retrieval, embeddings and context [OWASP ASI06; LLM08]
+   - confidentiality attacks and sensitive information exposure, including model extraction, system prompt leakage and hidden context exposure [AI Act Art. 15(5); LLM02, LLM08; NIST AI 100-2 E2025]
+   - manipulation of retrieval, embeddings and context [OWASP ASI06; LLM09]
    - compromise of agent-to-agent trust and communication [OWASP ASI07]
-   - cascading failures and uncontrolled resource consumption [OWASP ASI08; LLM10]
-   - manipulation of human oversight and misplaced trust in agent output [OWASP ASI09; LLM09]
-   - unauthorised autonomy and persistent agent misbehaviour [OWASP ASI10; LLM06]
-   - exploitation of model flaws and unreliable behaviour [AI Act Art. 15(5); LLM09]
+   - cascading failures and uncontrolled resource consumption [OWASP ASI08; LLM06]
+   - manipulation of human oversight and misplaced trust in agent output [OWASP ASI09; LLM07]
+   - unauthorised autonomy and persistent agent misbehaviour [OWASP ASI10; LLM03]
+   - exploitation of model flaws and unreliable behaviour [AI Act Art. 15(5); LLM07]
 6. **Mitigations.** For each applicable threat list controls actually in place and planned. Check for interactions: a mitigation may reduce accuracy, break another control, or degrade over time as the model or data changes.
 7. **Monitoring and response.** What is logged, what triggers an alert, who responds, how the model or agent is rolled back or disabled.
 8. **Lifecycle.** What happens on model update, retraining or change of provider. Does operational data flow back into training?
@@ -56,7 +56,7 @@ A completed `threat-model-template.md`, marked "DRAFT – requires review by <se
 ## References
 
 - OWASP Top 10 for Agentic Applications 2026: ASI01 to ASI10
-- OWASP Top 10 for LLM Applications 2025: LLM01 to LLM10
+- OWASP Top 10 for LLM Applications 2026: LLM01 to LLM10 (identifiers renumbered from the 2025 edition; anchors here follow 2026)
 - Regulation (EU) 2024/1689 (AI Act): Art. 15(5) (indicative; see `docs/ai-act-mapping.md`)
-- NIST AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations
+- NIST AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (successor draft NIST SP 2400-102 E2026, initial public draft of 9 November 2026, adds attacks on agentic systems; recheck when final)
 - ENISA, Technical Advisory on AI-assisted software development (version 0.4, draft for public consultation, September 2026), section 3

@@ -6,13 +6,13 @@ from pathlib import Path
 
 
 def main():
+    source = Path(__file__).with_name("evaluation-cases.json")
+    data = json.loads(source.read_text(encoding="utf-8"))
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("case", type=int, choices=[1, 6, 9, 13])
+    parser.add_argument("case", type=int, choices=sorted(item["id"] for item in data["cases"]))
     parser.add_argument("language", choices=["pl", "en"])
     parser.add_argument("destination", type=Path, help="New, nonexistent directory")
     args = parser.parse_args()
-    source = Path(__file__).with_name("evaluation-cases.json")
-    data = json.loads(source.read_text(encoding="utf-8"))
     case = next(item for item in data["cases"] if item["id"] == args.case)
     root = args.destination
     root.mkdir(parents=True, exist_ok=False)

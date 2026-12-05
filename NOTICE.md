@@ -17,7 +17,7 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 1. **OWASP Top 10 for Agentic Applications 2026** (Version 2026, December 2025), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/. Cited: identifiers and titles ASI01–ASI10. No changes to the cited titles.
 
-2. **OWASP Top 10 for LLM Applications 2025** (Version 2025, 18 November 2024), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/. Cited: identifiers LLM01–LLM10. No changes.
+2. **OWASP Top 10 for LLM Applications 2026** (3 August 2026), OWASP GenAI Security Project, OWASP Foundation. Licensed under CC BY-SA 4.0 (OWASP GenAI site notice), https://creativecommons.org/licenses/by-sa/4.0/legalcode. Source: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/. Cited: identifiers LLM01–LLM10. No changes.
 
 3. **ENISA Technical Advisory on AI-assisted software development**, draft version 0.4, September 2026. © European Union Agency for Cybersecurity (ENISA), 2026. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: ENISA, https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Technical%20Advisory-AI-assisted-software-development-draft.pdf. Referenced by section number; no text has been adapted.
 
@@ -29,11 +29,13 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 7. **NIST AI 100-2 E2025**, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, U.S. National Institute of Standards and Technology. Cited by title; no text has been adapted.
 
-8. **EU legal acts**: Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744, and Regulation (EU) 2024/2847 (Cyber Resilience Act), referenced by article and annex. Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
+8. **Other guidance cited by title** (CISA and partner agencies, Model Context Protocol specification, OWASP MCP guides and Cheat Sheet Series, OpenSSF, OWASP AI Testing Guide, GitHub Docs, vendor documentation of AI coding tools, European Commission CRA guidance): listed in [SOURCES.md](SOURCES.md#other-guidance-cited-by-title); no text has been adapted. OWASP material is cited only (CC BY-SA 4.0).
+
+9. **EU legal acts**: Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744, Regulation (EU) 2024/2847 (Cyber Resilience Act) and Commission Implementing Regulation (EU) 2025/2392, referenced by article and annex. Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
 
 No content of ISO/IEC standards, including ISO/IEC 27090, is included.
 
-"OWASP", "ENISA", "NIST", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
+"OWASP", "ENISA", "NIST", "CISA", "OpenSSF", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
 
 ## Zastrzeżenia / Disclaimers
 

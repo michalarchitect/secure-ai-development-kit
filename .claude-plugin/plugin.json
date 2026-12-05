@@ -1,7 +1,7 @@
 {
   "name": "secure-ai-kit",
   "displayName": "Secure AI Development Kit",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Agent skills for safer work with AI coding assistants: dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance. Educational material, not legal advice.",
   "author": {
     "name": "Michał Nowakowski",
