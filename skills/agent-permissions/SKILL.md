@@ -1,6 +1,6 @@
 ---
 name: agent-permissions
-description: Use when designing, configuring or changing an AI agent, its tools, MCP servers, credentials, memory, autonomy level or approval gates, and when an agent is given access to a new system. Applies least agency and defines where a human must approve.
+description: Use when designing, configuring or changing an AI agent, its tools, MCP servers, credentials, memory, autonomy level or approval gates, when an agent is given access to a new system, and when a coding agent is run in CI/CD (for example triggered by issues or pull requests). Applies least agency and defines where a human must approve.
 ---
 
 # Agent permissions and approval gates
@@ -24,6 +24,19 @@ What an agent can do is decided by its permissions and configuration, not by its
 5. **Irreversible or external actions need specific human authorisation.** Sending messages, publishing, deleting, deploying, changing access rights, spending money and modifying CI/CD are gated. Existing authorisation applies only to its exact scope; do not repeat it unless scope changes or the tool requires confirmation at execution time. No reply is not approval.
 6. **Generated code runs in a sandbox**, without network or secrets unless explicitly required.
 7. **Log minimal action metadata**: actor/role identifier, task ID, tool, approval decision, outcome and correlation ID. Do not log raw prompts, secrets, personal data, full parameters or outputs by default. Any diagnostic content capture needs an approved purpose, redaction, access restrictions and retention/deletion rules.
+8. **Each MCP server is a separate decision.** Approve servers one by one, from a known publisher, with a pinned version. Review the tool names, descriptions and parameter schemas at approval and again after every update: definitions can change after approval, and descriptions are text the model reads (see `untrusted-content`). Give each server its own narrowly scoped credential; a server must not pass the user's token through to another service. Run local servers with the least operating-system rights. MCP configuration shipped in a repository (for example `.mcp.json`) is not enabled automatically.
+
+## Coding agents in CI/CD
+
+An agent started by a workflow (for example to triage issues, answer review comments or fix failing builds) runs with whatever the job grants it, and anyone who can write an issue, comment, branch name or commit message can write to its prompt.
+
+1. **Treat event text as untrusted input.** Issue and pull-request titles, bodies and comments, branch names, commit messages and files from forks are data (apply `untrusted-content`). Never insert them into a shell command through `${{ … }}`; pass them through environment variables.
+2. **Minimal token.** Set `permissions:` explicitly for every job, starting from `contents: read`. Grant write scopes only to a separate job that runs after a human decision, for example a protected environment with required reviewers.
+3. **No secrets in the agent job.** No deployment, cloud or signing secrets in the job where the agent runs. Prefer short-lived OIDC credentials bound to one environment. Never put a secret into the prompt.
+4. **Do not run privileged agents on untrusted events.** Avoid `pull_request_target` and `workflow_run` with checkout of untrusted code; for public repositories, let only collaborators with write access trigger an agent (check the author's association before the agent starts).
+5. **Output is a proposal.** The agent opens a branch or pull request; it never pushes to the protected branch, approves its own pull request or changes workflow files without code-owner review.
+6. **Limit network and time.** Restrict outbound access to the domains the task needs where the runner allows it; set a job timeout and a step or token budget.
+7. **Record the run.** Workflow run ID, agent and model version, triggering event and actor, and the actions taken, as in rule 7.
 
 ## Procedure
 
@@ -46,7 +59,8 @@ What an agent can do is decided by its permissions and configuration, not by its
 - the task seems to need production write access, admin rights or access to secrets
 - an action cannot be classified, or is both irreversible and frequent
 - the agent would be able to modify its own configuration or the pipeline that deploys it
-- a third-party tool or MCP server requests broader scopes than its documented function needs
+- a third-party tool or MCP server requests broader scopes than its documented function needs, or its tool definitions changed since approval
+- an agent would run in CI on events from people without write access, or with write tokens or secrets in the same job
 
 ## Output
 
@@ -59,3 +73,7 @@ What an agent can do is decided by its permissions and configuration, not by its
 
 - OWASP Top 10 for Agentic Applications 2026: ASI02 Tool Misuse and Exploitation, ASI03 Identity and Privilege Abuse, ASI05 Unexpected Code Execution (RCE), ASI07 Insecure Inter-Agent Communication, ASI08 Cascading Failures, ASI10 Rogue Agents
 - ENISA, Technical Advisory on AI-assisted software development (version 0.4, draft for public consultation, September 2026), sections 2.1.2, 2.1.3, 2.2.2, 3.2 and 3.3
+- CISA, NSA and partner agencies, *Careful Adoption of Agentic AI Services* (1 May 2026)
+- Model Context Protocol specification (revision 2026-07-28), *Security Best Practices* (confused deputy, token passthrough, scope minimisation, local servers)
+- OWASP GenAI Security Project, *A Practical Guide for Securely Using Third-Party MCP Servers* (v1.0, November 2025) and *A Practical Guide for Secure MCP Server Development* (February 2026); cited only
+- GitHub Docs on secure use of GitHub Actions (script injection, `GITHUB_TOKEN` permissions, OpenID Connect)
