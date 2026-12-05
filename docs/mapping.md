@@ -1,6 +1,6 @@
 # Mapping: skills to source guidance
 
-**Status: kit v0.3.1, indicative.** AI Act: see `docs/ai-act-mapping.md`.
+**Status: kit v0.6.0, indicative.** AI Act: see `docs/ai-act-mapping.md`.
 
 How to read this table: each skill *supports the implementation of* the practices listed. Using a skill does not confirm that the requirements of any standard or legal act are met.
 
@@ -12,10 +12,12 @@ How to read this table: each skill *supports the implementation of* the practice
 | ENISA Technical Advisory on AI-assisted software development | Version 0.4 (draft for public consultation), September 2026 | Still the only published version on 30 Nov 2026; consultation closed in October 2026, final version pending. **Re-check on every ENISA release.** |
 | ENISA Technical Advisory for Secure Use of Package Managers | v1.1, March 2026 | Referenced by `secure-dependencies` |
 | ENISA Technical Advisory for Software Bill of Materials | October 2026, final (version number appears only in the file name) | Referenced by `sbom-and-provenance` |
-| OWASP Top 10 for LLM Applications | 2025 | Identifiers LLM01–LLM10, used as anchors in `agent-threat-model` |
-| NIST AI 100-2 | E2025 | Used as an anchor in `agent-threat-model` |
+| OWASP Top 10 for LLM Applications | 2026 (3 August 2026) | Identifiers LLM01–LLM10, used as anchors in `agent-threat-model`; re-mapped from the 2025 numbering in 0.6.0 |
+| NIST AI 100-2 | E2025 | Used as an anchor in `agent-threat-model`; successor NIST SP 2400-102 E2026 in public draft (9 November 2026) |
 | Regulation (EU) 2024/1689 (AI Act) | as amended by Regulation (EU) 2026/1744 | Indicative, see `docs/ai-act-mapping.md` |
 | Regulation (EU) 2024/2847 (CRA) | as published | Indicative links only |
+| Commission CRA guidance C(2026) 5252 and Implementing Regulation (EU) 2025/2392 | 27 July 2026; 2025 | Context for scope and product classification; guidance not legally binding |
+| Other guidance (CISA agentic AI, MCP specification, OWASP MCP guides and cheat sheet, OpenSSF, OWASP AI Testing Guide) | see `SOURCES.md` | Cited by title in skills |
 
 ISO/IEC 27090:2026 is not mapped. It served as general background for the choice of topics. This kit contains no text from the standard and no references to its clauses.
 
@@ -38,9 +40,9 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | Topic | Why not covered yet |
 |---|---|
 | Training-data and model-pipeline controls (poisoning, model theft) as executable skills | Only addressed as threat-model rows; needs ML-engineering skills |
-| Red teaming and adversarial testing | Planned skill |
+| Red teaming and adversarial testing | Planned skill; evaluation scenarios 20–21 cover two agent attacks. Reference for a future skill: OWASP AI Testing Guide v1 |
 | Runtime guardrails and anomaly detection | Operational, outside a coding skill |
-| Incident and vulnerability reporting (CRA Art. 14, applicable since 11 September 2026) | Outside the scope of coding skills; planned as a document template. Organisations in CRA scope need a reporting process now. |
+| Incident and vulnerability reporting (CRA Art. 14, applicable since 11 September 2026) | First steps after an incident involving an AI agent are in [`incident-runbook.md`](incident-runbook.md); a full reporting-process template is still planned. Organisations in CRA scope need a reporting process now. |
 
 ## To verify before release
 
@@ -51,4 +53,7 @@ Checked on 30 November 2026 against the primary documents (ENISA PDFs, OWASP PDF
 - [x] ENISA Package Managers advisory: v1.1, March 2026, still the latest
 - [x] OWASP identifiers and titles (Agentic 2026, LLM 2025) and their CC BY-SA 4.0 licence notes
 - [x] CRA Annex I part I point 2(d), (e), (f), (g), (j), (l), part II(1), Art. 13(1)–(3), 13(5), 13(13), 14, 31, Annex VII and the dates in Art. 71. The only amending act so far, Regulation (EU) 2025/327, changed Art. 13(4) and 31(3), which the kit does not cite.
+Checked on 4–5 December 2026 for 0.6.0: OWASP LLM Top 10 2026 identifiers (OWASP page); newer versions of cited documents (none for ENISA AI-assisted SD v0.4, BSI TR-03183-2 v2.1.0, CISA 2026 SBOM minimum elements, SLSA v1.2, OWASP Agentic 2026); new references in `SOURCES.md` on the publishers' pages. Not confirmed and therefore not cited: an ENISA joint advisory on frontier models for code review (third-party copy only), an NSA paper on MCP (page unavailable), the G7 SBOM for AI minimum elements (no publisher page loaded), the status of CRA harmonised standards (secondary sources only).
+
 - [ ] Re-check after a final ENISA AI-assisted SD advisory is published
+- [ ] Re-check NIST SP 2400-102 when final; re-check CRA harmonised standards when cited in the Official Journal

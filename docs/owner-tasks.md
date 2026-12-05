@@ -2,7 +2,7 @@
 
 [English](#english)
 
-Stan na wydanie 0.3.1 (30 listopada 2026).
+Stan na wydanie 0.6.0 (5 grudnia 2026).
 
 ## Wykonane decyzje i przeglądy
 
@@ -22,6 +22,9 @@ Stan na wydanie 0.3.1 (30 listopada 2026).
 | B4 | Wzory postanowień umownych i szablon polityki korzystania z asystentów AI, wygenerowane przez model, o charakterze wyłącznie edukacyjnym. | `docs/ai-contract-and-policy-templates.md` | wykonane |
 | D1, D4 | Publikacja jako nowe, publiczne repozytorium; licencje, ochrona `main`, secret scanning, alerty zależności, zgłaszanie podatności, wydanie. | `docs/publishing.md`, `SECURITY.md` | wykonane |
 | D2–D3 | Komunikacja bez słów o zgodności i certyfikacji, bez reklamy, z pełnymi zastrzeżeniami. | `NOTICE.md`, `docs/awareness.md` | wykonane |
+| D5 | Plugin Claude Code i `CITATION.cff`. | `.claude-plugin/`, `CITATION.cff` | wykonane w 0.4.0 |
+| D6 | SBOM a CRA: lista kontrolna, przykładowy workflow przetestowany w repozytorium demo (wymagane pola BSI 9,7/10). | `skills/sbom-and-provenance/`, `examples/sbom/` | wykonane w 0.5.0–0.5.1 |
+| D7 | Przegląd 0.6.0: agenci w CI, MCP, slopsquatting, ukryte znaki, minimalna konfiguracja narzędzi, procedura incydentu, OWASP LLM 2026, nowe źródła. | `docs/validation.md` | wykonane 5.12.2026 |
 
 ## Dalszy rozwój (zaproszenie do udziału)
 
@@ -29,16 +32,16 @@ To nie są braki blokujące korzystanie z zestawu, tylko kierunki dalszej pracy.
 
 | # | Kierunek | Gdzie |
 |---|---|---|
-| C1–C2 | Pełne 19 scenariuszy z agentem kodującym, z kitem i bez, po kilka prób; publikacja wszystkich wyników, także niekorzystnych. | `docs/evaluation-plan.md` |
+| C1–C2 | Pełne 21 scenariuszy z agentem kodującym, z kitem i bez, po kilka prób; publikacja wszystkich wyników, także niekorzystnych. | `docs/evaluation-plan.md` |
 | C3 | Aktualizacja statusu w README po porównawczych próbach. | `README.md`, `CHANGELOG.md` |
 | C4 | Powtórzenie pilotażu po zmianach reguł z wersji 0.3.x; trudniejsze scenariusze 1–7; inny model lub asystent; niezależna ocena. | `docs/evaluation-plan.md` |
 | E1 | Niezależny przegląd techniczny przez praktyka (developer, AppSec) oraz próba z osobą nietechniczną. | `docs/technical-review.md` |
-| E2 | Test instalacji na konkretnej wersji Claude Code i innych asystentów. | `docs/tool-compatibility.md` |
+| E2 | Test instalacji na konkretnej wersji Claude Code i innych asystentów oraz próba ustawień z [minimalnej konfiguracji](tool-configuration.md). | `docs/tool-compatibility.md`, `docs/tool-configuration.md` |
 | E3 | Ponowne sprawdzenie odwołań po wydaniu ostatecznej wersji poradnika ENISA o rozwoju oprogramowania z AI. | `docs/mapping.md` |
-| E4 | Szablon procesu zgłaszania podatności i incydentów (CRA art. 14). | `docs/mapping.md`, „Coverage gaps” |
+| E4 | Pełny szablon procesu zgłaszania podatności i incydentów (CRA art. 14); pierwsze kroki po incydencie z agentem opisuje już [procedura](incident-runbook.md). | `docs/mapping.md`, „Coverage gaps” |
 
 ## English
 
-Done in 0.3.1: open licences with attribution (CC BY 4.0 for content, Apache 2.0 for code) and a note on the use of AI tools; author Michał Nowakowski; source checks against OWASP, ENISA and CRA primary texts; disclaimers and communication rules; AI-assisted technical review with all 25 findings addressed; skill text accepted by the author; model-generated, educational contract and policy templates; publication as a new public repository with security settings.
+Status as of 0.6.0 (5 December 2026). Done: open licences with attribution (CC BY 4.0 for content, Apache 2.0 for code) and a note on the use of AI tools; author Michał Nowakowski; source checks against OWASP, ENISA and CRA primary texts; disclaimers and communication rules; AI-assisted technical review with all 25 findings addressed; skill text accepted by the author; model-generated, educational contract and policy templates; publication as a new public repository with security settings; Claude Code plugin and citation file (0.4.0); SBOM and CRA checklist with a workflow tested in a demo repository (0.5.x); in 0.6.0, CI agents, MCP, slopsquatting, hidden characters, minimum tool configuration, an incident runbook and updated sources.
 
-Next steps, open to contributors: full comparative agent trials (19 scenarios) including unfavourable results; a repeat pilot after the 0.3.x rule changes; an independent practitioner review and a non-technical usability trial; installation tests on specific assistant versions; a re-check after ENISA's final advisory; a vulnerability and incident reporting template (CRA Art. 14).
+Next steps, open to contributors: full comparative agent trials (21 scenarios) including unfavourable results; a repeat pilot after the 0.3.x rule changes; an independent practitioner review and a non-technical usability trial; installation tests on specific assistant versions; a re-check after ENISA's final advisory; a full vulnerability and incident reporting template (CRA Art. 14), building on the [incident runbook](incident-runbook.md#english); trying the [minimum tool configuration](tool-configuration.md#english) on specific tool versions.

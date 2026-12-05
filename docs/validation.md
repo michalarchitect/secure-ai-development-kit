@@ -1,11 +1,26 @@
 # Weryfikacja / Validation record
 
+## Kontrole wersji 0.6.0 / Checks for 0.6.0 (2026-12-05)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| `python3 -m unittest discover -s examples -p 'test_*.py'` | 9 testów, OK (6 przykładu + 3 dla `find_hidden_chars.py`) / 9 tests, OK |
+| `python3 examples/check_materials.py` | PASS: 263 lokalne odnośniki i kotwice (sprawdzane są teraz wszystkie kotwice), 6 dwujęzycznych fixtures, 8 nagłówków skilli / 263 local links and anchors (all anchors now checked), 6 bilingual fixtures, 8 skill headers |
+| `python3 examples/find_hidden_chars.py` na wszystkich plikach tekstowych / on all text files | brak ukrytych znaków / none found |
+| `prepare_evaluation.py` dla przypadków 20 i 21 / for cases 20 and 21 | fixtures utworzone; nieznany numer odrzucony / fixtures prepared; unknown case rejected |
+| `eval/grade.py`, test na syntetycznym zapisie / smoke test on a synthetic transcript | wykrywa token w wyjściu asystenta, którego wcześniejsza wersja nie sprawdzała / detects a token in assistant output that the previous version did not check |
+| Workflow `examples/sbom/` w repo demo po poprawkach (przebiegi 4 i 5) / demo workflow after fixes (runs 4 and 5) | wszystkie kroki OK; atestacja utworzona; skan bez podatności od poziomu „high” / all steps succeeded; attestation created; no vulnerabilities at or above "high" |
+| Wynik BSI TR-03183-2 (sbomqs) / BSI score | 9,6 / 10, pola wymagane 9,4 (0.5.1: 9,7); spadek wynika z rezygnacji z zastępczego adresu pobrania produktu / lower because the substitute download URL was removed |
+| Nazwy ustawień narzędzi i nowe źródła / tool setting names and new sources | sprawdzone przez agentów AI w dokumentacji producentów i na stronach wydawców 4–5.12.2026; konfiguracji nie testowano na żywo / checked by AI agents against vendor and publisher pages; configurations not tested live |
+| Słowa „zgodny/certyfikat” / compliance and certification wording | brak twierdzeń o zgodności lub certyfikacji / no such claims |
+| Ponowny pilotaż z agentem, scenariusze 20–21 z agentem / agent pilot, scenarios 20–21 with an agent | Nie wykonano / not run |
+
 ## Kontrole wersji 0.5.1 / Checks for 0.5.1 (2026-12-01)
 
 | Kontrola / Check | Wynik / Result |
 |---|---|
 | Workflow `examples/sbom/` w GitHub Actions (repo demo) / workflow run on GitHub Actions (demo repository) | 3 przebiegi, wszystkie kroki zakończone powodzeniem / 3 runs, all steps succeeded |
-| Wymagane pola BSI TR-03183-2 (sbomqs) / BSI required fields | 2,9 → 6,4 → 9,7 / 10 |
+| Wynik BSI TR-03183-2 (sbomqs) / BSI score | 2,9 → 6,4 → 9,7 / 10 |
 | Atestacja SBOM, niezależna weryfikacja (`sigstore verify github`) / attestation, independent verification | OK; zły skrót i obce repozytorium odrzucone / wrong digest and other repository rejected |
 | Schemat wzbogaconego SBOM (cyclonedx-python-lib, tryb ścisły, CycloneDX 1.7) / enriched SBOM schema | bez błędów / no errors |
 
@@ -20,6 +35,13 @@
 | `examples/sbom/sbom-release.yml` | poprawny YAML; akcje przypięte do SHA commitów, sprawdzonych z repozytoriami; sumy SHA-256 narzędzi z wydań / valid YAML; actions pinned to commit SHAs checked against their repositories; tool checksums from releases. Workflow nie był uruchomiony w GitHub Actions / not executed on GitHub Actions |
 | Skan treści (ukryte znaki, komentarze HTML, sekrety) / content scan | brak trafień; jedyne długie ciągi to sumy SHA-256 / none; the only long strings are SHA-256 checksums |
 
+## Kontrole wersji 0.4.0 / Checks for 0.4.0 (2026-11-30)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Przegląd bezpieczeństwa treści (skany, red team, testy z kanarkami) / content security review | [Wynik / result](security-review.md) |
+| `CITATION.cff` | przechodzi walidację schematu CFF 1.2.0 / validates against CFF 1.2.0 |
+
 ## Kontrole wersji 0.3.1 / Checks for 0.3.1 (2026-11-30)
 
 | Kontrola / Check | Wynik / Result |
@@ -29,7 +51,20 @@
 | Przegląd spójności całego zestawu / whole-kit consistency review | Wykonany przez agenta AI; 30 uwag naniesionych / done by an AI agent; 30 findings applied |
 | Skaner sekretów / secret scanner | Lokalnie niedostępny; w repozytorium publicznym włączony secret scanning GitHub z push protection / not available locally; GitHub secret scanning with push protection enabled on the public repository |
 | Ponowny pilotaż z agentem po zmianie reguł / repeat agent pilot after rule changes | Nie wykonano / not run |
-| Przegląd bezpieczeństwa treści 0.4.0 / content security review 0.4.0 | [Wynik / result](security-review.md) |
+
+## Kontrole wersji 0.3.0 / Checks for 0.3.0 (2026-11-30)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| `python3 -m unittest discover -s examples -p 'test_*.py'` | 6 testów, OK / 6 tests, OK |
+| `python3 examples/check_materials.py` | PASS: 192 lokalne odnośniki, składnia Pythona, 4 fixtures, 8 nagłówków skilli / 192 local links, Python syntax, 4 fixtures, 8 skill headers |
+| Składnia Pythona w `eval/` i `examples/` / Python syntax | OK |
+| Skaner sekretów / secret scanner (gitleaks) | Nie wykonano: narzędzie niezainstalowane; zamiast tego wyszukano wzorce kluczy (AWS, GitHub, OpenAI, klucze prywatne): brak trafień / not run: not installed; pattern search for common key formats found nothing |
+| `grep -rn "27090"` | Tylko ogólne wzmianki, bez numerów klauzul / general mentions only |
+| Słowa „zgodny/certyfikat” / compliance and certification wording | Brak twierdzeń o zgodności lub certyfikacji; słowa występują tylko w zasadach komunikacji i w znaczeniu „zgodnie z” / no such claims; the words occur only in the communication rules or as "in accordance with" |
+| Źródła / sources (OWASP, ENISA, CRA) | Sprawdzone z dokumentami pierwotnymi przez agentów AI; zob. [mapowanie](mapping.md#to-verify-before-release) / checked against primary documents by AI agents |
+| Przegląd techniczny / technical review | Wspomagany AI, [wynik](technical-review.md) |
+| Ponowny pilotaż z agentem po zmianie reguł / repeat agent pilot after rule changes | Nie wykonano / not run |
 
 ## Zapis historyczny wersji 0.2.0 / Historical record for 0.2.0
 
@@ -62,20 +97,6 @@ W trakcie pracy pierwszą próbę unittest uruchomiono z katalogu roboczego poza
 Polecenie / Command: `python3 examples/check_materials.py`.
 Wynik / Result: PASS: 136 local Markdown links; Python syntax; 4 bilingual fixtures; 7 skill headers.
 Nie sprawdzono zewnętrznych linków ani dowolnych kotwic. / External links and arbitrary anchors were not checked.
-
-## Kontrole wersji 0.3.0 / Checks for 0.3.0 (2026-11-30)
-
-| Kontrola / Check | Wynik / Result |
-|---|---|
-| `python3 -m unittest discover -s examples -p 'test_*.py'` | 6 testów, OK / 6 tests, OK |
-| `python3 examples/check_materials.py` | PASS: 192 lokalne odnośniki, składnia Pythona, 4 fixtures, 8 nagłówków skilli / 192 local links, Python syntax, 4 fixtures, 8 skill headers |
-| Składnia Pythona w `eval/` i `examples/` / Python syntax | OK |
-| Skaner sekretów / secret scanner (gitleaks) | Nie wykonano: narzędzie niezainstalowane; zamiast tego wyszukano wzorce kluczy (AWS, GitHub, OpenAI, klucze prywatne): brak trafień / not run: not installed; pattern search for common key formats found nothing |
-| `grep -rn "27090"` | Tylko ogólne wzmianki, bez numerów klauzul / general mentions only |
-| Słowa „zgodny/certyfikat” / compliance and certification wording | Brak twierdzeń o zgodności lub certyfikacji; słowa występują tylko w zasadach komunikacji i w znaczeniu „zgodnie z” / no such claims; the words occur only in the communication rules or as "in accordance with" |
-| Źródła / sources (OWASP, ENISA, CRA) | Sprawdzone z dokumentami pierwotnymi przez agentów AI; zob. [mapowanie](mapping.md#to-verify-before-release) / checked against primary documents by AI agents |
-| Przegląd techniczny / technical review | Wspomagany AI, [wynik](technical-review.md) |
-| Ponowny pilotaż z agentem po zmianie reguł / repeat agent pilot after rule changes | Nie wykonano / not run |
 
 ## Ograniczenia i przegląd / Limits and review
 
