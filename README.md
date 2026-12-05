@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [Zacznij tutaj](docs/start-here.md) · [Słownik](docs/glossary.md)
 
-**Status: v0.5.1, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
+**Status: v0.6.0, wersja edukacyjna i pilotażowa.** Wykonano pilotażowe porównanie z agentem: jeden model, 2 próby na wariant ([wyniki](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27)), na regułach z wersji 0.2.1. To eksploracja, a nie pomiar statystyczny. Działający przykład i testy programu nie dowodzą, że asystent AI stosuje te instrukcje. [Co sprawdziliśmy](docs/validation.md).
 
 > **Materiał edukacyjny, nie porada prawna.** Zestaw nie jest poradą ani opinią prawną. Nie tworzy relacji klient–pełnomocnik i nie zastępuje oceny prawnika w konkretnej sprawie. [Pełne zastrzeżenia](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -38,6 +38,18 @@ Zestaw to otwarte materiały dla zespołów, które tworzą oprogramowanie z pom
 
 Zestaw nie jest przeznaczony do oceny, czy organizacja spełnia wymogi prawa. Do tego potrzebna jest analiza konkretnego przypadku.
 
+## Wybierz swoją drogę
+
+| Chcesz… | Zacznij od… | Co otrzymasz |
+|---|---|---|
+| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu i znajdziesz luki w SBOM |
+| Zobaczyć kompletną zmianę w kodzie | [Pierwsza bezpieczna zmiana](examples/README.md) | Program, testy i przykład zapisu decyzji |
+| Ustalić zasady w zespole | [Polityka pracy z AI](docs/team-policy.md), [wzory postanowień i polityki](docs/ai-contract-and-policy-templates.md) | Szablony do uzupełnienia i dostosowania |
+| Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |
+| Ograniczyć, co narzędzie może zrobić | [Minimalna konfiguracja narzędzi](docs/tool-configuration.md) | Ustawienia dla Claude Code, Codex, Copilot, Cursor i Gemini CLI oraz agentów w CI |
+| Przygotować się na incydent | [Procedura po incydencie z agentem](docs/incident-runbook.md) | Kroki: zatrzymaj, odetnij, zabezpiecz ślady, oceń, zgłoś |
+| Ocenić, czy skille pomagają | [Plan eksperymentu](docs/evaluation-plan.md) | Powtarzalną metodę, kryteria i formularz wyniku |
+
 ## Instalacja w Claude Code (plugin)
 
 W sesji Claude Code:
@@ -51,21 +63,11 @@ W panelu, który się otworzy, wybierz zakres instalacji (użytkownik, projekt l
 
 Skille są dostępne jako `/secure-ai-kit:<nazwa>`, np. `/secure-ai-kit:ai-change-review`. Plugin instaluje tylko skille. Plik `AGENTS.md` skopiuj do projektu osobno i dodaj `CLAUDE.md` z linią `@AGENTS.md` ([instrukcja](docs/tool-compatibility.md)). Przed użyciem w firmowym repozytorium sprawdź zestaw w kopii projektu.
 
-## Wybierz swoją drogę
-
-| Chcesz… | Zacznij od… | Co otrzymasz |
-|---|---|---|
-| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu i znajdziesz luki w SBOM |
-| Zobaczyć kompletną zmianę w kodzie | [Pierwsza bezpieczna zmiana](examples/README.md) | Program, testy i przykład zapisu decyzji |
-| Ustalić zasady w zespole | [Polityka pracy z AI](docs/team-policy.md), [wzory postanowień i polityki](docs/ai-contract-and-policy-templates.md) | Szablony do uzupełnienia i dostosowania |
-| Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |
-| Ocenić, czy skille pomagają | [Plan eksperymentu](docs/evaluation-plan.md) | Powtarzalną metodę, kryteria i formularz wyniku |
-
 ## Jak to działa
 
 1. **Zrozum ryzyko.** AI może wykonać polecenie znalezione w dokumencie albo zmienić test, aby zadanie wyglądało na ukończone.
 2. **Ustal zasady.** Plik `AGENTS.md` i skille opisują oczekiwane zachowanie asystenta.
-3. **Ogranicz możliwości narzędzia.** Uprawnienia, izolowane środowisko i kontrola zmian ograniczają skutki błędu.
+3. **Ogranicz możliwości narzędzia.** Uprawnienia, izolowane środowisko i kontrola zmian ograniczają skutki błędu. [Minimalna konfiguracja narzędzi](docs/tool-configuration.md).
 4. **Sprawdź wynik.** Uruchom testy, obejrzyj zmiany i zachowaj wynik kontroli.
 5. **Podejmij decyzję.** Człowiek zatwierdza zmianę.
 

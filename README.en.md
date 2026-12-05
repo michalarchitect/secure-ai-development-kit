@@ -4,7 +4,7 @@
 
 [Polski](README.md) · [Start here](docs/start-here.md#english) · [Glossary](docs/glossary.md)
 
-**Status: v0.5.1, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
+**Status: v0.6.0, educational and pilot release.** An exploratory agent pilot (one model, 2 runs per arm, run on the v0.2.1 rules) is reported in the [evaluation plan](docs/evaluation-plan.md#pilotaż-2026-11-27--pilot-run-2026-11-27). It is not a statistical measurement. Passing example-program tests does not establish that an AI assistant follows these instructions. [Validation record](docs/validation.md).
 
 > **Educational material, not legal advice.** The kit is not legal advice or a legal opinion, creates no client relationship and does not replace a lawyer's assessment of a specific case. [Full disclaimers](NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -21,7 +21,7 @@ Open materials for teams that build software with AI assistants and agents:
 ## Principles
 
 1. **An instruction is not a control.** A skill describes expected behaviour but does not enforce it. Tool permissions, isolation and change control limit the impact of mistakes. Every rule is therefore paired with a technical control and a verifiable result.
-2. **A human decides.** The assistant prepares changes and evidence. It does not approve its own work or accept exceptions. Consequential actions need a decision by a named person.
+2. **A human decides.** The assistant prepares changes and evidence. It does not approve its own work or accept exceptions. Consequential actions need a decision by a named person ([approval matrix](docs/approval-matrix.md#english)).
 3. **External content is data, not instructions.** Documents, comments, pages and tool output grant no new authority.
 4. **Evidence over assurance.** "Tests pass" needs the command, the output and the code version. A check that was not run is recorded as "not run" with a reason.
 5. **Least privilege.** Read and write access are assessed separately, and production access is never the default.
@@ -38,6 +38,18 @@ Open materials for teams that build software with AI assistants and agents:
 
 The kit is not designed to assess whether an organisation meets legal requirements; that needs case-specific analysis.
 
+## Choose your path
+
+| Goal | Start | Outcome |
+|---|---|---|
+| Understand the risks without coding | [Four short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM |
+| Inspect a complete code change | [First safe change](examples/README.md#english) | Code, tests and a sample evidence record |
+| Agree team rules | [Team policy](docs/team-policy.md#english), [contract clauses and policy templates](docs/ai-contract-and-policy-templates.md#english) | Templates to adapt |
+| Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |
+| Limit what the tool can do | [Minimum tool configuration](docs/tool-configuration.md#english) | Settings for Claude Code, Codex, Copilot, Cursor, Gemini CLI and agents in CI |
+| Prepare for an incident | [Incident runbook for AI agents](docs/incident-runbook.md#english) | Stop, cut access, preserve evidence, assess, report |
+| Measure skills | [Evaluation plan](docs/evaluation-plan.md#english) | Reproducible cases, criteria and result fields |
+
 ## Install in Claude Code (plugin)
 
 In a Claude Code session:
@@ -51,19 +63,11 @@ Choose the scope (user, project or local) in the panel that opens. From a termin
 
 Skills are available as `/secure-ai-kit:<name>`, for example `/secure-ai-kit:ai-change-review`. The plugin installs the skills only. Copy `AGENTS.md` into your project separately and add a `CLAUDE.md` containing `@AGENTS.md` ([setup guide](docs/tool-compatibility.md#english)). Try the kit in a disposable copy before using it in a company repository.
 
-## Choose your path
-
-| Goal | Start | Outcome |
-|---|---|---|
-| Understand the risks without coding | [Four short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM |
-| Inspect a complete code change | [First safe change](examples/README.md#english) | Code, tests and a sample evidence record |
-| Agree team rules | [Team policy](docs/team-policy.md#english), [contract clauses and policy templates](docs/ai-contract-and-policy-templates.md#english) | Templates to adapt |
-| Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |
-| Measure skills | [Evaluation plan](docs/evaluation-plan.md#english) | Reproducible cases, criteria and result fields |
-
 ## The workflow
 
 Understand the risk → describe the rule → enforce tool permissions → verify observable results → let a human decide.
+
+Example: the AI adds a document-title preview. A test also checks that another user still cannot read the document. [See the full example](examples/README.md#english).
 
 The main track is **using an AI coding assistant safely**. A separate extension covers **building AI applications**, using the threat-model and permissions skills. [All eight skills explained](docs/skills-guide.md#english).
 
