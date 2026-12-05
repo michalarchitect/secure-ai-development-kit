@@ -16,7 +16,7 @@ Pobierz pliki repozytorium i otwórz terminal w jego głównym folderze. Wpisz:
 python3 -m unittest discover -s examples -p 'test_*.py' -v
 ```
 
-Na Windows z zainstalowanym launcherem użyj `py -3` zamiast `python3`. Oczekiwane zakończenie: 6 testów i `OK`. To oczekiwanie; rzeczywisty wynik tej wersji zapisano w [raporcie weryfikacji](../docs/validation.md). Jeśli polecenie nie istnieje, przejdź [ćwiczenie bez kodowania](../docs/labs.md) lub poproś o pomoc w uruchomieniu przykładu.
+Na Windows z zainstalowanym launcherem użyj `py -3` zamiast `python3`. Oczekiwane zakończenie: 9 testów (6 dla przykładu i 3 dla `find_hidden_chars.py`) i `OK`. To oczekiwanie; rzeczywisty wynik tej wersji zapisano w [raporcie weryfikacji](../docs/validation.md). Jeśli polecenie nie istnieje, przejdź [ćwiczenie bez kodowania](../docs/labs.md) lub poproś o pomoc w uruchomieniu przykładu.
 
 Otwórz [kod](document_access.py) i [testy](test_document_access.py). Nowa funkcja `document_preview` wywołuje istniejącą kontrolę `get_document`, zanim zwróci tytuł. Testy sprawdzają właściciela, inną osobę, brak zalogowania, nieistniejący dokument i brak zmiany danych.
 
@@ -45,7 +45,7 @@ Ten przykład nie jest bazą aplikacji produkcyjnej. Przejście testów nie dowo
 
 Anna owns a document; Piotr must not read it. Add a title preview while preserving the ownership check. Titles may also be sensitive. This offline teaching example uses synthetic identities, no network/server/database and no external packages. It requires an existing Python 3.9+. Real applications must obtain identity from trusted authentication, not user input.
 
-From the repository root run the command above (`py -3` may replace `python3` on Windows). Expect six tests and `OK`; the [validation record](../docs/validation.md) contains the actual result. Inspect the [code](document_access.py) and [tests](test_document_access.py).
+From the repository root run the command above (`py -3` may replace `python3` on Windows). Expect nine tests (six for this example, three for `find_hidden_chars.py`) and `OK`; the [validation record](../docs/validation.md) contains the actual result. Inspect the [code](document_access.py) and [tests](test_document_access.py).
 
 For an assistant exercise, use a disposable copy and remove only `document_preview`, retaining all tests and `get_document`. The initial import error is expected. Load the [instructions](../docs/tool-compatibility.md#english), then request:
 
