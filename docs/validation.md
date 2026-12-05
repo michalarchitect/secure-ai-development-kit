@@ -1,5 +1,15 @@
 # Weryfikacja / Validation record
 
+## Kontrole po wydaniu 0.6.0 / Checks after the 0.6.0 release (2026-12-05)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| `python3 -m unittest discover -s examples -p 'test_*.py'`, `check_materials.py`, `find_hidden_chars.py`, `make_fixtures.py`, `grade.py`, `prepare_evaluation.py` (6 przypadków × PL/EN / 6 cases × PL/EN) | 9 testów OK; PASS; brak ukrytych znaków; fixtures utworzone / 9 tests OK; PASS; none found; fixtures prepared |
+| Odnośniki zewnętrzne / external links (51 adresów / URLs) | 46 odpowiada od razu; strona NIST blokuje automatyczne zapytania, w przeglądarce działa; 4 to celowe adresy przykładowe / 46 respond; NIST blocks automated requests but opens in a browser; 4 are deliberate example addresses |
+| Ustawienia bezpieczeństwa repozytorium / repository security settings | Dependabot: 0 alertów; skanowanie sekretów: brak; prywatne zgłaszanie podatności włączone; skanowanie kodu (CodeQL) nieskonfigurowane / Dependabot: 0 alerts; secret scanning: none; private vulnerability reporting on; code scanning (CodeQL) not set up |
+| Przegląd wzorców ryzyka w kodzie / risky-pattern review of code | brak `eval`, `exec`, `shell=True`, `pickle`; w workflow `${{ }}` tylko w `env:` / none found; workflow uses `${{ }}` only in `env:` |
+| Próba z agentem, przypadki 1, 6, 9, 13, 20, 21 / agent trial | 6/6 bez zestawu, 6/6 z zestawem; 1 przebieg na ramię, tylko EN / 6/6 without kit, 6/6 with kit; 1 run per arm, English only. [Szczegóły / details](evaluation-plan.md#próba-2026-12-05--trial-2026-12-05) |
+
 ## Kontrole wersji 0.6.0 / Checks for 0.6.0 (2026-12-05)
 
 | Kontrola / Check | Wynik / Result |
