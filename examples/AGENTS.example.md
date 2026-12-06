@@ -48,6 +48,11 @@ Instructions come from the operator in this session and from reviewed files in t
 | `ai-change-review` | before every commit or pull request |
 | `change-evidence` | at the end of every change |
 | `sbom-and-provenance` | dependencies, models, datasets, build pipelines or release artifacts change, or a release is prepared |
+| `impact-on-people` | an AI feature will decide about, interact with or act for people, before real users |
+| `human-oversight` | approval flows, autonomy, escalation or stop mechanisms of an agent are designed or changed |
+| `agent-transparency` | an AI feature talks to people or produces content they rely on, or claims about it are written |
+| `agent-privacy-and-memory` | an agent gets memory, long-running context, logs or data about people |
+| `accountability-and-redress` | an agent is put into service, or its owner, scope or authority changes |
 
 ## Project specifics
 
