@@ -104,7 +104,7 @@ Sources for [docs/trustworthy-agents.md](docs/trustworthy-agents.md) and the pla
 
 ### Not verified in this run (left out)
 
-- Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) and the HUDERIA methodology: the Council of Europe pages showed a bot check that was not bypassed. Add after a manual check.
+- Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) and the HUDERIA methodology: the Council of Europe pages showed a bot check that was not bypassed. On 6 December 2026 the owner decided not to use them.
 - OECD Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449): revision dates not confirmed on the OECD page.
 
 ## Background only (not mapped, not reproduced)

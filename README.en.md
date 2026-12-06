@@ -13,7 +13,7 @@
 Open materials for teams that build software with AI assistants and agents:
 
 - **`AGENTS.md`**: shared rules for the assistant in a repository;
-- **eight skills**, which are task instructions for dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, and SBOM and provenance;
+- **thirteen skills**, which are task instructions: eight for security (dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance) and five for ethical use of agents (impact on people, human oversight, transparency, agent privacy and memory, accountability and redress; [overview](docs/trustworthy-agents.md#english));
 - **templates**: permission matrix, threat model, change record, team policy and approval matrix;
 - **material for people**: bilingual guides, glossary, no-code labs and a code example with tests;
 - **an evaluation method**: test scenarios, tools to repeat them and pilot results.
@@ -69,7 +69,7 @@ Understand the risk → describe the rule → enforce tool permissions → verif
 
 Example: the AI adds a document-title preview. A test also checks that another user still cannot read the document. [See the full example](examples/README.md#english).
 
-The main track is **using an AI coding assistant safely**. A separate extension covers **building AI applications**, using the threat-model and permissions skills. [All eight skills explained](docs/skills-guide.md#english).
+The main track is **using an AI coding assistant safely**. A separate extension covers **building AI applications**, using the threat-model and permissions skills. [All skills explained](docs/skills-guide.md#english).
 
 [Control boundaries](docs/control-boundaries.md#english) · [Approval matrix](docs/approval-matrix.md#english) · [Pilot plan](docs/pilot-and-roadmap.md#english) · [Education materials](docs/awareness.md#english) · [Security review](docs/security-review.md#english) · [Contributing](CONTRIBUTING.md)
 

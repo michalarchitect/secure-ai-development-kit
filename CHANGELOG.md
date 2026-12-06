@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+Added
+- Ethics strand (phases 1–2): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
+
+Changed
+- One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
+- Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills
+- `docs/mapping.md`: ethics-strand matrix; `docs/ai-act-mapping.md`: rows for the five skills, and Art. 4 described as amended by Regulation (EU) 2026/1744
+
 ## 0.6.0 — 2026-12-05 — Agents in CI, MCP and tool configuration
 
 Added
