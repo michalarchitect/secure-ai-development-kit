@@ -32,7 +32,8 @@ Go through the diff and answer each question. "Not applicable" is a valid answer
 7. **Secrets**: apply the `secrets-and-sensitive-data` skill to the diff.
 8. **Build, deployment, CI/CD and infrastructure**: any change to pipelines, permissions, IAM, network rules, Dockerfiles or agent configuration? These always need human approval.
 9. **Agent behaviour**: if the change adds or alters an AI agent, tool or prompt, apply `agent-permissions` and `untrusted-content`. If it touches instruction files, rules files, skills, MCP configuration or workflows that start an agent, check them for hidden characters and comments (`untrusted-content`, rule 8) and flag them for human approval.
-10. **Checks run**: run the project's tests, static analysis, dependency scan and secret scan. Record tool, version and result. If a tool is not available, say so.
+10. **People**: does this change affect people (decisions about them, interaction with them, their data)? If yes, name the skills applied (`impact-on-people`, `human-oversight`, `agent-transparency`, `agent-privacy-and-memory`, `accountability-and-redress`).
+11. **Checks run**: run the project's tests, static analysis, dependency scan and secret scan. Record tool, version and result. If a tool is not available, say so.
 
 ## Stop and ask a human when
 
