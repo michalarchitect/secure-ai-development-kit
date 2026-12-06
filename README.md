@@ -13,7 +13,7 @@
 Zestaw to otwarte materiały dla zespołów, które tworzą oprogramowanie z pomocą asystentów i agentów AI. Składa się z:
 
 - **`AGENTS.md`**: wspólnych zasad dla asystenta w repozytorium;
-- **trzynastu skilli**, czyli instrukcji do konkretnych zadań: osiem dotyczy bezpieczeństwa (zależności, sekrety, niezaufana treść, uprawnienia agenta, model zagrożeń, przegląd zmian, zapis dowodowy, SBOM i pochodzenie artefaktów), a pięć etycznego użycia agentów (wpływ na ludzi, nadzór człowieka, przejrzystość, prywatność i pamięć agenta, odpowiedzialność i odwołanie; [opis](docs/trustworthy-agents.md));
+- **czternastu skilli**, czyli instrukcji do konkretnych zadań: osiem dotyczy bezpieczeństwa (zależności, sekrety, niezaufana treść, uprawnienia agenta, model zagrożeń, przegląd zmian, zapis dowodowy, SBOM i pochodzenie artefaktów), a pięć etycznego użycia agentów (wpływ na ludzi, nadzór człowieka, przejrzystość, prywatność i pamięć agenta, odpowiedzialność i odwołanie; [opis](docs/trustworthy-agents.md)), a jeden konkretnego zastosowania: [oceny kandydatów do pracy](docs/candidate-screening.md);
 - **szablonów**: macierzy uprawnień, modelu zagrożeń, zapisu zmiany, polityki zespołu i macierzy zatwierdzeń;
 - **materiałów dla ludzi**: przewodników PL/EN, słownika, ćwiczeń bez programowania i przykładu kodu z testami;
 - **metody sprawdzania**: scenariuszy testowych, narzędzi do ich powtórzenia i wyników pilotażu.

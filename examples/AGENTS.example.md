@@ -53,6 +53,7 @@ Instructions come from the operator in this session and from reviewed files in t
 | `agent-transparency` | an AI feature talks to people or produces content they rely on, or claims about it are written |
 | `agent-privacy-and-memory` | an agent gets memory, long-running context, logs or data about people |
 | `accountability-and-redress` | an agent is put into service, or its owner, scope or authority changes |
+| `candidate-screening` | job candidates or their applications are assessed, selection criteria are written, or an ATS or agent that does so is built |
 
 ## Project specifics
 

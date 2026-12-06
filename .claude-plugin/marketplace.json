@@ -9,7 +9,7 @@
     {
       "name": "secure-ai-kit",
       "source": "./",
-      "description": "Thirteen skills: secure dependencies, secrets and sensitive data, untrusted content, agent permissions, agent threat model, AI change review, change evidence, SBOM and provenance, impact on people, human oversight, agent transparency, agent privacy and memory, accountability and redress.",
+      "description": "Fourteen skills: secure dependencies, secrets and sensitive data, untrusted content, agent permissions, agent threat model, AI change review, change evidence, SBOM and provenance, impact on people, human oversight, agent transparency, agent privacy and memory, accountability and redress, candidate screening.",
       "version": "0.6.0",
       "category": "security",
       "tags": ["security", "ai-agents", "sbom", "owasp", "ai-act", "cyber-resilience-act"]

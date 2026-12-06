@@ -1,5 +1,17 @@
 # Weryfikacja / Validation record
 
+## Skill candidate-screening (2026-12-06)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Skill i trzy szablony / skill and three templates | napisane; 73 linie instrukcji; każda reguła wskazuje kontrolę lub zapis / written; each rule names a control or a record |
+| Źródła / sources | sprawdzone 6.12.2026 przez agenta AI (Claude) na stronach wydawców przez wyszukiwarkę i pobieranie stron, na podstawie wyciągów, bez lektury pełnych tekstów; człowiek nie powtórzył / checked by an AI agent through search extracts and page fetches from publishers' sites; full texts not read; not repeated by a human |
+| Niepotwierdzone / not confirmed | numer, data i status wytycznych Komisji o klasyfikacji systemów wysokiego ryzyka; dyrektywy równościowe i tekst Kodeksu pracy w ISAP nieotwarte; status druku sejmowego 2289 / reference, date and status of the Commission's high-risk classification guidelines; equal treatment directives and the ISAP text of the Labour Code not opened; status of Sejm print 2289 |
+| Scenariusze 30–34 / scenarios 30–34 | fixtures syntetyczne dodane; nieuruchomione, brak wyników / synthetic fixtures added; not run, no results |
+| Kontrola wyzwalaczy / trigger check | 8 przykładowych zadań wobec 14 opisów, ręcznie, przez model; tabela w opisie PR; wczytywanie w narzędziach nietestowane / 8 sample tasks against 14 descriptions, by a model; loading in tools not tested |
+| Zmiany w istniejących skillach / changes to existing skills | brak / none |
+| Nie wykonano / not done | przegląd prawnika i praktyka rekrutacji; próba z asystentem; test parowany na modelu / review by a lawyer and a recruitment practitioner; assistant trial; paired test on a model |
+
 ## Nurt etyczny, faza 2 / Ethics strand, phase 2 (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |

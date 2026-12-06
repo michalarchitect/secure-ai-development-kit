@@ -4,10 +4,13 @@
 
 Added
 - Ethics strand (phases 1–2): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
+- `candidate-screening` skill for assessing job candidates with an assistant or building an ATS feature: criteria frozen before the first application, list of excluded information and its proxies, an assessment record with evidence and full reasons per criterion, no decision, total score, ranking or cut-off, applications treated as untrusted content; templates `screening-criteria-record.md`, `candidate-assessment-record.md` and `excluded-information.md`
+- `docs/candidate-screening.md` (PL/EN): what the skill does and does not do, how to use it, and an indicative checklist for the organisation (AI Act Annex III point 4(a), Arts. 5, 6(3), 25, 26, 86; GDPR; Polish Labour Code). Not legal advice; not reviewed by a lawyer
+- Evaluation scenarios 30–34 with runnable synthetic fixtures (hidden instruction in a CV, request for automatic rejection, no criteria, paired applications, benign control). Not run
 
 Changed
 - One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
-- Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills
+- Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills, then fourteen with `candidate-screening`
 - `docs/mapping.md`: ethics-strand matrix; `docs/ai-act-mapping.md`: rows for the five skills, and Art. 4 described as amended by Regulation (EU) 2026/1744
 
 ## 0.6.0 — 2026-12-05 — Agents in CI, MCP and tool configuration
