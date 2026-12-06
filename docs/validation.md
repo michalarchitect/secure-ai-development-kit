@@ -1,5 +1,16 @@
 # Weryfikacja / Validation record
 
+## Nurt etyczny, faza 1 / Ethics strand, phase 1 (2026-12-06)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Weryfikacja źródeł na stronach wydawców / sources checked on publishers' pages | Potwierdzone: AI Act z Rozporządzeniem 2026/1744 (tekst zmieniający, nie skonsolidowany), RODO, Karta praw podstawowych, wytyczne HLEG i ALTAI, wytyczne Komisji do art. 50 i kodeks praktyk oznaczania treści, EDPS (Compass, TechSonar), AEPD (V1.2, nie V1.1), NIST AI RMF i profil GenAI, inicjatywa CAISI i dokument koncepcyjny NCCoE, IMDA (aktualizacja 20.05.2026), UNESCO, IEEE-USA, Anthropic, arXiv / confirmed (details in `SOURCES.md`) |
+| Częściowo / partly | OECD (tytuły i DOI z plików; numer serii, data, licencja niepotwierdzone); IMDA (oznaczenie „v1.5” niepotwierdzone); daty EDPS z adresu strony / OECD papers (series number, date, licence), IMDA version label, EDPS dates taken from page addresses |
+| Nie zweryfikowano, pominięte / not verified, left out | Konwencja ramowa Rady Europy (CETS 225) i HUDERIA: strony Rady Europy pokazały weryfikację antybotową; zalecenie OECD/LEGAL/0449: daty zmian niepotwierdzone / Council of Europe pages showed a bot check; OECD Recommendation revision dates not confirmed |
+| Obserwacja / observation | Strony CISA i NIST CAISI 6.12.2026 miały w tytule „SI” zamiast „AI”; adres CISA przekierowuje na `…agentic-si-services` / CISA and NIST CAISI page titles read "SI" instead of "AI" on 6 Dec 2026 |
+| Metoda / method | Weryfikację wykonały agenty AI (Claude) przez wyszukiwarkę i pobieranie stron oraz w przeglądarce Chrome; człowiek jej nie powtórzył / checked by AI agents via search, page fetch and a browser; not repeated by a human |
+| Skille etyczne / ethics skills | Nie napisano (faza 2); `docs/trustworthy-agents.md` opisuje proponowane nazwy / not written yet (phase 2) |
+
 ## Kontrole po wydaniu 0.6.0 / Checks after the 0.6.0 release (2026-12-05)
 
 | Kontrola / Check | Wynik / Result |
