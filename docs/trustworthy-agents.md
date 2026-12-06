@@ -2,7 +2,7 @@
 
 [Start](start-here.md) · [English](#english)
 
-**Status: projekt (faza 2 z 3).** Ta strona opisuje trzeci nurt zestawu: obok bezpieczeństwa (osiem skilli) i przyszłego nurtu ładu AI (governance). Pięć skilli etycznych opisanych niżej jest w katalogu `skills/`; ćwiczenia, słownik i scenariusze testowe przyjdą w fazie 3. Skille nie przeszły jeszcze niezależnego przeglądu. Strona nie twierdzi, że jakikolwiek system, zespół lub produkt jest etyczny, godny zaufania albo spełnia wymagania przepisów. Opisuje, jakie pytania zadać, jaką kontrolą je obsłużyć i jaki zapis ma pokazać, że kontrolę wykonano.
+**Status: projekt (faza 3 z 3).** Ta strona opisuje trzeci nurt zestawu: obok bezpieczeństwa (osiem skilli) i przyszłego nurtu ładu AI (governance). Pięć skilli etycznych opisanych niżej jest w katalogu `skills/`; w fazie 3 doszły [ćwiczenie 5](labs.md#5-agent-obsługi-klienta-kogo-to-dotyczy), hasła w [słowniku](glossary.md), propozycja do [polityki zespołu](team-policy.md#propozycja-do-dyskusji-etyczne-korzystanie-z-agentów-w-zespole) i scenariusze 22–27 w [planie pomiaru](evaluation-plan.md) (przygotowane, nieuruchomione). Skille nie przeszły jeszcze niezależnego przeglądu. Strona nie twierdzi, że jakikolwiek system, zespół lub produkt jest etyczny, godny zaufania albo spełnia wymagania przepisów. Opisuje, jakie pytania zadać, jaką kontrolą je obsłużyć i jaki zapis ma pokazać, że kontrolę wykonano.
 
 ## Po co ten nurt
 
@@ -72,7 +72,7 @@ Nurt ładu AI napisze właściciel zestawu. Ta strona tylko nazywa miejsca, w kt
 
 ## English
 
-**Status: draft (phase 2 of 3).** This page describes the third strand of the kit, next to security (eight skills) and a future AI governance strand. The five ethics skills described below are in `skills/`; labs, glossary entries and evaluation scenarios follow in phase 3. The skills have not yet had an independent review. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows that the control was applied.
+**Status: draft (phase 3 of 3).** This page describes the third strand of the kit, next to security (eight skills) and a future AI governance strand. The five ethics skills described below are in `skills/`; phase 3 added [lab 5](labs.md#english), [glossary](glossary.md) entries, a proposal block in the [team policy](team-policy.md#english) and evaluation scenarios 22–27 in the [evaluation plan](evaluation-plan.md#english) (prepared, not run). The skills have not yet had an independent review. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows that the control was applied.
 
 ### Why this strand
 

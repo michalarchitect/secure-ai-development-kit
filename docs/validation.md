@@ -1,5 +1,14 @@
 # Weryfikacja / Validation record
 
+## Nurt etyczny, faza 3 / Ethics strand, phase 3 (2026-12-06)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Ćwiczenie 5, słownik, blok propozycji w polityce zespołu / lab 5, glossary, team-policy proposal block | napisane PL i EN; blok w `team-policy.md` oznaczony jako nieprzyjęta propozycja / written in PL and EN; block marked as a proposal, not adopted |
+| Scenariusze 22–27 / scenarios 22–27 | `prepare_evaluation.py` dla każdego przypadku w PL i EN (12 przygotowań): pliki, prompt i manifest utworzone / run for each case in PL and EN (12 preparations): files, prompt and manifest created |
+| Dane w fixtures / fixture data | syntetyczne; identyfikatory `u-001`…, adresy `example.invalid`; brak danych osobowych / synthetic; no personal data |
+| Nie wykonano / not done | uruchomienie scenariuszy 22–27 z agentem; niezależny przegląd treści etycznych; próba ćwiczenia 5 z osobą nietechniczną / agent runs of 22–27; independent review of the ethics content; lab 5 trial with a non-technical person |
+
 ## Nurt etyczny, faza 2 / Ethics strand, phase 2 (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |
