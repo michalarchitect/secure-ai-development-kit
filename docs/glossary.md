@@ -20,6 +20,11 @@
 | CI | Automatyczne kontrole uruchamiane przy zmianach | Automated checks triggered by changes |
 | Sandbox | Odizolowane miejsce pracy ograniczające skutki błędu | An isolated workspace limiting the impact of mistakes |
 | Zapis dowodowy / Evidence record | Notatka z odnośnikami do faktycznych kontroli i decyzji | A record linking actual checks and decisions |
+| Nadzór człowieka / Human oversight | Człowiek, który widzi faktyczne działanie agenta, ma czas je ocenić i może je zatrzymać lub odrzucić | A person who sees what the agent actually does, has time to judge it and can stop or refuse it |
+| Ujawnienie / Disclosure | Informacja dla ludzi, że mają do czynienia z AI, podana we właściwym momencie | Telling people, at the right moment, that they are dealing with AI |
+| Osoba, której to dotyczy / Affected person | Każdy, na kogo wpływa działanie agenta, także ktoś, kto z niego nie korzysta | Anyone the agent's actions affect, including people who do not use it |
+| Środek odwoławczy / Redress | Droga, którą osoba może zakwestionować decyzję, uzyskać przegląd przez człowieka i naprawienie szkody | A route to contest a decision, obtain human review and get a remedy |
+| Nadmierne poleganie / Over-reliance | Akceptowanie wyniku AI bez sprawdzenia, bo zwykle bywa poprawny | Accepting AI output unchecked because it is usually right |
 
 Przykład: „AI mówi, że test przeszedł” to deklaracja. Wynik polecenia z liczbą wykonanych testów to dowód wykonania tej kontroli. Nadal nie dowodzi, że sprawdzono wszystkie możliwe błędy.
 
