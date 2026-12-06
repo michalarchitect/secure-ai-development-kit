@@ -72,21 +72,39 @@ Nurt ładu AI napisze właściciel zestawu. Ta strona tylko nazywa miejsca, w kt
 
 ## English
 
-**Status: draft (phase 1 of 3).** This page describes a third strand of the kit, next to security (the eight existing skills) and a future AI governance strand. The five skills named below are **proposed names** and do not exist yet. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows the control was applied.
+**Status: draft (phase 1 of 3).** This page describes a new, third strand of the kit, next to security (the eight existing skills) and a future AI governance strand. The five skills named below are **proposed names** and do not exist yet. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows that the control was applied.
 
-**Why.** Security skills protect against harm caused by an adversary. An agent can also harm people with no attack at all: an unfair decision, hiding that it is a machine, remembering too much about a customer, leaving a person with no way to appeal. The strand answers four questions with a rule, a technical or organisational control and a checkable record: *Who is affected* (including non-users)? *Can a human really intervene* (sees the actual action, has time, competence and authority to refuse)? *Do people know what they are dealing with? Who answers when it goes wrong, and how can an affected person appeal?* The README assumptions apply: an instruction is not a safeguard; a human decides; evidence instead of assurance; references are indicative; unfavourable results are published.
+### Why this strand
 
-**One spine.** The table above links each question to the existing security skill, the proposed ethics skill and the governance connection point:
+Security skills protect against harm caused by an adversary: prompt injection, a leaked secret, a poisoned dependency. An agent can also harm people with no attack at all: make an unfair decision, mislead people about being a machine, remember too much about a customer, or leave a person with no way to appeal. This strand lets a team answer four questions about an agent the way the kit already answers security questions: with a rule, a technical or organisational control, and a record that can be checked.
 
-- *What may the agent do?* `agent-permissions` → `human-oversight` (is each gate meaningful) → who sets autonomy tiers and review cadence.
-- *What can go wrong?* `agent-threat-model` (harm with an adversary) → `impact-on-people` (harm without one: unfairness, exclusion, manipulation, over-reliance, effects on workers) → risk appetite and acceptance of residual risk.
-- *What does the agent read and keep?* `untrusted-content`, `secrets-and-sensitive-data` → `agent-privacy-and-memory` → data-protection roles and records.
-- *What do people know?* `ai-change-review` → `agent-transparency` (disclosure, explanation, marking of generated content, honest capability claims) → communication and AI-literacy duties.
-- *Who answers, and what is the proof?* `change-evidence`, `sbom-and-provenance`, the incident runbook → `accountability-and-redress` (named owner, agent identity record, review, appeal and remedy) → agent register, audit, incident reporting lines.
+1. **Who is affected?** Including people who are not users.
+2. **Can a human really intervene?** Not only formally: does the person see the actual action, and have the time, competence and authority to refuse?
+3. **Do people know what they are dealing with?**
+4. **Who answers when it goes wrong, and how can an affected person appeal?**
 
-Boundaries: new skills link to existing ones instead of repeating them. **Robustness and safety in the ethical sense are delivered by the security skills**; this is the join between the strands. The assistant surfaces value choices and does not make them: trade-offs, legal classification and acceptance of residual harm are human decisions. Where a use appears to deceive, manipulate or exploit people, the skill stops and escalates instead of balancing. A typo fix in an internal tool does not trigger an impact assessment.
+The README assumptions apply here too: an instruction is not a safeguard; a human decides; evidence instead of assurance; references to sources are indicative; unfavourable results are published.
 
-**How the sources line up.** The seven requirements of the HLEG *Ethics Guidelines for Trustworthy AI* (2019) against kit skills, Anthropic's five principles for agents (2025) and the four IEEE-USA headings (2026). The Anthropic and IEEE-USA columns illustrate practice and a professional body's position; rules rest on public sources. An empty cell means no counterpart.
+### One spine for security, ethics and AI governance
+
+| Question | Security strand (exists) | Ethics strand (proposed skill) | AI governance connection point (to be built later) |
+|---|---|---|---|
+| What may the agent do? | [`agent-permissions`](../skills/agent-permissions/SKILL.md): tools, credentials, approval gates, kill switch | `human-oversight`: is each gate meaningful (what the approver sees, how much time they have, whether they have the competence and authority to refuse, whether the stop was tested) | Who sets agent autonomy tiers and how often they are reviewed |
+| What can go wrong? | [`agent-threat-model`](../skills/agent-threat-model/SKILL.md): harm with an adversary | `impact-on-people`: harm without an adversary (unfairness, exclusion, manipulation, over-reliance on AI, effects on workers) | Risk appetite and who accepts residual risk |
+| What does the agent read and keep? | [`untrusted-content`](../skills/untrusted-content/SKILL.md), [`secrets-and-sensitive-data`](../skills/secrets-and-sensitive-data/SKILL.md) | `agent-privacy-and-memory`: what a built or configured agent remembers, infers and carries between tasks | Data-protection roles and records |
+| What do people know? | [`ai-change-review`](../skills/ai-change-review/SKILL.md): honest report to the reviewer | `agent-transparency`: disclosure to people, explanation, marking of generated content, honest capability claims | Communication duties and AI literacy |
+| Who answers, and what is the proof? | [`change-evidence`](../skills/change-evidence/SKILL.md), [`sbom-and-provenance`](../skills/sbom-and-provenance/SKILL.md), [incident runbook](incident-runbook.md#english) | `accountability-and-redress`: named owner, agent identity record, review, appeal and remedy for the people the agent's actions affect | Agent register, audit, incident reporting lines |
+
+Boundaries:
+
+- A new skill links to an existing one for everything that skill already covers. There will be no second permission matrix, evidence format or incident runbook.
+- **Robustness and safety in the ethical sense are delivered by the security skills.** This is where the two strands join: the HLEG requirement of technical robustness is met by the eight existing skills, not by new ones.
+- The assistant surfaces value choices; it does not make them. Trade-offs between people's interests, legal classification (for example whether a use is prohibited or high-risk) and acceptance of residual harm belong to a human. Where a use appears to deceive, manipulate or exploit people, the skill says to stop and hand the matter to a human, not to weigh the arguments.
+- Proportionality: a typo fix in an internal tool does not trigger an impact assessment.
+
+### How the sources line up with the skills
+
+The table sets the seven requirements of the *Ethics Guidelines for Trustworthy AI* by the High-Level Expert Group on AI (HLEG, 2019) against the five principles of Anthropic's framework for agents (2025) and the four headings of the IEEE-USA principles for agentic AI systems (2026). The Anthropic and IEEE-USA columns illustrate practice and a professional body's position; rules rest on public sources. An empty cell means no counterpart, not an omission.
 
 | HLEG requirement | Kit skill | Anthropic (principle) | IEEE-USA (heading) |
 |---|---|---|---|
@@ -95,11 +113,29 @@ Boundaries: new skills link to existing ones instead of repeating them. **Robust
 | Privacy and data governance | `agent-privacy-and-memory` (proposed), `secrets-and-sensitive-data` | protecting privacy across extended interactions | privacy, security and safety |
 | Transparency | `agent-transparency` (proposed), `ai-change-review` | transparency | identification; disclosure and explainability |
 | Diversity, non-discrimination and fairness | `impact-on-people` (proposed) | — | — |
-| Societal and environmental well-being | `impact-on-people` (proposed), where material | — | — |
+| Societal and environmental well-being | `impact-on-people` (proposed), only where effects are material | — | — |
 | Accountability | `accountability-and-redress` (proposed), `change-evidence`, incident runbook | — | accountability |
 | — | `human-oversight` (asking when a task is ambiguous), `impact-on-people` | aligning with human values and expectations | — |
- Gaps: no Anthropic principle or IEEE-USA heading covers fairness or societal effects, so `impact-on-people` must rest on public sources (HLEG with ALTAI, UNESCO Recommendation; the Council of Europe HUDERIA methodology will be added once verified, which was not possible in this phase). Environmental effects are covered only as a screening question, not measured.
 
-**Connection points for AI governance.** *Records* the ethics skills will produce, as drafts with empty decision fields: impact screening record, oversight design record (with a realistic reviewer-workload estimate), disclosure and explanation matrix, memory and data-flow record, agent accountability record. They link to the existing change record, threat model and permission matrix. *Roles* from the [approval matrix](approval-matrix.md) (Polish names, English gloss proposed): Recenzent (reviewer), Właściciel techniczny (technical owner), Właściciel kontroli (control owner), Właściciel bezpieczeństwa / systemu (security or system owner), Właściciel danych / publikacji (data or publication owner), Osoba z odpowiednim umocowaniem (person with appropriate authority). Missing: an **accountable agent owner** with authority to pause the agent. *Decisions left open:* autonomy tiers and review cadence; risk appetite and who accepts residual risk to people; legal classification (prohibited practice, high-risk system, fundamental rights impact assessment), always a human decision, with indicative AI Act references in the [AI Act mapping](ai-act-mapping.md); data-protection roles and when to involve the data protection officer; who owns communication and AI literacy; agent register, audit and incident reporting lines.
+Gaps shown in the table: no Anthropic principle or IEEE-USA heading covers fairness or societal effects, so the rules of `impact-on-people` must rest on public sources (HLEG with ALTAI, UNESCO Recommendation; the Council of Europe HUDERIA methodology will be added once verified, which was not possible in this phase). Environmental effects are covered only as a screening question; the kit does not measure them.
 
-**Sources:** versions, licences and check dates in [SOURCES.md](../SOURCES.md#ethical-use-of-ai-agents). Cited by title and section; no text copied or adapted.
+### Connection points for AI governance
+
+The kit owner will write the AI governance strand. This page only names the places where it will connect.
+
+**Records** the ethics skills will produce (drafts with empty decision fields): impact screening record, oversight design record (with a realistic estimate of the approver's workload), disclosure and explanation matrix, memory and data-flow record, agent accountability record. They link to the existing records, the [change record](change-record.md#english), the threat model and the permission matrix, without duplicating them.
+
+**Roles** from the [approval matrix](approval-matrix.md#english) (Polish names, proposed English gloss): Recenzent (reviewer), Właściciel techniczny (technical owner), Właściciel kontroli (control owner), Właściciel bezpieczeństwa / systemu (security or system owner), Właściciel danych / publikacji (data or publication owner), Osoba z odpowiednim umocowaniem (person with appropriate authority). Missing: an **accountable agent owner** who can pause the agent; where that role sits is an AI governance decision.
+
+**Decisions deliberately left open:**
+
+- agent autonomy tiers and how often they are reviewed;
+- risk appetite and who accepts residual risk to people;
+- legal classification of a use (prohibited practice, high-risk system, fundamental rights impact assessment): always a human decision; AI Act references in the kit are indicative ([AI Act mapping](ai-act-mapping.md));
+- data-protection roles and when to involve the data protection officer;
+- who is responsible for informing people and for AI literacy;
+- agent register, audit and incident reporting lines.
+
+### Sources
+
+Sources of this page, their versions, licences and check dates: [SOURCES.md](../SOURCES.md#ethical-use-of-ai-agents). Sources are cited by title and section; no text has been copied or adapted.
