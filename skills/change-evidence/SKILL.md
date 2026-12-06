@@ -28,6 +28,7 @@ An evidence record written by an assistant **documents** checks and decisions. I
 5. Record every check: tests, static analysis, dependency scan, secret scan, configuration review. For each: tool, version, result, link to output.
 6. Record dependency changes from the `secure-dependencies` table and whether the SBOM was updated.
 7. Record skills and instruction files that were active, with their version or commit.
+   Link records produced by the ethics skills (impact screening, oversight design, disclosure matrix, memory and data-flow record, accountability record) instead of copying them.
 8. List open issues and accepted risks.
 9. List required approvals by role. Leave name, decision and date empty.
 10. Record the base commit and branch. The final commit and the pull-request link are added by CI or the reviewer if you cannot add them.
