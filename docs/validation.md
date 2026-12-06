@@ -1,5 +1,15 @@
 # Weryfikacja / Validation record
 
+## Nurt etyczny, faza 2 / Ethics strand, phase 2 (2026-12-06)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Pięć skilli i szablonów / five skills and templates | napisane; 50–58 linii na skill; każda reguła wskazuje kontrolę i zapis albo jest oznaczona jako ocena zestawu / written; each rule names a control and a record |
+| Odwołania w skillach / references in skills | tylko źródła sprawdzone 6.12.2026 (`SOURCES.md`); artykuły AI Act i RODO z listy sprawdzonej w fazie 1 / only sources verified on 6 Dec 2026 |
+| Kontrola wyzwalaczy / trigger check | 12 przykładowych zadań wobec 13 opisów, ręcznie, przez model; tabela w opisie PR; nie testowano wczytywania w narzędziach / 12 sample tasks against 13 descriptions, by a model; loading in tools not tested |
+| Zmiany w istniejących skillach / changes to existing skills | po jednej linii odsyłacza w 4 plikach; żadna reguła nie zmieniona / one cross-reference line in 4 files; no rule changed |
+| Nie wykonano / not done | niezależny przegląd skilli przez osobę z kompetencjami w etyce AI; scenariusze ewaluacji (faza 3); próba z agentem / independent expert review; evaluation scenarios (phase 3); agent trial |
+
 ## Nurt etyczny, faza 1 / Ethics strand, phase 1 (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |

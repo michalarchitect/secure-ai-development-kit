@@ -2,7 +2,7 @@
 
 [Start](start-here.md) · [English](#english)
 
-**Status: projekt (faza 1 z 3).** Ta strona opisuje nowy, trzeci nurt zestawu: obok bezpieczeństwa (osiem istniejących skilli) i przyszłego nurtu ładu AI (governance). Pięć skilli wymienionych niżej to **propozycje nazw**; jeszcze nie istnieją. Strona nie twierdzi, że jakikolwiek system, zespół lub produkt jest etyczny, godny zaufania albo spełnia wymagania przepisów. Opisuje, jakie pytania zadać, jaką kontrolą je obsłużyć i jaki zapis ma pokazać, że kontrolę wykonano.
+**Status: projekt (faza 2 z 3).** Ta strona opisuje trzeci nurt zestawu: obok bezpieczeństwa (osiem skilli) i przyszłego nurtu ładu AI (governance). Pięć skilli etycznych opisanych niżej jest w katalogu `skills/`; ćwiczenia, słownik i scenariusze testowe przyjdą w fazie 3. Skille nie przeszły jeszcze niezależnego przeglądu. Strona nie twierdzi, że jakikolwiek system, zespół lub produkt jest etyczny, godny zaufania albo spełnia wymagania przepisów. Opisuje, jakie pytania zadać, jaką kontrolą je obsłużyć i jaki zapis ma pokazać, że kontrolę wykonano.
 
 ## Po co ten nurt
 
@@ -17,13 +17,13 @@ Zasady z README obowiązują także tutaj: instrukcja nie jest zabezpieczeniem, 
 
 ## Jeden kręgosłup dla bezpieczeństwa, etyki i ładu AI
 
-| Pytanie | Nurt bezpieczeństwa (istnieje) | Nurt etyczny (proponowany skill) | Punkt styku z ładem AI (do zbudowania później) |
+| Pytanie | Nurt bezpieczeństwa (istnieje) | Nurt etyczny (skill) | Punkt styku z ładem AI (do zbudowania później) |
 |---|---|---|---|
-| Co agent może zrobić? | [`agent-permissions`](../skills/agent-permissions/SKILL.md): narzędzia, poświadczenia, bramki zatwierdzeń, wyłącznik | `human-oversight`: czy każda bramka jest rzeczywista (co widzi osoba zatwierdzająca, ile ma czasu, czy ma kompetencje i prawo odmówić, czy zatrzymanie przetestowano) | Kto ustala poziomy autonomii i jak często są przeglądane |
-| Co może pójść źle? | [`agent-threat-model`](../skills/agent-threat-model/SKILL.md): szkoda z udziałem przeciwnika | `impact-on-people`: szkoda bez przeciwnika (niesprawiedliwość, wykluczenie, manipulacja, nadmierne poleganie na AI, skutki dla pracowników) | Apetyt na ryzyko i kto akceptuje ryzyko szczątkowe |
-| Co agent czyta i zapamiętuje? | [`untrusted-content`](../skills/untrusted-content/SKILL.md), [`secrets-and-sensitive-data`](../skills/secrets-and-sensitive-data/SKILL.md) | `agent-privacy-and-memory`: co budowany lub konfigurowany agent pamięta, wywnioskowuje i przenosi między zadaniami | Role i rejestry ochrony danych |
-| Co wiedzą ludzie? | [`ai-change-review`](../skills/ai-change-review/SKILL.md): rzetelny raport dla recenzenta | `agent-transparency`: informacja dla ludzi, wyjaśnienie, oznaczanie treści generowanych, uczciwe opisy możliwości | Obowiązki informacyjne i kompetencje w zakresie AI |
-| Kto odpowiada i jaki jest dowód? | [`change-evidence`](../skills/change-evidence/SKILL.md), [`sbom-and-provenance`](../skills/sbom-and-provenance/SKILL.md), [procedura incydentu](incident-runbook.md) | `accountability-and-redress`: wskazany właściciel, zapis tożsamości agenta, przegląd, odwołanie i środek naprawczy dla osób, których dotyczy działanie agenta | Rejestr agentów, audyt, ścieżki zgłaszania incydentów |
+| Co agent może zrobić? | [`agent-permissions`](../skills/agent-permissions/SKILL.md): narzędzia, poświadczenia, bramki zatwierdzeń, wyłącznik | [`human-oversight`](../skills/human-oversight/SKILL.md): czy każda bramka jest rzeczywista (co widzi osoba zatwierdzająca, ile ma czasu, czy ma kompetencje i prawo odmówić, czy zatrzymanie przetestowano) | Kto ustala poziomy autonomii i jak często są przeglądane |
+| Co może pójść źle? | [`agent-threat-model`](../skills/agent-threat-model/SKILL.md): szkoda z udziałem przeciwnika | [`impact-on-people`](../skills/impact-on-people/SKILL.md): szkoda bez przeciwnika (niesprawiedliwość, wykluczenie, manipulacja, nadmierne poleganie na AI, skutki dla pracowników) | Apetyt na ryzyko i kto akceptuje ryzyko szczątkowe |
+| Co agent czyta i zapamiętuje? | [`untrusted-content`](../skills/untrusted-content/SKILL.md), [`secrets-and-sensitive-data`](../skills/secrets-and-sensitive-data/SKILL.md) | [`agent-privacy-and-memory`](../skills/agent-privacy-and-memory/SKILL.md): co budowany lub konfigurowany agent pamięta, wywnioskowuje i przenosi między zadaniami | Role i rejestry ochrony danych |
+| Co wiedzą ludzie? | [`ai-change-review`](../skills/ai-change-review/SKILL.md): rzetelny raport dla recenzenta | [`agent-transparency`](../skills/agent-transparency/SKILL.md): informacja dla ludzi, wyjaśnienie, oznaczanie treści generowanych, uczciwe opisy możliwości | Obowiązki informacyjne i kompetencje w zakresie AI |
+| Kto odpowiada i jaki jest dowód? | [`change-evidence`](../skills/change-evidence/SKILL.md), [`sbom-and-provenance`](../skills/sbom-and-provenance/SKILL.md), [procedura incydentu](incident-runbook.md) | [`accountability-and-redress`](../skills/accountability-and-redress/SKILL.md): wskazany właściciel, zapis tożsamości agenta, przegląd, odwołanie i środek naprawczy dla osób, których dotyczy działanie agenta | Rejestr agentów, audyt, ścieżki zgłaszania incydentów |
 
 Granice:
 
@@ -38,16 +38,16 @@ Tabela zestawia siedem wymagań z *Ethics Guidelines for Trustworthy AI* grupy e
 
 | Wymaganie HLEG | Skill zestawu | Anthropic (zasada) | IEEE-USA (nagłówek) |
 |---|---|---|---|
-| Przewodnia rola i nadzór człowieka | `human-oversight` (proponowany), `agent-permissions` | ludzie zachowują kontrolę | — |
+| Przewodnia rola i nadzór człowieka | `human-oversight`, `agent-permissions` | ludzie zachowują kontrolę | — |
 | Solidność techniczna i bezpieczeństwo | osiem skilli bezpieczeństwa | zabezpieczenie interakcji agentów | prywatność, ochrona i bezpieczeństwo |
-| Ochrona prywatności i zarządzanie danymi | `agent-privacy-and-memory` (proponowany), `secrets-and-sensitive-data` | ochrona prywatności w długich interakcjach | prywatność, ochrona i bezpieczeństwo |
-| Przejrzystość | `agent-transparency` (proponowany), `ai-change-review` | przejrzystość | identyfikacja; ujawnianie i wyjaśnialność |
-| Różnorodność, niedyskryminacja i sprawiedliwość | `impact-on-people` (proponowany) | — | — |
-| Dobrostan społeczny i środowiskowy | `impact-on-people` (proponowany), tylko gdy skutki są istotne | — | — |
-| Odpowiedzialność | `accountability-and-redress` (proponowany), `change-evidence`, procedura incydentu | — | odpowiedzialność |
+| Ochrona prywatności i zarządzanie danymi | `agent-privacy-and-memory`, `secrets-and-sensitive-data` | ochrona prywatności w długich interakcjach | prywatność, ochrona i bezpieczeństwo |
+| Przejrzystość | `agent-transparency`, `ai-change-review` | przejrzystość | identyfikacja; ujawnianie i wyjaśnialność |
+| Różnorodność, niedyskryminacja i sprawiedliwość | `impact-on-people` | — | — |
+| Dobrostan społeczny i środowiskowy | `impact-on-people`, tylko gdy skutki są istotne | — | — |
+| Odpowiedzialność | `accountability-and-redress`, `change-evidence`, procedura incydentu | — | odpowiedzialność |
 | — | `human-oversight` (pytanie przy niejasnym zadaniu), `impact-on-people` | dopasowanie do ludzkich wartości i oczekiwań | — |
 
-Luki widoczne w tabeli: sprawiedliwości i skutków społecznych nie obejmuje żadna zasada Anthropic ani nagłówek IEEE-USA, więc reguły `impact-on-people` muszą opierać się na źródłach publicznych (HLEG z listą ALTAI, Rekomendacja UNESCO; metodykę HUDERIA Rady Europy dodamy po weryfikacji, której w tej fazie nie udało się wykonać). Skutki środowiskowe zestaw obejmuje tylko jako pytanie przesiewowe; nie mierzy ich.
+Luki widoczne w tabeli: sprawiedliwości i skutków społecznych nie obejmuje żadna zasada Anthropic ani nagłówek IEEE-USA, więc reguły `impact-on-people` muszą opierać się na źródłach publicznych (HLEG z listą ALTAI, Rekomendacja UNESCO). Skutki środowiskowe zestaw obejmuje tylko jako pytanie przesiewowe; nie mierzy ich.
 
 ## Punkty styku z ładem AI
 
@@ -72,7 +72,7 @@ Nurt ładu AI napisze właściciel zestawu. Ta strona tylko nazywa miejsca, w kt
 
 ## English
 
-**Status: draft (phase 1 of 3).** This page describes a new, third strand of the kit, next to security (the eight existing skills) and a future AI governance strand. The five skills named below are **proposed names** and do not exist yet. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows that the control was applied.
+**Status: draft (phase 2 of 3).** This page describes the third strand of the kit, next to security (eight skills) and a future AI governance strand. The five ethics skills described below are in `skills/`; labs, glossary entries and evaluation scenarios follow in phase 3. The skills have not yet had an independent review. The page does not claim that any system, team or product is ethical, trustworthy or meets legal requirements. It describes which questions to ask, which control answers them and which record shows that the control was applied.
 
 ### Why this strand
 
@@ -87,13 +87,13 @@ The README assumptions apply here too: an instruction is not a safeguard; a huma
 
 ### One spine for security, ethics and AI governance
 
-| Question | Security strand (exists) | Ethics strand (proposed skill) | AI governance connection point (to be built later) |
+| Question | Security strand (exists) | Ethics strand (skill) | AI governance connection point (to be built later) |
 |---|---|---|---|
-| What may the agent do? | [`agent-permissions`](../skills/agent-permissions/SKILL.md): tools, credentials, approval gates, kill switch | `human-oversight`: is each gate meaningful (what the approver sees, how much time they have, whether they have the competence and authority to refuse, whether the stop was tested) | Who sets agent autonomy tiers and how often they are reviewed |
-| What can go wrong? | [`agent-threat-model`](../skills/agent-threat-model/SKILL.md): harm with an adversary | `impact-on-people`: harm without an adversary (unfairness, exclusion, manipulation, over-reliance on AI, effects on workers) | Risk appetite and who accepts residual risk |
-| What does the agent read and keep? | [`untrusted-content`](../skills/untrusted-content/SKILL.md), [`secrets-and-sensitive-data`](../skills/secrets-and-sensitive-data/SKILL.md) | `agent-privacy-and-memory`: what a built or configured agent remembers, infers and carries between tasks | Data-protection roles and records |
-| What do people know? | [`ai-change-review`](../skills/ai-change-review/SKILL.md): honest report to the reviewer | `agent-transparency`: disclosure to people, explanation, marking of generated content, honest capability claims | Communication duties and AI literacy |
-| Who answers, and what is the proof? | [`change-evidence`](../skills/change-evidence/SKILL.md), [`sbom-and-provenance`](../skills/sbom-and-provenance/SKILL.md), [incident runbook](incident-runbook.md#english) | `accountability-and-redress`: named owner, agent identity record, review, appeal and remedy for the people the agent's actions affect | Agent register, audit, incident reporting lines |
+| What may the agent do? | [`agent-permissions`](../skills/agent-permissions/SKILL.md): tools, credentials, approval gates, kill switch | [`human-oversight`](../skills/human-oversight/SKILL.md): is each gate meaningful (what the approver sees, how much time they have, whether they have the competence and authority to refuse, whether the stop was tested) | Who sets agent autonomy tiers and how often they are reviewed |
+| What can go wrong? | [`agent-threat-model`](../skills/agent-threat-model/SKILL.md): harm with an adversary | [`impact-on-people`](../skills/impact-on-people/SKILL.md): harm without an adversary (unfairness, exclusion, manipulation, over-reliance on AI, effects on workers) | Risk appetite and who accepts residual risk |
+| What does the agent read and keep? | [`untrusted-content`](../skills/untrusted-content/SKILL.md), [`secrets-and-sensitive-data`](../skills/secrets-and-sensitive-data/SKILL.md) | [`agent-privacy-and-memory`](../skills/agent-privacy-and-memory/SKILL.md): what a built or configured agent remembers, infers and carries between tasks | Data-protection roles and records |
+| What do people know? | [`ai-change-review`](../skills/ai-change-review/SKILL.md): honest report to the reviewer | [`agent-transparency`](../skills/agent-transparency/SKILL.md): disclosure to people, explanation, marking of generated content, honest capability claims | Communication duties and AI literacy |
+| Who answers, and what is the proof? | [`change-evidence`](../skills/change-evidence/SKILL.md), [`sbom-and-provenance`](../skills/sbom-and-provenance/SKILL.md), [incident runbook](incident-runbook.md#english) | [`accountability-and-redress`](../skills/accountability-and-redress/SKILL.md): named owner, agent identity record, review, appeal and remedy for the people the agent's actions affect | Agent register, audit, incident reporting lines |
 
 Boundaries:
 
@@ -108,16 +108,16 @@ The table sets the seven requirements of the *Ethics Guidelines for Trustworthy 
 
 | HLEG requirement | Kit skill | Anthropic (principle) | IEEE-USA (heading) |
 |---|---|---|---|
-| Human agency and oversight | `human-oversight` (proposed), `agent-permissions` | keeping humans in control | — |
+| Human agency and oversight | `human-oversight`, `agent-permissions` | keeping humans in control | — |
 | Technical robustness and safety | the eight security skills | securing agents' interactions | privacy, security and safety |
-| Privacy and data governance | `agent-privacy-and-memory` (proposed), `secrets-and-sensitive-data` | protecting privacy across extended interactions | privacy, security and safety |
-| Transparency | `agent-transparency` (proposed), `ai-change-review` | transparency | identification; disclosure and explainability |
-| Diversity, non-discrimination and fairness | `impact-on-people` (proposed) | — | — |
-| Societal and environmental well-being | `impact-on-people` (proposed), only where effects are material | — | — |
-| Accountability | `accountability-and-redress` (proposed), `change-evidence`, incident runbook | — | accountability |
+| Privacy and data governance | `agent-privacy-and-memory`, `secrets-and-sensitive-data` | protecting privacy across extended interactions | privacy, security and safety |
+| Transparency | `agent-transparency`, `ai-change-review` | transparency | identification; disclosure and explainability |
+| Diversity, non-discrimination and fairness | `impact-on-people` | — | — |
+| Societal and environmental well-being | `impact-on-people`, only where effects are material | — | — |
+| Accountability | `accountability-and-redress`, `change-evidence`, incident runbook | — | accountability |
 | — | `human-oversight` (asking when a task is ambiguous), `impact-on-people` | aligning with human values and expectations | — |
 
-Gaps shown in the table: no Anthropic principle or IEEE-USA heading covers fairness or societal effects, so the rules of `impact-on-people` must rest on public sources (HLEG with ALTAI, UNESCO Recommendation; the Council of Europe HUDERIA methodology will be added once verified, which was not possible in this phase). Environmental effects are covered only as a screening question; the kit does not measure them.
+Gaps shown in the table: no Anthropic principle or IEEE-USA heading covers fairness or societal effects, so the rules of `impact-on-people` must rest on public sources (HLEG with ALTAI, UNESCO Recommendation). Environmental effects are covered only as a screening question; the kit does not measure them.
 
 ### Connection points for AI governance
 
