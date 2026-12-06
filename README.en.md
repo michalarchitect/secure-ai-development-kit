@@ -42,7 +42,7 @@ The kit is not designed to assess whether an organisation meets legal requiremen
 
 | Goal | Start | Outcome |
 |---|---|---|
-| Understand the risks without coding | [Four short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM |
+| Understand the risks without coding | [Five short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM, and see who an agent affects and where a human decides |
 | Inspect a complete code change | [First safe change](examples/README.md#english) | Code, tests and a sample evidence record |
 | Agree team rules | [Team policy](docs/team-policy.md#english), [contract clauses and policy templates](docs/ai-contract-and-policy-templates.md#english) | Templates to adapt |
 | Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |

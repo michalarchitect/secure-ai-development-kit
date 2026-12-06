@@ -3,7 +3,8 @@
 ## Unreleased
 
 Added
-- Ethics strand (phases 1–2): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
+- Ethics strand (phases 1–3): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
+- Phase 3: lab 5 (who a customer-support agent affects, where a human decides, what the customer is told); five glossary entries (human oversight, disclosure, affected person, redress, over-reliance); a marked, not adopted proposal block in `docs/team-policy.md` on ethical use of coding agents in a team; evaluation scenarios 22–27 with offline fixtures in `examples/evaluation-cases.json` (prepared, not run)
 
 Changed
 - One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
