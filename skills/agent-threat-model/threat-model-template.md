@@ -28,6 +28,7 @@ Link to permission matrix:
 ## 5. Threats
 
 Impact: C = confidentiality, I = integrity, A = availability, P = people.
+Where P applies, link the impact screening record from [impact-on-people](../impact-on-people/SKILL.md).
 
 | Threat family | Public anchor | Applies? | Attack path | Impact (C/I/A/P) | Controls in place (where implemented) | Planned controls | Decision (mitigated / accepted by / open) |
 |---|---|---|---|---|---|---|---|
