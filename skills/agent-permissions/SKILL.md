@@ -49,6 +49,7 @@ An agent started by a workflow (for example to triage issues, answer review comm
    - *approve*: a named role must approve before execution
    - *forbidden*: not available to the agent at all
 5. **Define approval gates.** For every *approve* action: who approves, what they see (exact action and parameters, not a summary written by the agent), and what happens on timeout (default: do not act).
+   Check that each gate is workable with `human-oversight` (approval view, reviewer workload, authority to refuse, tested stop).
 6. **Limit blast radius.** Rate limits, spend limits, maximum number of steps, allowed domains, allowed recipients, per-environment separation.
 7. **Multi-agent setups.** Agents authenticate to each other; a message from another agent is untrusted input, not a command. Define what stops a failure in one agent from propagating.
 8. **Kill switch.** Document how to stop the agent and revoke its credentials, and who may do it.

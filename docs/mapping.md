@@ -43,6 +43,18 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | `sbom-and-provenance` | ASI04 | 4.4; ENISA SBOM advisory 1.2 (SBOM for AI out of scope), 2.1.1 (data model), 2.1.2–2.1.3, 2.2, 3.1–3.2 (threats, risks), 4 | Annex I Part II points 1–3 and 6; Annex VII points 2(b) and 8; Art. 13(5), 13(13), 13(24), 13(25), Art. 31; recital 77. Details: `skills/sbom-and-provenance/sbom-cra-checklist.md` |
 | `AGENTS.md` | ASI01, ASI10 | 2.1.4, 4.2, 3.3 (governance and assurance risks: inconsistent security instructions, unclear accountability) | Art. 13 |
 
+### Ethics strand (indicative)
+
+| Skill | HLEG requirement (2019) and ALTAI | Other public sources | EU law (indicative) |
+|---|---|---|---|
+| `impact-on-people` | Diversity, non-discrimination and fairness; societal and environmental well-being | UNESCO Recommendation (cited only); NIST AI RMF MAP; IMDA agentic framework | AI Act Arts. 5, 27; GDPR Arts. 22, 35 |
+| `human-oversight` | Human agency and oversight | IMDA agentic framework; CISA *Careful Adoption*; OWASP ASI09 | AI Act Arts. 14, 26; GDPR Art. 22 |
+| `agent-transparency` | Transparency | Commission Art. 50 guidelines and Code of Practice on marking and labelling | AI Act Arts. 13, 50, 86 |
+| `agent-privacy-and-memory` | Privacy and data governance | AEPD agentic AI guidance (V1.2); EDPS TechSonar 2025-2026 | GDPR Arts. 5, 25, 35 |
+| `accountability-and-redress` | Accountability | NIST AI RMF GOVERN, MANAGE; NIST CAISI and NCCoE (drafts); IMDA agentic framework | AI Act Arts. 26, 86; GDPR Art. 22 |
+
+Technical robustness and safety is covered by the security skills in the matrix above. Vendor and professional-body material (Anthropic, IEEE-USA) illustrates practice and is not the basis of any rule.
+
 ## Coverage gaps
 
 | Topic | Why not covered yet |

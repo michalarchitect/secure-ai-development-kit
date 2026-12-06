@@ -11,7 +11,7 @@ This mapping connects kit controls to potentially relevant obligations under Reg
 ## When the AI Act is relevant
 
 - The AI Act applies to the **AI system or model you build or deploy**, not to ordinary software merely because an AI coding assistant helped write it.
-- Assess the coding assistant separately: the organisation using it is normally a **deployer** of that AI system (Art. 26 duties only if the use falls into a regulated category; Art. 4 AI literacy applies to all providers and deployers).
+- Assess the coding assistant separately: the organisation using it is normally a **deployer** of that AI system (Art. 26 duties only if the use falls into a regulated category; Art. 4, as amended by Regulation (EU) 2026/1744, requires all providers and deployers to take measures that support AI literacy).
 - Assess the product you build: intended purpose, risk class (Art. 6, Annexes I and III), transparency duties (Art. 50), GPAI duties if you provide a general-purpose AI model (Arts. 53, 55).
 - For high-risk AI systems that are also products with digital elements, meeting the CRA essential requirements can demonstrate the cybersecurity requirements of AI Act Art. 15 (CRA Art. 12).
 
@@ -38,13 +38,18 @@ Record the role per system, product and processing activity. A role under one re
 | `ai-change-review` | Arts. 9, 11, 14, 15, 25 | Review changes, risks and shifts of responsibility. |
 | `change-evidence` | Arts. 11, 12, 18, 19, 26; Annex IV | Traceability, logs and technical documentation. |
 | `sbom-and-provenance` | Arts. 9, 11, 15, 25; Annex IV | Component, model and dataset identity and build origin. |
+| `impact-on-people` | Arts. 5, 27 | Screen for practices that may be prohibited and record impact on people; whether Art. 27 applies (certain deployers of high-risk systems) is a human decision. |
+| `human-oversight` | Arts. 14, 26 | Make oversight of high-risk systems workable: approval view, competence, authority, tested stop. |
+| `agent-transparency` | Arts. 13, 50, 86 | Disclosure, marking of generated content, explanation of individual decisions. |
+| `agent-privacy-and-memory` | GDPR Arts. 5, 25, 35 (no specific AI Act article mapped) | Data governance for agent memory and logs. |
+| `accountability-and-redress` | Arts. 26, 86; GDPR Art. 22 | Named owner, traceability, human review and appeal for affected people. |
 | `AGENTS.md` | Arts. 4, 9, 14, 15, 26 | Operating rules, oversight boundaries, AI literacy support. |
 
 ## Application dates
 
 AI Act (as amended by Regulation (EU) 2026/1744, in force 27 July 2026):
 
-- 2 February 2025: general provisions incl. Art. 4 (AI literacy) and prohibited practices. Art. 4 now requires measures that support AI literacy.
+- 2 February 2025: general provisions incl. Art. 4 (AI literacy) and prohibited practices. Since Regulation (EU) 2026/1744, Art. 4 requires providers and deployers to take measures that support AI literacy (see above).
 - 2 August 2025: obligations for general-purpose AI models.
 - 2 December 2027: high-risk obligations for Annex III systems.
 - 2 August 2028: high-risk obligations for Annex I systems.
