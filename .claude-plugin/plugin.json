@@ -2,7 +2,7 @@
   "name": "secure-ai-kit",
   "displayName": "Secure AI Development Kit",
   "version": "0.6.0",
-  "description": "Agent skills for safer work with AI coding assistants: dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance. Educational material, not legal advice.",
+  "description": "Agent skills for safer work with AI coding assistants: dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance, plus ethical use of agents (impact on people, human oversight, transparency, privacy and memory, accountability and redress). Educational material, not legal advice.",
   "author": {
     "name": "Michał Nowakowski",
     "url": "https://www.legalarchitect.pl"
