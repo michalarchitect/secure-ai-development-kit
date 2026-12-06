@@ -18,6 +18,14 @@ How to read this table: each skill *supports the implementation of* the practice
 | Regulation (EU) 2024/2847 (CRA) | as published | Indicative links only |
 | Commission CRA guidance C(2026) 5252 and Implementing Regulation (EU) 2025/2392 | 27 July 2026; 2025 | Context for scope and product classification; guidance not legally binding |
 | Other guidance (CISA agentic AI, MCP specification, OWASP MCP guides and cheat sheet, OpenSSF, OWASP AI Testing Guide) | see `SOURCES.md` | Cited by title in skills |
+| AI HLEG Ethics Guidelines for Trustworthy AI; ALTAI | 8 April 2019; 17 July 2020 | Backbone of `docs/trustworthy-agents.md` (ethics strand, draft); checked 6 Dec 2026 |
+| Commission Article 50 guidelines C/2026/6005; Code of Practice on marking and labelling of AI-generated content | OJ 12 November 2026; 10 June 2026 | Planned `agent-transparency`; guidelines not binding, code voluntary |
+| AEPD, agentic AI and data protection; EDPS TechSonar 2025-2026 | V1.2, February 2026; November 2025 | Planned `agent-privacy-and-memory` |
+| NIST AI RMF 1.0 (AI 100-1) and Generative AI Profile (AI 600-1) | January 2023; July 2024 (revision announced) | Anchors for governance connection points |
+| NIST CAISI AI Agent Standards Initiative; NCCoE agent identity concept paper | February 2026; initial public draft, 5 February 2026 | Work in progress, planned `accountability-and-redress` |
+| IMDA Model AI Governance Framework for Agentic AI | updated 20 May 2026 | Human accountability; version label not confirmed |
+| OECD agentic AI papers; UNESCO Recommendation on the Ethics of AI | 2026; 23 November 2021 | Definitions and values anchor; cited only |
+| IEEE-USA Principles for Trustworthy Agentic AI Systems; Anthropic agent framework and *Trustworthy agents in practice* | June 2026; 4 August 2025, 9 April 2026 | Illustration only, not the sole basis of a rule |
 
 ISO/IEC 27090:2026 is not mapped. It served as general background for the choice of topics. This kit contains no text from the standard and no references to its clauses.
 

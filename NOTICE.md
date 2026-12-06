@@ -33,9 +33,11 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 9. **EU legal acts**: Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744, Regulation (EU) 2024/2847 (Cyber Resilience Act) and Commission Implementing Regulation (EU) 2025/2392, referenced by article and annex. Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
 
-No content of ISO/IEC standards, including ISO/IEC 27090, is included.
+10. **Ethical use of AI agents** (AI HLEG Ethics Guidelines and ALTAI, European Commission Article 50 guidelines and Code of Practice, EDPS, AEPD, NIST, IMDA, OECD, UNESCO, IEEE-USA, Anthropic, GDPR and the Charter of Fundamental Rights): listed in [SOURCES.md](SOURCES.md#ethical-use-of-ai-agents) with check dates; cited by title, section or article; no text has been adapted. UNESCO material (CC BY-NC-SA) is cited only.
 
-"OWASP", "ENISA", "NIST", "CISA", "OpenSSF", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
+No content of ISO/IEC standards, including ISO/IEC 27090, and no content of IEEE standards is included.
+
+"OWASP", "ENISA", "NIST", "CISA", "OpenSSF", "OECD", "UNESCO", "IEEE", "Anthropic", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
 
 ## Zastrzeżenia / Disclaimers
 

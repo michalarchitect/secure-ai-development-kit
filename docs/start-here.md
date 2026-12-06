@@ -26,10 +26,12 @@ Nie wiesz, czym jest terminal? Wykonaj ścieżkę bez kodowania albo poproś tec
 
 Zacznij od jednego projektu i jednego narzędzia. Wspólnie wypełnijcie [politykę](team-policy.md) i [macierz decyzji](approval-matrix.md). Wybierzcie osobę zatwierdzającą. Zróbcie [pilotaż](pilot-and-roadmap.md), zanim rozszerzycie zasady na całą organizację.
 
+Agent rozmawia z ludźmi, przygotowuje decyzje o nich albo przetwarza ich dane? Zobacz [etyczne użycie agentów AI](trustworthy-agents.md) (projekt).
+
 ## English
 
 You can use this kit without programming or installing anything. Read the [glossary](glossary.md), complete the [paper-based labs](labs.md#english), then ask four questions about the next AI-assisted task: **What changed? What was checked? What was not checked? Who decides?** Your first success is distinguishing a reassuring sentence from an actual check result.
 
 For coding: open the [example](../examples/README.md#english) in an isolated folder without company data; run its tests; follow the [loading check](tool-compatibility.md#english); apply the [minimum tool configuration](tool-configuration.md#english); request only the specified change; inspect the diff and test output; complete a [change record](change-record.md#english). Compare existing instructions before installing new ones. Leave approval fields blank until a human decides.
 
-Team leads: start with one project and one assistant, agree a [policy](team-policy.md#english) and [approval matrix](approval-matrix.md#english), name a reviewer and run a [pilot](pilot-and-roadmap.md#english). Nontechnical readers may do the paper exercise or work through the code example with a technical colleague.
+Team leads: start with one project and one assistant, agree a [policy](team-policy.md#english) and [approval matrix](approval-matrix.md#english), name a reviewer and run a [pilot](pilot-and-roadmap.md#english). If an agent talks to people, prepares decisions about them or handles their data, see [ethical use of AI agents](trustworthy-agents.md#english) (draft). Nontechnical readers may do the paper exercise or work through the code example with a technical colleague.

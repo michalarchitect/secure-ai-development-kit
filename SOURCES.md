@@ -72,6 +72,41 @@ Cited by title in skills and documents; no text is copied or adapted. OWASP mate
 
 - EU legal text, referenced by article and annex. Links are indicative.
 
+## Ethical use of AI agents
+
+Sources for [docs/trustworthy-agents.md](docs/trustworthy-agents.md) and the planned ethics skills. Checked on the publishers' own pages on 6 December 2026. All are cited by title, section or article; **no text is copied or adapted**, whatever the licence. Where a licence is stated it is recorded; where none is stated, the default is citation only.
+
+### EU law (indicative references by article)
+
+- Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI; adopted 8 July 2026, OJ L 24 July 2026, in force 27 July 2026), https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng. Articles considered: 4 (AI literacy), 5 (prohibited practices), 13, 14 (human oversight), 26 (deployers of high-risk systems), 27 (fundamental rights impact assessment), 50 (transparency), 86 (explanation of individual decisions). Art. 4 as amended requires providers and deployers to take measures to *support* AI literacy, without guaranteeing a level for any person; Arts. 5, 27 and 50 were also amended. Arts. 13, 14, 26, 27 and 86 attach to high-risk systems; Art. 27 applies only to certain deployers. Checked against the amending act; no official consolidated text was opened.
+- Regulation (EU) 2016/679 (GDPR), OJ L 119, 4.5.2016, https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng. Articles 5, 22, 25, 35.
+- Charter of Fundamental Rights of the European Union, OJ C 326, 26.10.2012 (2012/C 326/02). Named as the basis of the HLEG guidelines.
+- Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
+
+### Public bodies and intergovernmental guidance
+
+- High-Level Expert Group on AI, *Ethics Guidelines for Trustworthy AI*, 8 April 2019 (DOI 10.2759/346720), https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai; and *Assessment List for Trustworthy Artificial Intelligence (ALTAI) for self-assessment*, 17 July 2020 (DOI 10.2759/002360), https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment. The item pages state no licence; the Commission's general reuse policy (Decision 2011/833/EU) was not confirmed for these items, so they are cited only. ALTAI is preferred to the 2019 pilot list.
+- European Commission, *Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689*, C/2026/6005 (Commission page 20 July 2026; OJ 12 November 2026; not legally binding), https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng; and *Code of Practice on marking and labelling of AI-generated content*, 10 June 2026, voluntary, https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content (news page; the code itself was not opened).
+- European Data Protection Supervisor, *Towards trustworthy AI in the EU public administration: The EDPS Compass for its new role under the AI Act*, 17 March 2026 (date from the page address and file name), https://www.edps.europa.eu/data-protection/our-work/publications/ai-act/2026-03-17-towards-trustworthy-ai-eu-public-administration-edps-compass-its-new-role-under-ai-act_en. Context only; sets no requirements and no skill is mapped to it.
+- European Data Protection Supervisor, *TechSonar 2025-2026* (agentic AI and coding assistants among six trends), November 2025, https://www.edps.europa.eu/data-protection/our-work/publications/reports/2025-11-24-techsonar-2025-2026_en. Context.
+- Agencia Española de Protección de Datos (AEPD), *Inteligencia artificial agéntica desde la perspectiva de protección de datos*, V1.2, February 2026 (the cover reads V1.2, not V1.1), Spanish, https://www.aepd.es/guias/orientaciones-ia-agentica.pdf. No licence stated.
+- NIST, *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1, 26 January 2023, and *Generative Artificial Intelligence Profile*, NIST AI 600-1, 26 July 2024, https://www.nist.gov/itl/ai-risk-management-framework. The page says the framework is being revised. Functions GOVERN, MAP, MEASURE, MANAGE used as anchors for governance connection points.
+- NIST Center for AI Standards and Innovation (CAISI), AI Agent Standards Initiative, launched February 2026, https://www.nist.gov/caisi/ai-agent-standards-initiative (on 6 December 2026 the page title read "SI Agent Standards Initiative"); and NCCoE, *Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization*, concept paper, initial public draft, 5 February 2026 (comments closed 2 April 2026), https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd. Work in progress; mentioned as such.
+- Infocomm Media Development Authority (IMDA), Singapore, *Model AI Governance Framework for Agentic AI*, launched January 2026, updated 20 May 2026 with case studies, https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/updated-model-ai-governance-framework-for-agentic-ai. Version label "v1.5" and reuse terms not confirmed.
+- OECD, *The agentic AI landscape and its conceptual foundations* (DOI 10.1787/396cf758-en) and *Agentic AI in organisations: Early insights from practitioner interviews* (DOI 10.1787/1257a26f-en; oecd.ai page dated 24 September 2026). Titles and DOIs confirmed from the OECD files; series numbers, publication dates and licences not confirmed (the OECD landing pages showed a bot check). Cited only.
+- UNESCO, *Recommendation on the Ethics of Artificial Intelligence*, adopted 23 November 2021, https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence. The UNESCO Digital Library record lists a CC BY-NC-SA licence, so it is cited only.
+- CISA and partners, *Careful Adoption of Agentic AI Services*, 1 May 2026, already listed above. On 6 December 2026 the page title read "Careful Adoption of Agentic SI Services" and the address redirected to https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-si-services.
+
+### Professional bodies and vendors (illustration, not the sole basis of a rule)
+
+- IEEE-USA, *Principles for Trustworthy Agentic AI Systems*, position statement adopted by the IEEE-USA Board of Directors (June 2026), https://ieeeusa.org/assets/public-policy/positions/ai/Principles_for_Trustworthy_Agentic_AI-Sytems_0625.pdf. Headings: identification of AI agents; disclosure and explainability; privacy, security and safety; accountability. Addressed to the U.S. government; states that it does not necessarily reflect the views of IEEE. No reuse terms stated; headings cited only.
+- Anthropic, *Our framework for developing safe and trustworthy agents*, 4 August 2025, https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents (five principles); and *Trustworthy agents in practice*, 9 April 2026, https://www.anthropic.com/research/trustworthy-agents. One vendor's account of practice; no reuse terms stated.
+
+### Not verified in this run (left out)
+
+- Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) and the HUDERIA methodology: the Council of Europe pages showed a bot check that was not bypassed. Add after a manual check.
+- OECD Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449): revision dates not confirmed on the OECD page.
+
 ## Background only (not mapped, not reproduced)
 
 ### ISO/IEC 27090:2026
@@ -80,9 +115,17 @@ Cited by title in skills and documents; no text is copied or adapted. OWASP mate
 - Use here: none of its content. The standard informed the general choice of topics. This kit contains no text, tables, figures or clause references from it.
 - Rule for contributors: do not paste text from the standard into this repository or into any AI tool used to work on it.
 
+### ISO/IEC 42001 and IEEE standards (for example the IEEE 7000 series)
+
+- Same rule as ISO/IEC 27090: no text and no clause references.
+
+### S. Mostafavi, *Trustworthy Agentic AI: A Comprehensive Cybersecurity and Systems Survey on Threat Landscapes, Defense Architectures, and Open Challenges*, arXiv:2609.13731v1, 12 September 2026
+
+- Single-author preprint, CC BY 4.0 on the arXiv page, no journal reference. Background reading for completeness checks only; never the basis for a rule. Regulatory mappings and identifiers in it are not reused without checking the primary text.
+
 ## Names and endorsement
 
-"OWASP", "ENISA", "ISO" and "IEC" are names or marks of their owners. They are used descriptively. None of them has endorsed, reviewed or approved this kit.
+"OWASP", "ENISA", "ISO", "IEC", "IEEE", "NIST", "OECD", "UNESCO" and "Anthropic" are names or marks of their owners. They are used descriptively. None of them has endorsed, reviewed or approved this kit.
 
 ## Disclaimer
 
