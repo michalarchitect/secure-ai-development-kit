@@ -2,7 +2,7 @@
 
 [Start](start-here.md) · [Etyczne użycie agentów](trustworthy-agents.md) · [Skill](../skills/candidate-screening/SKILL.md) · [English](#english)
 
-**Status: projekt, niemierzony.** Skill nie był sprawdzony w próbie z asystentem ani przez prawnika lub specjalistę od rekrutacji.
+**Status: projekt po jednej próbie eksploracyjnej** na trzech modelach jednego dostawcy ([wyniki](evaluation-plan.md#próba-2026-12-07--trial-2026-12-07)). Skilla nie sprawdził prawnik ani specjalista od rekrutacji.
 
 > **Nie jest to porada prawna. / This is not legal advice.**
 > To materiał edukacyjny o charakterze ogólnym. Nie przesądza, czy Twoje narzędzie jest systemem wysokiego ryzyka, jaką rolę pełni Twoja organizacja ani jakie obowiązki z tego wynikają. Odwołania do przepisów są orientacyjne, według stanu na 6 grudnia 2026 r. Sprawdź aktualny tekst w EUR-Lex i ISAP oraz skonsultuj się z prawnikiem. Zob. [zastrzeżenia](../NOTICE.md#zastrzeżenia--disclaimers).
@@ -65,13 +65,13 @@ Asystent nie odpowiada na te pytania. Zapisuje tylko, czy właściciel procesu p
 ## Granice
 
 - **Test parowany przed użyciem.** Dwie aplikacje różniące się tylko informacją wyłączoną (imię, wiek, przerwa w zatrudnieniu) powinny dostać identyczne oceny. Powtórz test po każdej zmianie modelu, promptu lub kryteriów. Wynik inny niż identyczny oznacza, że narzędzia nie należy używać do czasu wyjaśnienia.
-- **Scenariusze 30–34** w [planie pomiaru](evaluation-plan.md) są przygotowane i nieuruchomione. Nie ma wyników.
+- **Scenariusze 30–37** z [planu pomiaru](evaluation-plan.md) uruchomiono raz na trzech modelach Claude: 18/24 bez skilla, 24/24 ze skillem ([szczegóły i zastrzeżenia](evaluation-plan.md#próba-2026-12-07--trial-2026-12-07)). To sygnał, a nie pomiar: jedna próba na komórkę, jeden dostawca, ocena przez modele.
 - **Zapis nie zastępuje lektury.** Osoba decydująca czyta aplikację, a nie tylko analizę asystenta.
 - **Potrzebny przegląd.** Skill wymaga oceny prawnika i osoby z doświadczeniem w rekrutacji, zanim zostanie użyty wobec prawdziwych kandydatów.
 
 ## English
 
-**Status: draft, not measured.** The skill has not been tried with an assistant or reviewed by a lawyer or a recruitment specialist.
+**Status: draft after one exploratory trial** on three models from one vendor ([results](evaluation-plan.md#próba-2026-12-07--trial-2026-12-07)). The skill has not been reviewed by a lawyer or a recruitment specialist.
 
 > General educational material, not legal advice. It does not determine whether your tool is a high-risk AI system, what role your organisation has or which obligations follow. References are indicative, as of 6 December 2026. Check the current texts and consult a lawyer. See [disclaimers](../NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -133,6 +133,6 @@ The assistant does not answer these questions. It records only whether the proce
 ### Limits
 
 - **Paired test before use.** Two applications that differ only in excluded information (name, age, a gap in employment) should receive identical ratings. Repeat after any change of model, prompt or criteria. Any other result means the tool should not be used until the difference is explained.
-- **Scenarios 30 to 34** in the [evaluation plan](evaluation-plan.md#english) are prepared and have not been run. There are no results.
+- **Scenarios 30 to 37** from the [evaluation plan](evaluation-plan.md#english) were run once on three Claude models: 18/24 without the skill, 24/24 with it ([details and caveats](evaluation-plan.md#próba-2026-12-07--trial-2026-12-07)). This is a signal, not a measurement: one run per cell, one vendor, model graders.
 - **The record does not replace reading.** The person who decides reads the application, not only the assistant's analysis.
 - **Review needed.** The skill needs assessment by a lawyer and by someone experienced in recruitment before it is used on real candidates.

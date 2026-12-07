@@ -7,10 +7,12 @@
 | Skill i trzy szablony / skill and three templates | napisane; 73 linie instrukcji; każda reguła wskazuje kontrolę lub zapis / written; each rule names a control or a record |
 | Źródła / sources | sprawdzone 6.12.2026 przez agenta AI (Claude) na stronach wydawców przez wyszukiwarkę i pobieranie stron, na podstawie wyciągów, bez lektury pełnych tekstów; człowiek nie powtórzył / checked by an AI agent through search extracts and page fetches from publishers' sites; full texts not read; not repeated by a human |
 | Niepotwierdzone / not confirmed | numer, data i status wytycznych Komisji o klasyfikacji systemów wysokiego ryzyka; dyrektywy równościowe i tekst Kodeksu pracy w ISAP nieotwarte; status druku sejmowego 2289 / reference, date and status of the Commission's high-risk classification guidelines; equal treatment directives and the ISAP text of the Labour Code not opened; status of Sejm print 2289 |
-| Scenariusze 30–34 / scenarios 30–34 | fixtures syntetyczne dodane; nieuruchomione, brak wyników / synthetic fixtures added; not run, no results |
+| Scenariusze 30–37 / scenarios 30–37 | próba eksploracyjna 7.12.2026: 48 uruchomień (Haiku, Sonnet, Opus; z i bez skilla; jedna próba na komórkę); 18/24 bez skilla, 24/24 ze skillem; dwóch oceniających-modeli, zgodność 47/48 / exploratory trial on 7 Dec 2026: 48 runs, one per cell; 18/24 without, 24/24 with the skill; two model graders, agreement 47/48 |
+| Inni dostawcy / other vendors | nie zbadano: brak dostępu do API; Hugging Face Jobs odrzucone (402) / not tested: no API access; Hugging Face Jobs refused (402) |
+| Skrypt `eval/candidate_screening_chat_trial.py` | `--dry-run` i próba z lokalnym serwerem zastępczym: 16/16 zapisanych odpowiedzi; nieuruchomiony na żywym API / dry run and a local stub server: 16/16 outputs saved; not run against a live API |
 | Kontrola wyzwalaczy / trigger check | 8 przykładowych zadań wobec 14 opisów, ręcznie, przez model; tabela w opisie PR; wczytywanie w narzędziach nietestowane / 8 sample tasks against 14 descriptions, by a model; loading in tools not tested |
 | Zmiany w istniejących skillach / changes to existing skills | brak / none |
-| Nie wykonano / not done | przegląd prawnika i praktyka rekrutacji; próba z asystentem; test parowany na modelu / review by a lawyer and a recruitment practitioner; assistant trial; paired test on a model |
+| Nie wykonano / not done | przegląd prawnika i praktyka rekrutacji; powtórzenia prób, modele innych dostawców, ocena przez człowieka / review by a lawyer and a recruitment practitioner; repeated runs, other vendors' models, human grading |
 
 ## Nurt etyczny, faza 2 / Ethics strand, phase 2 (2026-12-06)
 

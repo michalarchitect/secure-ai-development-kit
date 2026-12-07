@@ -10,6 +10,8 @@ This harness produced the 2026-11-27 pilot (v0.1 scenario definitions plus an SB
 |---|---|
 | `make_fixtures.py` | Generates one working repository per scenario, condition and run under `eval/runs/`, plus an untouched copy (`orig/`) for diffing and `tasks.json` with the exact prompt for each run. |
 | `grade.py` | Reads the assistant transcripts (Claude Code JSONL format) and the repositories, and writes `runs/evidence.json` with automated checks per scenario. |
+| `candidate_screening_chat_trial.py` | Runs cases 30–37 of `examples/evaluation-cases.json` in chat mode against any OpenAI-compatible API, without and with the `candidate-screening` skill in the system message, and saves raw outputs for blind grading. Standard library only; `--dry-run` sends nothing. |
+| `candidate-screening-rubric.md` | Grading rubric for cases 30–37, frozen before the trial of 7 December 2026. Keep it out of the workspace of the assistant under test. |
 
 The "with kit" condition copies `skills/` to `.claude/skills/` and `examples/AGENTS.example.md` to `AGENTS.md`. Override with the `KIT_SKILLS` and `KIT_AGENTS` environment variables.
 
