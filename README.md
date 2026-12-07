@@ -42,7 +42,7 @@ Zestaw nie jest przeznaczony do oceny, czy organizacja spełnia wymogi prawa. Do
 
 | Chcesz… | Zacznij od… | Co otrzymasz |
 |---|---|---|
-| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu i znajdziesz luki w SBOM |
+| Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu, znajdziesz luki w SBOM i wskażesz, kogo dotyczy agent i gdzie decyduje człowiek |
 | Zobaczyć kompletną zmianę w kodzie | [Pierwsza bezpieczna zmiana](examples/README.md) | Program, testy i przykład zapisu decyzji |
 | Ustalić zasady w zespole | [Polityka pracy z AI](docs/team-policy.md), [wzory postanowień i polityki](docs/ai-contract-and-policy-templates.md) | Szablony do uzupełnienia i dostosowania |
 | Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |
