@@ -26,6 +26,7 @@ How to read this table: each skill *supports the implementation of* the practice
 | IMDA Model AI Governance Framework for Agentic AI | updated 20 May 2026 | Human accountability; version label not confirmed |
 | OECD agentic AI papers; UNESCO Recommendation on the Ethics of AI | 2026; 23 November 2021 | Definitions and values anchor; cited only |
 | IEEE-USA Principles for Trustworthy Agentic AI Systems; Anthropic agent framework and *Trustworthy agents in practice* | June 2026; 4 August 2025, 9 April 2026 | Illustration only, not the sole basis of a rule |
+| Commission guidelines on prohibited AI practices C(2025) 5052 and on classification of high-risk AI systems (employment examples); WP251rev.01; CJEU C-634/21; ICO reports on AI in recruitment; Polish Labour Code and UODO guidance | see `SOURCES.md`; status of the high-risk guidelines not confirmed | `candidate-screening`; checked 6 Dec 2026 through extracts, see `docs/validation.md` |
 
 ISO/IEC 27090:2026 is not mapped. It served as general background for the choice of topics. This kit contains no text from the standard and no references to its clauses.
 
@@ -52,6 +53,7 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | `agent-transparency` | Transparency | Commission Art. 50 guidelines and Code of Practice on marking and labelling | AI Act Arts. 13, 50, 86 |
 | `agent-privacy-and-memory` | Privacy and data governance | AEPD agentic AI guidance (V1.2); EDPS TechSonar 2025-2026 | GDPR Arts. 5, 25, 35 |
 | `accountability-and-redress` | Accountability | NIST AI RMF GOVERN, MANAGE; NIST CAISI and NCCoE (drafts); IMDA agentic framework | AI Act Arts. 26, 86; GDPR Art. 22 |
+| `candidate-screening` | Human agency and oversight; diversity, non-discrimination and fairness; transparency; accountability | Commission guidelines on prohibited practices and on high-risk classification (employment examples); WP251rev.01; ICO reports (cited by title) | AI Act Annex III point 4(a), Arts. 5(1)(f), 6(3), 14, 25(1)(c), 26, 86; GDPR Arts. 5, 9, 13–15, 22, 35; Directives 2000/43/EC, 2000/78/EC, 2006/54/EC; Polish Labour Code Arts. 11³, 18³a–18³e, 22¹ |
 
 Technical robustness and safety is covered by the security skills in the matrix above. Vendor and professional-body material (Anthropic, IEEE-USA) illustrates practice and is not the basis of any rule.
 

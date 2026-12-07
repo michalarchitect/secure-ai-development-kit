@@ -43,6 +43,7 @@ Record the role per system, product and processing activity. A role under one re
 | `agent-transparency` | Arts. 13, 50, 86 | Disclosure, marking of generated content, explanation of individual decisions. |
 | `agent-privacy-and-memory` | GDPR Arts. 5, 25, 35 (no specific AI Act article mapped) | Data governance for agent memory and logs. |
 | `accountability-and-redress` | Arts. 26, 86; GDPR Art. 22 | Named owner, traceability, human review and appeal for affected people. |
+| `candidate-screening` | Annex III point 4(a); Arts. 5(1)(f), 6(3), 14, 25(1)(c), 26, 86 | Analysis records with reasons and empty decision fields for a use listed as high-risk. Classification, the organisation's role and its obligations are human and legal decisions ([guide](candidate-screening.md#english)). |
 | `AGENTS.md` | Arts. 4, 9, 14, 15, 26 | Operating rules, oversight boundaries, AI literacy support. |
 
 ## Application dates

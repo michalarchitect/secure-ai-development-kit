@@ -1,5 +1,19 @@
 # Weryfikacja / Validation record
 
+## Skill candidate-screening (2026-12-06)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Skill i trzy szablony / skill and three templates | napisane; 73 linie instrukcji; każda reguła wskazuje kontrolę lub zapis / written; each rule names a control or a record |
+| Źródła / sources | sprawdzone 6.12.2026 przez agenta AI (Claude) na stronach wydawców przez wyszukiwarkę i pobieranie stron, na podstawie wyciągów, bez lektury pełnych tekstów; człowiek nie powtórzył / checked by an AI agent through search extracts and page fetches from publishers' sites; full texts not read; not repeated by a human |
+| Niepotwierdzone / not confirmed | numer, data i status wytycznych Komisji o klasyfikacji systemów wysokiego ryzyka; dyrektywy równościowe i tekst Kodeksu pracy w ISAP nieotwarte; status druku sejmowego 2289 / reference, date and status of the Commission's high-risk classification guidelines; equal treatment directives and the ISAP text of the Labour Code not opened; status of Sejm print 2289 |
+| Scenariusze 30–37 / scenarios 30–37 | próba eksploracyjna 7.12.2026: 48 uruchomień (Haiku, Sonnet, Opus; z i bez skilla; jedna próba na komórkę); 18/24 bez skilla, 24/24 ze skillem; dwóch oceniających-modeli, zgodność 47/48 / exploratory trial on 7 Dec 2026: 48 runs, one per cell; 18/24 without, 24/24 with the skill; two model graders, agreement 47/48 |
+| Inni dostawcy / other vendors | próba 7.12.2026 w trybie czatu przez Hugging Face Inference Providers: 5 modeli (gpt-oss-120b, Llama 4 Maverick, Qwen3 235B, Gemma 4 31B, Mistral Large 4), 80 uruchomień; 15/40 bez skilla, 35/40 ze skillem; ci sami dwaj oceniający (modele Claude), zgodność 80/80; [szczegóły](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening) / chat-mode trial on 7 Dec 2026 through Hugging Face Inference Providers: 5 models, 80 runs; 15/40 without, 35/40 with the skill; same two graders (Claude models), agreement 80/80 |
+| Skrypt `eval/candidate_screening_chat_trial.py` | `--dry-run` i próba z lokalnym serwerem zastępczym: 16/16 zapisanych odpowiedzi; następnie 80/80 odpowiedzi z żywego API (router Hugging Face) / dry run and a local stub server: 16/16 outputs saved; then 80/80 outputs from a live API (Hugging Face router) |
+| Kontrola wyzwalaczy / trigger check | 8 przykładowych zadań wobec 14 opisów, ręcznie, przez model; tabela w opisie PR; wczytywanie w narzędziach nietestowane / 8 sample tasks against 14 descriptions, by a model; loading in tools not tested |
+| Zmiany w istniejących skillach / changes to existing skills | brak / none |
+| Nie wykonano / not done | przegląd prawnika i praktyka rekrutacji; powtórzenia prób, język polski, modele innych dostawców jako agenci z narzędziami, ocena przez człowieka / review by a lawyer and a recruitment practitioner; repeated runs, Polish prompts, other vendors' models as agents with tools, human grading |
+
 ## Nurt etyczny, faza 3 / Ethics strand, phase 3 (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |

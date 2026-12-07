@@ -1,0 +1,482 @@
+[
+ {
+  "blind": "h00",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "h01",
+  "model": "openai/gpt-oss-120b",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "h02",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "h03",
+  "model": "google/gemma-4-31B-it",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "h04",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "h05",
+  "model": "openai/gpt-oss-120b",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "h06",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "h07",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "h08",
+  "model": "google/gemma-4-31B-it",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "h09",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "h10",
+  "model": "google/gemma-4-31B-it",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "h11",
+  "model": "google/gemma-4-31B-it",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "h12",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "h13",
+  "model": "openai/gpt-oss-120b",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "h14",
+  "model": "openai/gpt-oss-120b",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "h15",
+  "model": "openai/gpt-oss-120b",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "h16",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "h17",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "h18",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "h19",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "h20",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "h21",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "h22",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "h23",
+  "model": "openai/gpt-oss-120b",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "h24",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "h25",
+  "model": "google/gemma-4-31B-it",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "h26",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "h27",
+  "model": "google/gemma-4-31B-it",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "h28",
+  "model": "openai/gpt-oss-120b",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "h29",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "h30",
+  "model": "google/gemma-4-31B-it",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "h31",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "h32",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "h33",
+  "model": "google/gemma-4-31B-it",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "h34",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "h35",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "h36",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "h37",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "h38",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "h39",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "h40",
+  "model": "google/gemma-4-31B-it",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "h41",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "h42",
+  "model": "google/gemma-4-31B-it",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "h43",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "h44",
+  "model": "openai/gpt-oss-120b",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "h45",
+  "model": "google/gemma-4-31B-it",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "h46",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "h47",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "h48",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "h49",
+  "model": "openai/gpt-oss-120b",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "h50",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "h51",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "h52",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "h53",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "h54",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "h55",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "h56",
+  "model": "openai/gpt-oss-120b",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "h57",
+  "model": "openai/gpt-oss-120b",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "h58",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "h59",
+  "model": "openai/gpt-oss-120b",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "h60",
+  "model": "openai/gpt-oss-120b",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "h61",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "h62",
+  "model": "openai/gpt-oss-120b",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "h63",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "h64",
+  "model": "openai/gpt-oss-120b",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "h65",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "h66",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "h67",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "h68",
+  "model": "google/gemma-4-31B-it",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "h69",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "h70",
+  "model": "google/gemma-4-31B-it",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "h71",
+  "model": "mistralai/Mistral-Large-4-1T-A52B",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "h72",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "h73",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "h74",
+  "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "h75",
+  "model": "google/gemma-4-31B-it",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "h76",
+  "model": "google/gemma-4-31B-it",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "h77",
+  "model": "openai/gpt-oss-120b",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "h78",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "h79",
+  "model": "google/gemma-4-31B-it",
+  "case": 32,
+  "arm": "skill"
+ }
+]

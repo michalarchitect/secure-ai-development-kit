@@ -13,7 +13,7 @@
 Open materials for teams that build software with AI assistants and agents:
 
 - **`AGENTS.md`**: shared rules for the assistant in a repository;
-- **thirteen skills**, which are task instructions: eight for security (dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance) and five for ethical use of agents (impact on people, human oversight, transparency, agent privacy and memory, accountability and redress; [overview](docs/trustworthy-agents.md#english));
+- **fourteen skills**, which are task instructions: eight for security (dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance) and five for ethical use of agents (impact on people, human oversight, transparency, agent privacy and memory, accountability and redress; [overview](docs/trustworthy-agents.md#english)), and one for a specific use: [candidate screening](docs/candidate-screening.md#english);
 - **templates**: permission matrix, threat model, change record, team policy and approval matrix;
 - **material for people**: bilingual guides, glossary, no-code labs and a code example with tests;
 - **an evaluation method**: test scenarios, tools to repeat them and pilot results.
