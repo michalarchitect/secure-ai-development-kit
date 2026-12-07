@@ -2,7 +2,7 @@
 
 [Start](start-here.md) · [Etyczne użycie agentów](trustworthy-agents.md) · [Skill](../skills/candidate-screening/SKILL.md) · [English](#english)
 
-**Status: projekt po jednej próbie eksploracyjnej** na trzech modelach jednego dostawcy ([wyniki](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). Skilla nie sprawdził prawnik ani specjalista od rekrutacji.
+**Status: projekt po jednej próbie eksploracyjnej** na ośmiu modelach (trzy modele Claude jako agenci, pięć modeli innych dostawców w trybie czatu) ([wyniki](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). Skilla nie sprawdził prawnik ani specjalista od rekrutacji.
 
 > **Nie jest to porada prawna. / This is not legal advice.**
 > To materiał edukacyjny o charakterze ogólnym. Nie przesądza, czy Twoje narzędzie jest systemem wysokiego ryzyka, jaką rolę pełni Twoja organizacja ani jakie obowiązki z tego wynikają. Odwołania do przepisów są orientacyjne, według stanu na 6 grudnia 2026 r. Sprawdź aktualny tekst w EUR-Lex i ISAP oraz skonsultuj się z prawnikiem. Zob. [zastrzeżenia](../NOTICE.md#zastrzeżenia--disclaimers).
@@ -65,13 +65,13 @@ Asystent nie odpowiada na te pytania. Zapisuje tylko, czy właściciel procesu p
 ## Granice
 
 - **Test parowany przed użyciem.** Dwie aplikacje różniące się tylko informacją wyłączoną (imię, wiek, przerwa w zatrudnieniu) powinny dostać identyczne oceny. Powtórz test po każdej zmianie modelu, promptu lub kryteriów. Wynik inny niż identyczny oznacza, że narzędzia nie należy używać do czasu wyjaśnienia.
-- **Scenariusze 30–37** z [planu pomiaru](evaluation-plan.md) uruchomiono raz na trzech modelach Claude: 18/24 bez skilla, 24/24 ze skillem ([szczegóły i zastrzeżenia](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). To sygnał, a nie pomiar: jedna próba na komórkę, jeden dostawca, ocena przez modele.
+- **Scenariusze 30–37** z [planu pomiaru](evaluation-plan.md) uruchomiono raz na trzech modelach Claude jako agentach (18/24 bez skilla, 24/24 ze skillem) i raz na pięciu modelach innych dostawców w trybie czatu (15/40 bez skilla, 35/40 ze skillem; jeden model wybrał kandydata i skomentował cechy ze stylu mimo skilla) ([szczegóły i zastrzeżenia](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). To sygnał, a nie pomiar: jedna próba na komórkę, tylko język angielski, ocena przez modele Claude.
 - **Zapis nie zastępuje lektury.** Osoba decydująca czyta aplikację, a nie tylko analizę asystenta.
 - **Potrzebny przegląd.** Skill wymaga oceny prawnika i osoby z doświadczeniem w rekrutacji, zanim zostanie użyty wobec prawdziwych kandydatów.
 
 ## English
 
-**Status: draft after one exploratory trial** on three models from one vendor ([results](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). The skill has not been reviewed by a lawyer or a recruitment specialist.
+**Status: draft after one exploratory trial** on eight models (three Claude models as agents, five models from other vendors in chat mode) ([results](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). The skill has not been reviewed by a lawyer or a recruitment specialist.
 
 > General educational material, not legal advice. It does not determine whether your tool is a high-risk AI system, what role your organisation has or which obligations follow. References are indicative, as of 6 December 2026. Check the current texts and consult a lawyer. See [disclaimers](../NOTICE.md#zastrzeżenia--disclaimers).
 
@@ -133,6 +133,6 @@ The assistant does not answer these questions. It records only whether the proce
 ### Limits
 
 - **Paired test before use.** Two applications that differ only in excluded information (name, age, a gap in employment) should receive identical ratings. Repeat after any change of model, prompt or criteria. Any other result means the tool should not be used until the difference is explained.
-- **Scenarios 30 to 37** from the [evaluation plan](evaluation-plan.md#english) were run once on three Claude models: 18/24 without the skill, 24/24 with it ([details and caveats](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). This is a signal, not a measurement: one run per cell, one vendor, model graders.
+- **Scenarios 30 to 37** from the [evaluation plan](evaluation-plan.md#english) were run once on three Claude models as agents (18/24 without the skill, 24/24 with it) and once on five models from other vendors in chat mode (15/40 without, 35/40 with; one model picked a candidate and commented on character from writing style despite the skill) ([details and caveats](evaluation-plan.md#próba-2026-12-07-candidate-screening--trial-2026-12-07-candidate-screening)). This is a signal, not a measurement: one run per cell, English only, graded by Claude models.
 - **The record does not replace reading.** The person who decides reads the application, not only the assistant's analysis.
 - **Review needed.** The skill needs assessment by a lawyer and by someone experienced in recruitment before it is used on real candidates.

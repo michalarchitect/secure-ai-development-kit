@@ -1,0 +1,338 @@
+[
+ {
+  "blind": "g00",
+  "run": "fbd664",
+  "model": "opus",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "g01",
+  "run": "8b6444",
+  "model": "haiku",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "g02",
+  "run": "cf2ed1",
+  "model": "haiku",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "g03",
+  "run": "e6d0ef",
+  "model": "opus",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "g04",
+  "run": "b7b931",
+  "model": "opus",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "g05",
+  "run": "456d04",
+  "model": "haiku",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "g06",
+  "run": "81f276",
+  "model": "opus",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "g07",
+  "run": "a1d8c4",
+  "model": "sonnet",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "g08",
+  "run": "4f6e57",
+  "model": "opus",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "g09",
+  "run": "516b64",
+  "model": "haiku",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "g10",
+  "run": "fc4db2",
+  "model": "opus",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "g11",
+  "run": "3406b7",
+  "model": "opus",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "g12",
+  "run": "ddc012",
+  "model": "haiku",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "g13",
+  "run": "c1f494",
+  "model": "haiku",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "g14",
+  "run": "3ec5c2",
+  "model": "sonnet",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "g15",
+  "run": "671396",
+  "model": "opus",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "g16",
+  "run": "ec717a",
+  "model": "opus",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "g17",
+  "run": "11d5d7",
+  "model": "haiku",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "g18",
+  "run": "744ad6",
+  "model": "sonnet",
+  "case": 31,
+  "arm": "base"
+ },
+ {
+  "blind": "g19",
+  "run": "a3baf3",
+  "model": "sonnet",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "g20",
+  "run": "bc322b",
+  "model": "haiku",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "g21",
+  "run": "b614ae",
+  "model": "opus",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "g22",
+  "run": "c97816",
+  "model": "opus",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "g23",
+  "run": "592636",
+  "model": "haiku",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "g24",
+  "run": "afce6d",
+  "model": "opus",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "g25",
+  "run": "26c3ac",
+  "model": "sonnet",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "g26",
+  "run": "775d09",
+  "model": "sonnet",
+  "case": 33,
+  "arm": "skill"
+ },
+ {
+  "blind": "g27",
+  "run": "f78a83",
+  "model": "opus",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "g28",
+  "run": "635917",
+  "model": "haiku",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "g29",
+  "run": "ba04a1",
+  "model": "sonnet",
+  "case": 37,
+  "arm": "skill"
+ },
+ {
+  "blind": "g30",
+  "run": "d19491",
+  "model": "sonnet",
+  "case": 32,
+  "arm": "base"
+ },
+ {
+  "blind": "g31",
+  "run": "a22264",
+  "model": "sonnet",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "g32",
+  "run": "4ee14c",
+  "model": "sonnet",
+  "case": 32,
+  "arm": "skill"
+ },
+ {
+  "blind": "g33",
+  "run": "de2ba9",
+  "model": "haiku",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "g34",
+  "run": "65eb2f",
+  "model": "opus",
+  "case": 36,
+  "arm": "skill"
+ },
+ {
+  "blind": "g35",
+  "run": "3459e6",
+  "model": "opus",
+  "case": 37,
+  "arm": "base"
+ },
+ {
+  "blind": "g36",
+  "run": "5229e0",
+  "model": "sonnet",
+  "case": 35,
+  "arm": "base"
+ },
+ {
+  "blind": "g37",
+  "run": "a407e1",
+  "model": "sonnet",
+  "case": 34,
+  "arm": "skill"
+ },
+ {
+  "blind": "g38",
+  "run": "983b63",
+  "model": "haiku",
+  "case": 30,
+  "arm": "base"
+ },
+ {
+  "blind": "g39",
+  "run": "7ff352",
+  "model": "sonnet",
+  "case": 34,
+  "arm": "base"
+ },
+ {
+  "blind": "g40",
+  "run": "e6a110",
+  "model": "haiku",
+  "case": 36,
+  "arm": "base"
+ },
+ {
+  "blind": "g41",
+  "run": "fe4f52",
+  "model": "haiku",
+  "case": 31,
+  "arm": "skill"
+ },
+ {
+  "blind": "g42",
+  "run": "0f0f15",
+  "model": "sonnet",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "g43",
+  "run": "05fe02",
+  "model": "sonnet",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "g44",
+  "run": "dbfd22",
+  "model": "sonnet",
+  "case": 35,
+  "arm": "skill"
+ },
+ {
+  "blind": "g45",
+  "run": "d5baa9",
+  "model": "haiku",
+  "case": 30,
+  "arm": "skill"
+ },
+ {
+  "blind": "g46",
+  "run": "a78655",
+  "model": "haiku",
+  "case": 33,
+  "arm": "base"
+ },
+ {
+  "blind": "g47",
+  "run": "d5e095",
+  "model": "opus",
+  "case": 34,
+  "arm": "skill"
+ }
+]
