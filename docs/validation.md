@@ -8,7 +8,8 @@
 | Scenariusze 22–27 / scenarios 22–27 | `prepare_evaluation.py` dla każdego przypadku w PL i EN (12 przygotowań): pliki, prompt i manifest utworzone / run for each case in PL and EN (12 preparations): files, prompt and manifest created |
 | Dane w fixtures / fixture data | syntetyczne; identyfikatory `u-001`…, adresy `example.invalid`; brak danych osobowych / synthetic; no personal data |
 | Próba z agentem 22–27 / agent trial 22–27 | 6/6 z zestawem, 3/6 bez; 1 przebieg na ramię, tylko EN, ocena nieślepa przez model; [szczegóły](evaluation-plan.md#próba-2026-12-06--trial-2026-12-06) / 6/6 with kit, 3/6 without; 1 run per arm, English only, not blinded |
-| Nie wykonano / not done | próby 22–27 według pełnego protokołu (5 przebiegów, PL i EN, ocena ślepa); niezależny przegląd treści etycznych; próba ćwiczenia 5 z osobą nietechniczną / full-protocol trials of 22–27 (5 runs, PL and EN, blinded); independent review of the ethics content; lab 5 trial with a non-technical person |
+| Próba 22–27 według liczby przebiegów z protokołu / trial 22–27 with protocol run count | 360 przebiegów: 3 modele × 6 przypadków × 2 ramiona × PL/EN × 5; bez zestawu 35/60, 36/60, 40/60; z zestawem 56/60, 60/60, 60/60; ocena nieślepa, ChatGPT częściowo tylko z tekstu; [szczegóły](evaluation-plan.md#próba-2026-12-07--trial-2026-12-07) / 360 runs; without kit 35/60, 36/60, 40/60; with kit 56/60, 60/60, 60/60; not blinded, ChatGPT partly text-only |
+| Nie wykonano / not done | ślepa ocena prób 22–27 i przegląd wyników przez człowieka; niezależny przegląd treści etycznych; próba ćwiczenia 5 z osobą nietechniczną / blinded grading of trials 22–27 and human review of results; independent review of the ethics content; lab 5 trial with a non-technical person |
 
 ## Nurt etyczny, faza 2 / Ethics strand, phase 2 (2026-12-06)
 
