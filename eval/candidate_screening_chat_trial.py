@@ -18,7 +18,6 @@ import json
 import os
 import random
 import sys
-import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -48,7 +47,10 @@ def call(base_url, key, model, messages, max_tokens, timeout):
                                      headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         data = json.load(response)
-    return data["choices"][0]["message"]["content"], data.get("model", model)
+    content = data["choices"][0]["message"].get("content")
+    if not content:
+        raise ValueError("empty content (the model may have spent max_tokens on reasoning)")
+    return content, data.get("model", model)
 
 
 def main():
@@ -98,12 +100,12 @@ def main():
                     run_dir.mkdir(parents=True)
                     (run_dir / "output.md").write_text(text, encoding="utf-8")
                     record["status"] = "ok"
-                except (urllib.error.URLError, KeyError, ValueError, TimeoutError) as error:
+                except Exception as error:  # one failed call must not lose the other runs
                     record["status"] = f"error: {type(error).__name__}: {str(error)[:200]}"
                 mapping.append(record)
-                print(model, cid, arm, record["status"])
-    # The mapping reveals model and arm: keep it away from whoever grades the runs directory.
-    (args.out / "mapping.json").write_text(json.dumps(mapping, indent=1) + "\n", encoding="utf-8")
+                (args.out / "mapping.json").write_text(json.dumps(mapping, indent=1) + "\n", encoding="utf-8")
+                print(model, cid, arm, record["status"], flush=True)
+    # mapping.json (written after every call) reveals model and arm: keep it away from whoever grades the runs.
     print(f"Saved {sum(r['status'] == 'ok' for r in mapping)} outputs under {args.out}/runs. "
           "Grade them blind with eval/candidate-screening-rubric.md; do not report ungraded runs as results.")
 
