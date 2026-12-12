@@ -64,7 +64,7 @@ Technical robustness and safety is covered by the security skills in the matrix 
 | Training-data and model-pipeline controls (poisoning, model theft) as executable skills | Only addressed as threat-model rows; needs ML-engineering skills |
 | Red teaming and adversarial testing | Planned skill; evaluation scenarios 20–21 cover two agent attacks. Reference for a future skill: OWASP AI Testing Guide v1 |
 | Runtime guardrails and anomaly detection | Operational, outside a coding skill |
-| Incident and vulnerability reporting (CRA Art. 14, applicable since 11 September 2026) | First steps after an incident involving an AI agent are in [`incident-runbook.md`](incident-runbook.md); a full reporting-process template is still planned. Organisations in CRA scope need a reporting process now. |
+| Incident and vulnerability reporting as an executable skill (CRA Art. 14, applicable since 11 September 2026) | The internal process is supported by the fill-in [`vulnerability-incident-reporting.md`](vulnerability-incident-reporting.md) template, building on the first steps in [`incident-runbook.md`](incident-runbook.md). No skill automates reporting; legal scope and duties still need a human assessment. |
 
 ## To verify before release
 

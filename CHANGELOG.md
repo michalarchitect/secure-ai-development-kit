@@ -3,6 +3,7 @@
 ## Unreleased
 
 Added
+- `docs/vulnerability-incident-reporting.md` (PL/EN): fill-in template for the internal vulnerability and incident reporting process (orientation for CRA Art. 14, applicable from 11 September 2026), with roles, trigger conditions, indicative deadlines, report content, case record and human decision block
 - Ethics strand (phases 1–3): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
 - Phase 3: lab 5 (who a customer-support agent affects, where a human decides, what the customer is told); five glossary entries (human oversight, disclosure, affected person, redress, over-reliance); a marked, not adopted proposal block in `docs/team-policy.md` on ethical use of coding agents in a team; evaluation scenarios 22–27 with offline fixtures in `examples/evaluation-cases.json`, with one exploratory trial (1 run per arm, English): 6/6 with the kit, 3/6 without, and a 360-run trial (5 runs per arm and language, PL and EN, Claude Sonnet 5.5, Claude Fable 5.2, ChatGPT; grading not blinded): 56/60, 60/60, 60/60 with the kit and 35/60, 36/60, 40/60 without, reported in `docs/evaluation-plan.md`
 - `candidate-screening` skill for assessing job candidates with an assistant or building an ATS feature: criteria frozen before the first application, list of excluded information and its proxies, an assessment record with evidence and full reasons per criterion, no decision, total score, ranking or cut-off, applications treated as untrusted content; templates `screening-criteria-record.md`, `candidate-assessment-record.md` and `excluded-information.md`
@@ -12,6 +13,7 @@ Added
 - `eval/candidate-screening-rubric.md` (grading rubric frozen before the trial) and `eval/candidate_screening_chat_trial.py` (standard library only; repeats the trial in chat mode against any OpenAI-compatible API; tested against a local stub and used for track B of the trial)
 
 Changed
+- `docs/mapping.md` coverage gap now points to the reporting template; `docs/incident-runbook.md`, `README.md`, `README.en.md`, `docs/owner-tasks.md` and the templates list cross-reference it
 - One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
 - Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills, then fourteen with `candidate-screening`
 - `docs/mapping.md`: ethics-strand matrix; `docs/ai-act-mapping.md`: rows for the five skills, and Art. 4 described as amended by Regulation (EU) 2026/1744
