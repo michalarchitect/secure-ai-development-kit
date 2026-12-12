@@ -14,7 +14,7 @@ Zestaw to otwarte materiały dla zespołów, które tworzą oprogramowanie z pom
 
 - **`AGENTS.md`**: wspólnych zasad dla asystenta w repozytorium;
 - **czternastu skilli**, czyli instrukcji do konkretnych zadań: osiem dotyczy bezpieczeństwa (zależności, sekrety, niezaufana treść, uprawnienia agenta, model zagrożeń, przegląd zmian, zapis dowodowy, SBOM i pochodzenie artefaktów), a pięć etycznego użycia agentów (wpływ na ludzi, nadzór człowieka, przejrzystość, prywatność i pamięć agenta, odpowiedzialność i odwołanie; [opis](docs/trustworthy-agents.md)), a jeden konkretnego zastosowania: [oceny kandydatów do pracy](docs/candidate-screening.md);
-- **szablonów**: macierzy uprawnień, modelu zagrożeń, zapisu zmiany, polityki zespołu i macierzy zatwierdzeń;
+- **szablonów**: macierzy uprawnień, modelu zagrożeń, zapisu zmiany, polityki zespołu, macierzy zatwierdzeń i procesu zgłaszania podatności oraz incydentów;
 - **materiałów dla ludzi**: przewodników PL/EN, słownika, ćwiczeń bez programowania i przykładu kodu z testami;
 - **metody sprawdzania**: scenariuszy testowych, narzędzi do ich powtórzenia i wyników pilotażu.
 
@@ -48,6 +48,7 @@ Zestaw nie jest przeznaczony do oceny, czy organizacja spełnia wymogi prawa. Do
 | Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |
 | Ograniczyć, co narzędzie może zrobić | [Minimalna konfiguracja narzędzi](docs/tool-configuration.md) | Ustawienia dla Claude Code, Codex, Copilot, Cursor i Gemini CLI oraz agentów w CI |
 | Przygotować się na incydent | [Procedura po incydencie z agentem](docs/incident-runbook.md) | Kroki: zatrzymaj, odetnij, zabezpiecz ślady, oceń, zgłoś |
+| Zgłosić podatność lub incydent | [Proces zgłaszania podatności i incydentów](docs/vulnerability-incident-reporting.md) | Szablon do uzupełnienia: role, terminy i treść zgłoszenia (CRA art. 14, orientacyjnie) |
 | Ocenić, czy skille pomagają | [Plan eksperymentu](docs/evaluation-plan.md) | Powtarzalną metodę, kryteria i formularz wyniku |
 
 ## Instalacja w Claude Code (plugin)

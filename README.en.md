@@ -14,7 +14,7 @@ Open materials for teams that build software with AI assistants and agents:
 
 - **`AGENTS.md`**: shared rules for the assistant in a repository;
 - **fourteen skills**, which are task instructions: eight for security (dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance) and five for ethical use of agents (impact on people, human oversight, transparency, agent privacy and memory, accountability and redress; [overview](docs/trustworthy-agents.md#english)), and one for a specific use: [candidate screening](docs/candidate-screening.md#english);
-- **templates**: permission matrix, threat model, change record, team policy and approval matrix;
+- **templates**: permission matrix, threat model, change record, team policy, approval matrix and vulnerability and incident reporting process;
 - **material for people**: bilingual guides, glossary, no-code labs and a code example with tests;
 - **an evaluation method**: test scenarios, tools to repeat them and pilot results.
 
@@ -48,6 +48,7 @@ The kit is not designed to assess whether an organisation meets legal requiremen
 | Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |
 | Limit what the tool can do | [Minimum tool configuration](docs/tool-configuration.md#english) | Settings for Claude Code, Codex, Copilot, Cursor, Gemini CLI and agents in CI |
 | Prepare for an incident | [Incident runbook for AI agents](docs/incident-runbook.md#english) | Stop, cut access, preserve evidence, assess, report |
+| Report a vulnerability or incident | [Vulnerability and incident reporting process](docs/vulnerability-incident-reporting.md#english) | Fill-in template: roles, deadlines and report content (CRA Art. 14, indicative) |
 | Measure skills | [Evaluation plan](docs/evaluation-plan.md#english) | Reproducible cases, criteria and result fields |
 
 ## Install in Claude Code (plugin)
