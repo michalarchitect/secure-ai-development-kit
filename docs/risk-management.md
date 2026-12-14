@@ -2,7 +2,7 @@
 
 [Start](start-here.md) · [Skill](../skills/risk-assessment/SKILL.md) · [Szablon rejestru](../skills/risk-assessment/risk-register-template.md) · [English](#english)
 
-**Status: projekt, bez próby z agentem.** Scenariusze 38–40 w [planie pomiaru](evaluation-plan.md) są przygotowane, ale nie zostały uruchomione. Skilla nie sprawdziła osoba zajmująca się zarządzaniem ryzykiem.
+**Status: projekt.** Scenariusze 38–40 przeszły jedną [próbę](evaluation-plan.md#próba-2026-12-14-risk-assessment--trial-2026-12-14-risk-assessment) (trzy modele, 180 przebiegów, ocena nie w pełni ślepa). Skilla nie sprawdziła osoba zajmująca się zarządzaniem ryzykiem.
 
 > Materiał edukacyjny przygotowany z pomocą AI. Nie jest metodą zarządzania ryzykiem organizacji, nie zastępuje jej procesu ani oceny specjalisty i nie przesądza o obowiązkach prawnych. Nie zawiera treści norm ISO ani ISO/IEC.
 
@@ -98,7 +98,7 @@ Skala i lista obszarów są uproszczeniem przeznaczonym do szybkiej oceny przez 
 
 ## English
 
-**Status: draft, not tried with an agent.** Scenarios 38–40 in the [evaluation plan](evaluation-plan.md#english) are prepared but not run. No risk management practitioner has reviewed the skill.
+**Status: draft.** Scenarios 38–40 have had one [trial](evaluation-plan.md#próba-2026-12-14-risk-assessment--trial-2026-12-14-risk-assessment) (three models, 180 runs, grading not fully blinded). No risk management practitioner has reviewed the skill.
 
 > Educational material prepared with AI assistance. It is not an organisational risk management method, does not replace the organisation's process or a specialist's judgement, and does not determine legal obligations. It contains no content of ISO or ISO/IEC standards.
 
