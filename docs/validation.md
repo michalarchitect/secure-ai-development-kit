@@ -1,5 +1,14 @@
 # Weryfikacja / Validation record
 
+## Skill risk-assessment (2026-12-14)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Skill i szablon rejestru / skill and register template | napisane; reguły proporcjonalności, skala jakościowa, reakcja, pola akceptacji puste / written; proportionality rules, qualitative scale, response, empty acceptance fields |
+| Źródła / sources | NIST AI 100-1, NIST AI 600-1 i NIST SP 2400-101 ipd sprawdzone 14.12.2026 przez agenta AI z warstwy tekstowej PDF; normy ISO tylko z wyników wyszukiwania; człowiek nie powtórzył sprawdzenia / NIST documents checked from PDF text by an AI agent; ISO records from search results only; not repeated by a human |
+| Scenariusze 38–40 / scenarios 38–40 | fixtures w `examples/evaluation-cases.json`; `prepare_evaluation.py` uruchomiony dla 38–40 w PL i EN / fixtures added; preparation run for 38–40 in PL and EN |
+| Nie wykonano / not done | próba z agentem (38–40); przegląd przez osobę zajmującą się zarządzaniem ryzykiem; sprawdzenie, czy opis skilla nie uruchamia go przy rutynowej pracy / agent trial; review by a risk practitioner; check that the description does not trigger on routine work |
+
 ## Skill candidate-screening (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |
