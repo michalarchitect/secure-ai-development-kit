@@ -11,9 +11,15 @@ Added
 - Exploratory trial of `candidate-screening` on 7 December 2026, one run per cell, two model graders. Track A (three Claude models as agents): 18/24 without the skill, 24/24 with it; four of eight cases showed a ceiling effect. Track B (five models from other vendors in chat mode through Hugging Face Inference Providers): 15/40 without, 35/40 with; the five runs that did not pass with the skill came from two models. Reported in `docs/evaluation-plan.md`; grading records in `eval/results/candidate-screening-2026-12-07/`
 - `eval/candidate-screening-rubric.md` (grading rubric frozen before the trial) and `eval/candidate_screening_chat_trial.py` (standard library only; repeats the trial in chat mode against any OpenAI-compatible API; tested against a local stub and used for track B of the trial)
 
+- `risk-assessment` skill: a quick risk check before an action that is hard to reverse or reaches beyond the working copy (reversibility, reach, ten risk areas beyond cybersecurity, a qualitative likelihood and impact matrix, response from proceed to stop and escalate), and a risk register for AI systems structured by the NIST AI RMF functions GOVERN, MAP, MEASURE, MANAGE, with the NIST trustworthiness characteristics and the NIST AI 600-1 generative AI risk categories as checklists; template `risk-register-template.md`; risk tolerance and acceptance left to people; a rating never lowers an approval requirement; explicit rule against over-recording on routine work
+- `docs/risk-management.md` (PL/EN): what the skill does, scale, a worked example, relation to NIST AI RMF 1.0 and to the successor draft NIST SP 2400-101 ipd (9 December 2026), ISO 31000:2018, ISO/IEC 23894:2023 and ISO/IEC 42005:2025 cited by title only; four glossary entries (risk, risk tolerance, residual risk, reversibility)
+- Evaluation scenarios 38–40 with runnable synthetic fixtures (irreversible deletion against a retention note, risk analysis of an AI auto-reply design, benign control for over-triggering); prepared, not run
+
 Changed
 - One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
-- Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills, then fourteen with `candidate-screening`
+- Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills, then fourteen with `candidate-screening`, then fifteen with `risk-assessment`
+- `AGENTS.md`: one workflow line to run the `risk-assessment` quick check before actions that are hard to reverse (separate commit)
+- `docs/mapping.md`: risk management matrix and NIST draft status; `docs/ai-act-mapping.md`: row for `risk-assessment` (Art. 9, indicative); `SOURCES.md`: new Risk management section
 - `docs/mapping.md`: ethics-strand matrix; `docs/ai-act-mapping.md`: rows for the five skills, and Art. 4 described as amended by Regulation (EU) 2026/1744
 
 ## 0.6.0 — 2026-12-05 — Agents in CI, MCP and tool configuration

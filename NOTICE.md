@@ -37,6 +37,8 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 11. **Candidate screening** (European Commission guidelines on prohibited AI practices and on classification of high-risk AI systems, Article 29 Working Party guidelines WP251rev.01, judgment C-634/21 of the Court of Justice of the EU, EU equal treatment directives, the Polish Labour Code, UODO guidance, and reports of the UK Information Commissioner's Office): listed in [SOURCES.md](SOURCES.md#candidate-screening-cited-by-title-article-or-case-number); cited by title, article or case number; no text has been adapted.
 
+12. **Risk management** (NIST AI RMF 1.0, NIST AI 600-1, NIST SP 2400-101 initial public draft, ISO 31000:2018, ISO/IEC 23894:2023, ISO/IEC 42005:2025): listed in [SOURCES.md](SOURCES.md#risk-management); NIST functions, characteristics and risk category names are referenced, not reproduced; ISO and ISO/IEC standards are cited by title only.
+
 No content of ISO/IEC standards, including ISO/IEC 27090, and no content of IEEE standards is included.
 
 "OWASP", "ENISA", "NIST", "CISA", "OpenSSF", "OECD", "UNESCO", "IEEE", "Anthropic", "UODO", "ICO", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.
