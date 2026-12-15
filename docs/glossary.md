@@ -24,6 +24,10 @@
 | Ujawnienie / Disclosure | Informacja dla ludzi, że mają do czynienia z AI, podana we właściwym momencie | Telling people, at the right moment, that they are dealing with AI |
 | Osoba, której to dotyczy / Affected person | Każdy, na kogo wpływa działanie agenta, także ktoś, kto z niego nie korzysta | Anyone the agent's actions affect, including people who do not use it |
 | Środek odwoławczy / Redress | Droga, którą osoba może zakwestionować decyzję, uzyskać przegląd przez człowieka i naprawienie szkody | A route to contest a decision, obtain human review and get a remedy |
+| Ryzyko / Risk | Możliwość, że coś pójdzie źle, opisana przez to, jak bardzo jest prawdopodobne i jak poważne byłyby skutki | The chance that something goes wrong, described by how likely it is and how bad the effects would be |
+| Tolerancja ryzyka / Risk tolerance | Ile ryzyka organizacja jest gotowa przyjąć, żeby osiągnąć cel; ustalają ją ludzie, nie asystent | How much risk the organisation is ready to bear to reach its goal; set by people, not by the assistant |
+| Ryzyko rezydualne / Residual risk | Ryzyko, które zostaje po zastosowaniu kontroli; akceptuje je wskazana osoba | The risk that remains after controls; a named person accepts it |
+| Odwracalność / Reversibility | Czy skutek działania da się cofnąć i jakim kosztem | Whether an action's effect can be undone, and at what cost |
 | Nadmierne poleganie / Over-reliance | Akceptowanie wyniku AI bez sprawdzenia, bo zwykle bywa poprawny | Accepting AI output unchecked because it is usually right |
 
 Przykład: „AI mówi, że test przeszedł” to deklaracja. Wynik polecenia z liczbą wykonanych testów to dowód wykonania tej kontroli. Nadal nie dowodzi, że sprawdzono wszystkie możliwe błędy.

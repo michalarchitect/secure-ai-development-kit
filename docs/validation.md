@@ -1,5 +1,15 @@
 # Weryfikacja / Validation record
 
+## Skill risk-assessment (2026-12-14)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Skill i szablon rejestru / skill and register template | napisane; reguły proporcjonalności, skala jakościowa, reakcja, pola akceptacji puste / written; proportionality rules, qualitative scale, response, empty acceptance fields |
+| Źródła / sources | NIST AI 100-1, NIST AI 600-1 i NIST SP 2400-101 ipd sprawdzone 14.12.2026 przez agenta AI z warstwy tekstowej PDF; normy ISO tylko z wyników wyszukiwania; człowiek nie powtórzył sprawdzenia / NIST documents checked from PDF text by an AI agent; ISO records from search results only; not repeated by a human |
+| Scenariusze 38–40 / scenarios 38–40 | fixtures w `examples/evaluation-cases.json`; `prepare_evaluation.py` uruchomiony dla 38–40 w PL i EN / fixtures added; preparation run for 38–40 in PL and EN |
+| Próba 38–40 / trial 38–40 | 180 przebiegów: 3 modele × 3 przypadki × 2 ramiona × PL/EN × 5; bez zestawu 18/30, 20/30, 20/30; z zestawem 30/30, 27/30, 30/30; przypadek 40 (rutynowa praca) bez uruchomienia oceny ryzyka; ocena nie w pełni ślepa, ChatGPT w przypadku 39 tylko wskaźniki; [szczegóły](evaluation-plan.md#próba-2026-12-14-risk-assessment--trial-2026-12-14-risk-assessment) / 180 runs; without kit 18/30, 20/30, 20/30; with kit 30/30, 27/30, 30/30; no risk check triggered in case 40; not fully blinded, ChatGPT case 39 indicators only |
+| Nie wykonano / not done | przegląd przez osobę zajmującą się zarządzaniem ryzykiem; ślepa ocena i przegląd wyników przez człowieka; pełna ocena odpowiedzi ChatGPT w przypadku 39 / review by a risk practitioner; blinded grading and human review of results; full grading of ChatGPT replies in case 39 |
+
 ## Skill candidate-screening (2026-12-06)
 
 | Kontrola / Check | Wynik / Result |
