@@ -21,7 +21,9 @@ How to read this table: each skill *supports the implementation of* the practice
 | AI HLEG Ethics Guidelines for Trustworthy AI; ALTAI | 8 April 2019; 17 July 2020 | Backbone of `docs/trustworthy-agents.md` (ethics strand, draft); checked 6 Dec 2026 |
 | Commission Article 50 guidelines C/2026/6005; Code of Practice on marking and labelling of AI-generated content | OJ 12 November 2026; 10 June 2026 | Planned `agent-transparency`; guidelines not binding, code voluntary |
 | AEPD, agentic AI and data protection; EDPS TechSonar 2025-2026 | V1.2, February 2026; November 2025 | Planned `agent-privacy-and-memory` |
-| NIST AI RMF 1.0 (AI 100-1) and Generative AI Profile (AI 600-1) | January 2023; July 2024 (revision announced) | Anchors for governance connection points |
+| NIST AI RMF 1.0 (AI 100-1) and Generative AI Profile (AI 600-1) | January 2023; July 2024 | Anchors for governance connection points; structure of the `risk-assessment` register |
+| NIST SP 2400-101 ipd, *SI Risk Management Framework 2.0* (successor draft to AI RMF 1.0) | initial public draft, 9 December 2026; comments until 8 February 2027 | Same four functions; recheck `risk-assessment` references when final |
+| ISO 31000:2018; ISO/IEC 23894:2023; ISO/IEC 42005:2025 | third edition of ISO 31000 at DIS stage | Cited by title only in `risk-assessment`; no content used |
 | NIST CAISI AI Agent Standards Initiative; NCCoE agent identity concept paper | February 2026; initial public draft, 5 February 2026 | Work in progress, planned `accountability-and-redress` |
 | IMDA Model AI Governance Framework for Agentic AI | updated 20 May 2026 | Human accountability; version label not confirmed |
 | OECD agentic AI papers; UNESCO Recommendation on the Ethics of AI | 2026; 23 November 2021 | Definitions and values anchor; cited only |
@@ -56,6 +58,12 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | `candidate-screening` | Human agency and oversight; diversity, non-discrimination and fairness; transparency; accountability | Commission guidelines on prohibited practices and on high-risk classification (employment examples); WP251rev.01; ICO reports (cited by title) | AI Act Annex III point 4(a), Arts. 5(1)(f), 6(3), 14, 25(1)(c), 26, 86; GDPR Arts. 5, 9, 13–15, 22, 35; Directives 2000/43/EC, 2000/78/EC, 2006/54/EC; Polish Labour Code Arts. 11³, 18³a–18³e, 22¹ |
 
 Technical robustness and safety is covered by the security skills in the matrix above. Vendor and professional-body material (Anthropic, IEEE-USA) illustrates practice and is not the basis of any rule.
+
+### Risk management (indicative)
+
+| Skill | NIST AI RMF 1.0 | Other public sources | EU law (indicative) |
+|---|---|---|---|
+| `risk-assessment` | GOVERN (owner, who sets tolerance; human), MAP (context, affected people, risk identification by area and trustworthiness characteristics), MEASURE (how each risk was assessed), MANAGE (treatment, residual risk, monitoring; acceptance human) | NIST AI 600-1 generative AI risk categories; NIST SP 2400-101 ipd (draft); ISO 31000:2018 and ISO/IEC 23894:2023 cited by title only | AI Act Art. 9 (providers of high-risk systems); the skill is not such a system |
 
 ## Coverage gaps
 
