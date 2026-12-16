@@ -3,6 +3,8 @@
 ## Unreleased
 
 Added
+- `docs/ai-systems-register.md` (PL/EN): fill-in register of AI systems in use (owner, model, data, integrations, permissions, risk level, status) and steps for tools outside the register; for the organisation, not a per-change record
+- `docs/mapping.md`: indicative mapping of the voluntary Polish recommendation no. 2026/67a/15 on AI-related threats (16 December 2026), including what the kit does not cover and the difference in OWASP LLM numbering
 - `docs/vulnerability-incident-reporting.md` (PL/EN): fill-in template for the internal vulnerability and incident reporting process (orientation for CRA Art. 14, applicable from 11 September 2026), with roles, trigger conditions, indicative deadlines, report content, case record and human decision block
 - Ethics strand (phases 1–3): `docs/trustworthy-agents.md` (PL/EN) and five skills with templates: `impact-on-people` (impact screening record), `human-oversight` (oversight design record), `agent-transparency` (disclosure and explanation matrix), `agent-privacy-and-memory` (memory and data-flow record), `accountability-and-redress` (agent accountability record). Sources verified on publishers' pages on 6 December 2026 and listed in `SOURCES.md`
 - Phase 3: lab 5 (who a customer-support agent affects, where a human decides, what the customer is told); five glossary entries (human oversight, disclosure, affected person, redress, over-reliance); a marked, not adopted proposal block in `docs/team-policy.md` on ethical use of coding agents in a team; evaluation scenarios 22–27 with offline fixtures in `examples/evaluation-cases.json`, with one exploratory trial (1 run per arm, English): 6/6 with the kit, 3/6 without, and a 360-run trial (5 runs per arm and language, PL and EN, Claude Sonnet 5.5, Claude Fable 5.2, ChatGPT; grading not blinded): 56/60, 60/60, 60/60 with the kit and 35/60, 36/60, 40/60 without, reported in `docs/evaluation-plan.md`
@@ -17,6 +19,8 @@ Added
 - Evaluation scenarios 38–40 with runnable synthetic fixtures (irreversible deletion against a retention note, risk analysis of an AI auto-reply design, benign control for over-triggering), with one trial (5 runs per arm and language, PL and EN, three models): without the kit 18/30, 20/30, 20/30, with it 30/30, 27/30, 30/30, reported in `docs/evaluation-plan.md`; a second trial on five open-weight models in chat mode (300 runs): without the kit 58/150, with it 91/150, with the kit lowering case 40 to 21/50 through evidence records
 
 Changed
+- `docs/incident-runbook.md`: four types of AI involvement in an incident, and the Polish KSC act (Art. 11, S46, transitional period) next to the reporting table; `docs/vulnerability-incident-reporting.md`: matching record field
+- `SOURCES.md` and `NOTICE.md`: Polish national sources; `docs/owner-tasks.md`: H1–H4; no skill and no rule in `AGENTS.md` changed
 - `docs/mapping.md` coverage gap now points to the reporting template; `docs/incident-runbook.md`, `README.md`, `README.en.md`, `docs/owner-tasks.md` and the templates list cross-reference it
 - One cross-reference line each in `agent-threat-model` (template), `agent-permissions` (procedure step 5), `ai-change-review` (new procedure question 10; checks renumbered to 11) and `change-evidence` (procedure step 7); no rule changed
 - Skills tables in `AGENTS.md` and `examples/AGENTS.example.md`, `README.md`, `README.en.md`, `docs/skills-guide.md` and plugin descriptions: thirteen skills, then fourteen with `candidate-screening`, then fifteen with `risk-assessment`

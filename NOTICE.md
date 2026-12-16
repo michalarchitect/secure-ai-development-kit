@@ -39,6 +39,8 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 12. **Risk management** (NIST AI RMF 1.0, NIST AI 600-1, NIST SP 2400-101 initial public draft, ISO 31000:2018, ISO/IEC 23894:2023, ISO/IEC 42005:2025): listed in [SOURCES.md](SOURCES.md#risk-management); NIST functions, characteristics and risk category names are referenced, not reproduced; ISO and ISO/IEC standards are cited by title only.
 
+13. **Polish national sources** (recommendation no. 2026/67a/15 of the Government Plenipotentiary for Cybersecurity; the act of 5 July 2018 on the national cybersecurity system): listed in [SOURCES.md](SOURCES.md#polish-national-sources); cited by point or article; no text has been adapted. The issuing bodies have not reviewed or endorsed this kit.
+
 No content of ISO/IEC standards, including ISO/IEC 27090, and no content of IEEE standards is included.
 
 "OWASP", "ENISA", "NIST", "CISA", "OpenSSF", "OECD", "UNESCO", "IEEE", "Anthropic", "UODO", "ICO", "ISO" and "IEC" are names or marks of their owners and are used descriptively. Reference to these publications does not imply endorsement, review or approval of this kit by their publishers.

@@ -29,6 +29,7 @@ How to read this table: each skill *supports the implementation of* the practice
 | OECD agentic AI papers; UNESCO Recommendation on the Ethics of AI | 2026; 23 November 2021 | Definitions and values anchor; cited only |
 | IEEE-USA Principles for Trustworthy Agentic AI Systems; Anthropic agent framework and *Trustworthy agents in practice* | June 2026; 4 August 2025, 9 April 2026 | Illustration only, not the sole basis of a rule |
 | Commission guidelines on prohibited AI practices C(2025) 5052 and on classification of high-risk AI systems (employment examples); WP251rev.01; CJEU C-634/21; ICO reports on AI in recruitment; Polish Labour Code and UODO guidance | see `SOURCES.md`; status of the high-risk guidelines not confirmed | `candidate-screening`; checked 6 Dec 2026 through extracts, see `docs/validation.md` |
+| Polish Government Plenipotentiary for Cybersecurity, recommendation no. 2026/67a/15 on threats related to the use of AI | 16 December 2026 | Voluntary (Art. 67a(5) of the Polish act on the national cybersecurity system, KSC); addressed to KSC entities; see [the table below](#polish-recommendation-202667a15-indicative) |
 
 ISO/IEC 27090:2026 is not mapped. It served as general background for the choice of topics. This kit contains no text from the standard and no references to its clauses.
 
@@ -65,6 +66,32 @@ Technical robustness and safety is covered by the security skills in the matrix 
 |---|---|---|---|
 | `risk-assessment` | GOVERN (owner, who sets tolerance; human), MAP (context, affected people, risk identification by area and trustworthiness characteristics), MEASURE (how each risk was assessed), MANAGE (treatment, residual risk, monitoring; acceptance human) | NIST AI 600-1 generative AI risk categories; NIST SP 2400-101 ipd (draft); ISO 31000:2018 and ISO/IEC 23894:2023 cited by title only | AI Act Art. 9 (providers of high-risk systems); the skill is not such a system |
 
+### Polish recommendation 2026/67a/15 (indicative)
+
+The recommendation is voluntary and addressed to entities of the Polish national cybersecurity system (KSC). The table shows where the kit *supports the implementation of* selected points and what stays outside it. It is not an assessment against the recommendation, and the issuing bodies have not reviewed this kit.
+
+| Point | Topic | Kit element | Not covered by the kit |
+|---|---|---|---|
+| 1.1–1.4 | Attack surface, network exposure, authentication, supplier access | None; `agent-permissions` covers only the agent's own access | Organisation's infrastructure controls |
+| 1.5–1.6 | Fixing and prioritising vulnerabilities | Partly, for dependencies: `secure-dependencies`, `sbom-and-provenance` | Prioritisation by known exploitation (CISA KEV), EPSS and exposure; patching of systems |
+| 2.1 | Inventory of AI systems | [`ai-systems-register.md`](ai-systems-register.md) | Automatic discovery |
+| 2.2 | Unapproved use of AI (shadow AI) | [`ai-systems-register.md`](ai-systems-register.md); policy template, section 4; [`team-policy.md`](team-policy.md) | Technical detection and blocking |
+| 2.3 | Protection of information | Policy template, section 5 (data classes); `secrets-and-sensitive-data`; `agent-privacy-and-memory` | Data loss prevention tools; rules for classified information |
+| 2.4 | Security assessment over the life cycle | `agent-threat-model`, `risk-assessment`, `untrusted-content`, `secure-dependencies` | Adversarial testing as an executable skill |
+| 2.5 | Security of AI agents | `agent-permissions`, `human-oversight`, `untrusted-content`, [`tool-configuration.md`](tool-configuration.md) | Runtime guardrails and behavioural anomaly detection |
+| 2.6 | Verification of AI output | `ai-change-review`, `secure-dependencies`, `change-evidence`, `human-oversight` | Analyses and decisions outside software development |
+| 3.1 | Requirements for AI suppliers | Partly: the contract clauses address contractors and team members who use AI tools | Clauses for buying an AI system from its supplier |
+| 3.2–3.3 | Dependence on suppliers, controlled environments | The register asks about service loss and withdrawal | Choice of suppliers; the kit is vendor-neutral and does not adopt the preference for domestic solutions |
+| 4.1 | Monitoring and logging | `agent-permissions`, rule 7 (action metadata) | Central log analysis, endpoint detection |
+| 4.2 | Role of AI in incident classification | [`incident-runbook.md`](incident-runbook.md), AI involvement types | Integration with the organisation's incident system |
+| 4.3–4.4 | Information exchange, response plans, continuity | Partly: [`incident-runbook.md`](incident-runbook.md), [`vulnerability-incident-reporting.md`](vulnerability-incident-reporting.md) | S46 integration, backups, reference configurations, crisis communication, exercises |
+| 5.1–5.2 | Social engineering and impersonation | None | Verification through an independent channel, deepfake awareness; a lab is planned |
+
+Two differences to keep in mind:
+
+- **OWASP numbering.** The recommendation cites the 2025 edition of the OWASP Top 10 for LLM Applications; this kit uses the 2026 edition. LLM01, LLM03, LLM04 and LLM06 in the recommendation correspond to LLM01, LLM04, LLM05 and LLM03 in this kit. Always give the edition next to the identifier.
+- **Logging prompts.** Point 4.1 suggests central logging of AI systems, including queries. The kit logs action metadata by default and not the content of prompts. Capturing content needs an approved purpose, redaction, restricted access and a retention limit (`agent-permissions`, rule 7).
+
 ## Coverage gaps
 
 | Topic | Why not covered yet |
@@ -73,6 +100,7 @@ Technical robustness and safety is covered by the security skills in the matrix 
 | Red teaming and adversarial testing | Planned skill; evaluation scenarios 20–21 cover two agent attacks. Reference for a future skill: OWASP AI Testing Guide v1 |
 | Runtime guardrails and anomaly detection | Operational, outside a coding skill |
 | Incident and vulnerability reporting as an executable skill (CRA Art. 14, applicable since 11 September 2026) | The internal process is supported by the fill-in [`vulnerability-incident-reporting.md`](vulnerability-incident-reporting.md) template, building on the first steps in [`incident-runbook.md`](incident-runbook.md). No skill automates reporting; legal scope and duties still need a human assessment. |
+| Supplier clauses for AI systems, exploit-based vulnerability prioritisation, AI-assisted impersonation | Found when mapping recommendation 2026/67a/15 on 16 December 2026; see `docs/owner-tasks.md`, H1–H3 |
 
 ## To verify before release
 

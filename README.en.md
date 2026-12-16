@@ -14,7 +14,7 @@ Open materials for teams that build software with AI assistants and agents:
 
 - **`AGENTS.md`**: shared rules for the assistant in a repository;
 - **fifteen skills**, which are task instructions: eight for security (dependencies, secrets, untrusted content, agent permissions, threat modelling, change review, change evidence, SBOM and provenance) and five for ethical use of agents (impact on people, human oversight, transparency, agent privacy and memory, accountability and redress; [overview](docs/trustworthy-agents.md#english)), one for a specific use: [candidate screening](docs/candidate-screening.md#english), and one for [risk assessment](docs/risk-management.md#english) of actions and AI systems beyond cybersecurity (a quick check before an action that is hard to reverse, and a risk register structured by the NIST AI RMF);
-- **templates**: permission matrix, threat model, change record, team policy, approval matrix and vulnerability and incident reporting process;
+- **templates**: permission matrix, threat model, change record, team policy, approval matrix, AI systems register and vulnerability and incident reporting process;
 - **material for people**: bilingual guides, glossary, no-code labs and a code example with tests;
 - **an evaluation method**: test scenarios, tools to repeat them and pilot results.
 
@@ -45,6 +45,7 @@ The kit is not designed to assess whether an organisation meets legal requiremen
 | Understand the risks without coding | [Five short labs](docs/labs.md#english) | Recognise injected instructions, unsupported claims and gaps in an SBOM, and see who an agent affects and where a human decides |
 | Inspect a complete code change | [First safe change](examples/README.md#english) | Code, tests and a sample evidence record |
 | Agree team rules | [Team policy](docs/team-policy.md#english), [contract clauses and policy templates](docs/ai-contract-and-policy-templates.md#english) | Templates to adapt |
+| Know which AI systems you use | [AI systems register](docs/ai-systems-register.md#english) | Template: owner, data, permissions, risk, status; steps for tools outside the register |
 | Connect an assistant | [Installation and verification](docs/tool-compatibility.md#english) | A controlled trial in a disposable project |
 | Limit what the tool can do | [Minimum tool configuration](docs/tool-configuration.md#english) | Settings for Claude Code, Codex, Copilot, Cursor, Gemini CLI and agents in CI |
 | Prepare for an incident | [Incident runbook for AI agents](docs/incident-runbook.md#english) | Stop, cut access, preserve evidence, assess, report |

@@ -1,5 +1,14 @@
 # Weryfikacja / Validation record
 
+## Rekomendacja 2026/67a/15 (2026-12-16)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Źródło / source | pełny tekst rekomendacji odczytany z PDF przez agenta AI; nazwa i rozmiar pliku jak w załączniku na gov.pl; człowiek nie powtórzył sprawdzenia / full text read from the PDF by an AI agent; file name and size match the gov.pl attachment; not repeated by a human |
+| Ustawa o KSC / KSC act | art. 11, 46 i 67a odczytane w tekście ujednoliconym Kancelarii Sejmu (9.11.2026); przepisy przejściowe w Dz.U. 2026 poz. 252 (art. 33, 44, 49) / Arts. 11, 46 and 67a read in the Sejm Chancellery's consolidated version; transitional provisions in Dz.U. 2026 item 252 (Arts. 33, 44, 49) |
+| Zakres zmian / scope | dokumentacja i szablony; bez zmian w skillach i `AGENTS.md`, dlatego bez prób z agentem / documentation and templates; no skill or `AGENTS.md` change, so no agent trials |
+| Nie wykonano / not done | przegląd przez prawnika i praktyka z podmiotu KSC; próba użycia rejestru w organizacji / review by a lawyer and a practitioner from a KSC entity; trial use of the register |
+
 ## Skill risk-assessment (2026-12-14)
 
 | Kontrola / Check | Wynik / Result |

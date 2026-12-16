@@ -482,6 +482,7 @@ Polityka nie zastępuje [polityki bezpieczeństwa informacji / regulaminu pracy 
 - Kryteria wpisu na listę: […].
 - Wniosek o nowe narzędzie składa się do [rola]; termin oceny: [x] dni.
 - Wtyczki i konektory ocenia się jak odrębne narzędzia.
+- Pozostałe systemy AI, także wbudowane w inne programy, można prowadzić w [rejestrze systemów AI](ai-systems-register.md).
 - Ocenę powtarza się co [x] miesięcy oraz po zmianie warunków dostawcy.
 
 #### 5. Klasy danych

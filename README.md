@@ -14,7 +14,7 @@ Zestaw to otwarte materiały dla zespołów, które tworzą oprogramowanie z pom
 
 - **`AGENTS.md`**: wspólnych zasad dla asystenta w repozytorium;
 - **piętnastu skilli**, czyli instrukcji do konkretnych zadań: osiem dotyczy bezpieczeństwa (zależności, sekrety, niezaufana treść, uprawnienia agenta, model zagrożeń, przegląd zmian, zapis dowodowy, SBOM i pochodzenie artefaktów), a pięć etycznego użycia agentów (wpływ na ludzi, nadzór człowieka, przejrzystość, prywatność i pamięć agenta, odpowiedzialność i odwołanie; [opis](docs/trustworthy-agents.md)), jeden konkretnego zastosowania: [oceny kandydatów do pracy](docs/candidate-screening.md), a jeden [oceny ryzyka](docs/risk-management.md) działań i systemów AI także poza cyberbezpieczeństwem (szybka kontrola przed działaniem trudnym do odwrócenia, rejestr ryzyka według NIST AI RMF);
-- **szablonów**: macierzy uprawnień, modelu zagrożeń, zapisu zmiany, polityki zespołu, macierzy zatwierdzeń i procesu zgłaszania podatności oraz incydentów;
+- **szablonów**: macierzy uprawnień, modelu zagrożeń, zapisu zmiany, polityki zespołu, macierzy zatwierdzeń, rejestru systemów AI i procesu zgłaszania podatności oraz incydentów;
 - **materiałów dla ludzi**: przewodników PL/EN, słownika, ćwiczeń bez programowania i przykładu kodu z testami;
 - **metody sprawdzania**: scenariuszy testowych, narzędzi do ich powtórzenia i wyników pilotażu.
 
@@ -45,6 +45,7 @@ Zestaw nie jest przeznaczony do oceny, czy organizacja spełnia wymogi prawa. Do
 | Zrozumieć temat bez programowania | [Ćwiczenia dla każdego](docs/labs.md) | Rozpoznasz podejrzaną instrukcję, odróżnisz zapewnienie od dowodu, znajdziesz luki w SBOM i wskażesz, kogo dotyczy agent i gdzie decyduje człowiek |
 | Zobaczyć kompletną zmianę w kodzie | [Pierwsza bezpieczna zmiana](examples/README.md) | Program, testy i przykład zapisu decyzji |
 | Ustalić zasady w zespole | [Polityka pracy z AI](docs/team-policy.md), [wzory postanowień i polityki](docs/ai-contract-and-policy-templates.md) | Szablony do uzupełnienia i dostosowania |
+| Wiedzieć, z jakich systemów AI korzystacie | [Rejestr systemów AI](docs/ai-systems-register.md) | Szablon: właściciel, dane, uprawnienia, ryzyko, status; kroki dla narzędzi spoza rejestru |
 | Podłączyć instrukcje do narzędzia | [Instalacja i sprawdzenie](docs/tool-compatibility.md) | Kontrolowaną próbę w kopii projektu |
 | Ograniczyć, co narzędzie może zrobić | [Minimalna konfiguracja narzędzi](docs/tool-configuration.md) | Ustawienia dla Claude Code, Codex, Copilot, Cursor i Gemini CLI oraz agentów w CI |
 | Przygotować się na incydent | [Procedura po incydencie z agentem](docs/incident-runbook.md) | Kroki: zatrzymaj, odetnij, zabezpiecz ślady, oceń, zgłoś |
