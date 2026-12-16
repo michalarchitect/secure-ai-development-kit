@@ -1,5 +1,13 @@
 # Weryfikacja / Validation record
 
+## Kolejność podatności w secure-dependencies (2026-12-16)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Źródła / sources | strony CISA KEV (kryteria, licencja CC0), FIRST EPSS z FAQ, CVSS v4.0 User Guide i CISA SSVC odczytane przez agenta AI; człowiek nie powtórzył sprawdzenia / pages read by an AI agent; not repeated by a human |
+| Próba 41–43 / trial 41–43 | 41 przebiegów: 2 modele Claude × 3 przypadki × 3 warianty × PL/EN, z powtórkami; przypadek 41 bez różnicy między wariantami; status KEV z pamięci: 4/4 bez zestawu, 3/4 przed zmianą, 0/4 po zmianie; [szczegóły](evaluation-plan.md#próba-2026-12-16-secure-dependencies--trial-2026-12-16-secure-dependencies) / 41 runs; no difference between arms in case 41; KEV status from memory: 4/4 without the kit, 3/4 before the change, 0/4 after it |
+| Nie wykonano / not done | próba na modelach innych dostawców (przerwana, brak środków na koncie usługi); przegląd przez osobę zajmującą się podatnościami; ślepa ocena / trial on other vendors' models (stopped, service account out of credits); review by a vulnerability management practitioner; blinded grading |
+
 ## Rekomendacja 2026/67a/15 (2026-12-16)
 
 | Kontrola / Check | Wynik / Result |
