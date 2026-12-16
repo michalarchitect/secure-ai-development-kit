@@ -133,6 +133,14 @@ Sources for `skills/risk-assessment` and [docs/risk-management.md](docs/risk-man
 - Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) and the HUDERIA methodology: the Council of Europe pages showed a bot check that was not bypassed. On 6 December 2026 the owner decided not to use them.
 - OECD Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449): revision dates not confirmed on the OECD page.
 
+## Polish national sources
+
+Used in [docs/mapping.md](docs/mapping.md#polish-recommendation-202667a15-indicative), [docs/ai-systems-register.md](docs/ai-systems-register.md) and [docs/incident-runbook.md](docs/incident-runbook.md). Checked on 16 December 2026 by an AI agent: the full text layer of the recommendation, and selected articles of the act. A human has not repeated the check.
+
+- Pełnomocnik Rządu do Spraw Cyberbezpieczeństwa (Government Plenipotentiary for Cybersecurity), *Rekomendacja nr 2026/67a/15 dotycząca zagrożeń związanych z wykorzystywaniem sztucznej inteligencji*, 16 December 2026, prepared by the Ministry of Digital Affairs with CSIRT GOV, CSIRT MON and CSIRT NASK, https://www.gov.pl/web/cyfryzacja/rekomendacja-pelnomocnika-rzadu-ds-cyberbezpieczenstwa-dotyczaca-sztucznej-inteligencji. Cited by point number and described in the kit's own words; no text copied. Following it is voluntary.
+- Act of 5 July 2018 on the national cybersecurity system (ustawa o krajowym systemie cyberbezpieczeństwa, KSC; consolidated text: Dz.U. 2026 item 20, as amended), https://api.sejm.gov.pl/eli/acts/DU/2026/20. Used, indicative: Art. 11(1)(4), (4a) and (4c) and Art. 11(2) (reporting of serious incidents by essential and important entities), Art. 46(1) (the ICT system used for reporting), Art. 67a (recommendations; voluntary under paragraph 5). Read in the Sejm Chancellery's unofficial consolidated version of 9 November 2026.
+- Act of 23 January 2026 amending the KSC act (Dz.U. 2026 item 252, published 2 March 2026), https://api.sejm.gov.pl/eli/acts/DU/2026/252. Used, indicative: Art. 33(1) (12 months from entry into force to carry out the Chapter 3 duties, for entities covered on that day), Art. 44 (reports go to CSIRT MON, CSIRT NASK or CSIRT GOV until the sectoral CSIRT's operational capability is announced), Art. 49 (entry into force one month after publication). The resulting date, 3 April 2027, matches footnote 3 of the recommendation on mandatory use of S46.
+
 ## Background only (not mapped, not reproduced)
 
 ### ISO/IEC 27090:2026
