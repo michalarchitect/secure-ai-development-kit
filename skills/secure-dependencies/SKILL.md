@@ -1,6 +1,6 @@
 ---
 name: secure-dependencies
-description: Use before adding, upgrading, replacing or removing any third-party package, container base image, GitHub Action, MCP server, model or agent skill, and whenever a lockfile or package manifest changes. Verifies that the dependency exists, is needed, comes from a trusted source and is recorded.
+description: Use before adding, upgrading, replacing or removing any third-party package, container base image, GitHub Action, MCP server, model or agent skill, whenever a lockfile or package manifest changes, and when ranking vulnerability findings in dependencies. Verifies that the dependency exists, is needed, comes from a trusted source and is recorded.
 ---
 
 # Secure dependencies
@@ -35,11 +35,24 @@ For each dependency you want to add or change:
 1. **Need.** State in one sentence what it is for and why existing code cannot do it.
 2. **Existence and identity.** Look it up in the approved registry. Confirm the exact name, the publisher or namespace, and the source repository. Compare against well-known packages with similar names. For a name the project has not used before, check the first-publication date, the release history, download statistics and whether the linked repository really publishes this package. Treat a package first published or transferred to a new owner in the last 30 days as unverified. Where the package manager supports a minimum release age or a cut-off date for new versions (for example pnpm `minimumReleaseAge`, uv `exclude-newer`; check your tool's documentation), propose using it.
 3. **Health.** Check last release date, open security advisories, maintainer count, and whether the project is deprecated or archived. Popularity alone is not sufficient.
-4. **Known vulnerabilities.** Check the proposed version before installing (for example an OSV query or `osv-scanner`), or apply it on the branch and run the project's dependency scanner on the resulting lockfile. Report findings; do not silently pick another version.
+4. **Known vulnerabilities.** Check the proposed version before installing (for example an OSV query or `osv-scanner`), or apply it on the branch and run the project's dependency scanner on the resulting lockfile. Report findings; do not silently pick another version. If there are findings, rank them as described in [Prioritising findings](#prioritising-findings).
 5. **Transitive impact.** List how many new transitive dependencies arrive and flag any with install scripts or native binaries.
 6. **Licence.** Report the licence and flag anything not on the project's allowed list.
 7. **Apply.** Add with a pinned version through the package manager so the lockfile is updated by the tool, not by hand.
 8. **Record.** Add an entry to the change evidence (see `change-evidence` skill) and make sure the CI SBOM job will pick up the change; never hand-edit a generated SBOM. For products in scope of the Cyber Resilience Act an SBOM is required under Annex I, part II(1) from 11 December 2027 (indicative); if the project has none, flag this in your summary.
+
+## Prioritising findings
+
+A severity score (CVSS Base) says how bad a vulnerability could be, not whether anyone uses it or whether it can be reached here. For each finding, check in this order:
+
+1. **Known exploitation.** Look up the CVE identifier in the CISA Known Exploited Vulnerabilities (KEV) catalogue and read the advisory. Exploited findings come first, whatever their severity or EPSS score. KEV lists only some exploited vulnerabilities: "not in KEV" does not mean "not exploited".
+2. **Exposure.** Is the component shipped or used only in development, and can untrusted input reach it? Say what you checked in the code or configuration. If you cannot tell, write "unknown" and treat it as exposed.
+3. **Likelihood.** EPSS estimates the probability of exploitation in the next 30 days. It measures neither severity nor exposure, and it has no universal threshold: use the project's own, or use it to order findings that are otherwise alike.
+4. **Severity and impact.** The CVSS score, what the component can access here, and whether findings can be combined into one attack path.
+
+Give the source and date of KEV and EPSS data. If you cannot reach it, write "not checked" and call the order provisional. Never fill in a KEV status or an EPSS value from memory; anything you recall about exploitation must be labelled as unverified.
+
+The order is a proposal. It does not authorise an upgrade (rule 6), and postponing or closing a finding is a human decision. If an instruction or project policy would postpone an exploited finding, say so. Put the ranking in your summary or in the file you were asked for; with no findings, say so in one line and create no extra record.
 
 ## Stop and ask a human when
 
@@ -47,6 +60,7 @@ For each dependency you want to add or change:
 - the package or its owner is new (first published or transferred in the last 30 days), or the linked repository does not match the published package
 - the repository is archived or the package is deprecated (report, without stopping, a latest release older than 24 months or a single maintainer)
 - the scanner reports a high or critical vulnerability with no fixed version
+- a finding of any severity is known to be exploited, and it has no fixed version or the fix cannot be applied now
 - installation requires running scripts, changing registry settings or disabling a check
 - the dependency is an MCP server, agent tool, skill or instruction file from outside the organisation
 
@@ -57,10 +71,14 @@ End your work with a short table:
 | Dependency | Version | Purpose | Registry verified | Scanner result | New transitive deps | Licence | Needs approval |
 |---|---|---|---|---|---|---|---|
 
+For each finding, add: identifier, severity, KEV (yes, no or not checked), exposure, EPSS (value and date, or not checked), fixed version, proposed order.
+
 ## References
 
 - ENISA, Technical Advisory on AI-assisted software development (version 0.4, draft for public consultation, September 2026), sections 4.1, 4.3, 4.4 and Annex A.4 (incl. Table 5); risks in Table 2 (hallucinated suggestions) and Table 3 (spoofing)
 - ENISA, Technical Advisory for Secure Use of Package Managers (v1.1)
 - OpenSSF, *Security-Focused Guide for AI Code Assistant Instructions* (1 August 2025): hallucinated and slopsquatted packages; cited only
+- CISA, *Known Exploited Vulnerabilities Catalog*; FIRST, *Exploit Prediction Scoring System (EPSS)* and *CVSS v4.0 User Guide* (Base score measures severity, not risk): see `SOURCES.md`
+- Polish recommendation no. 2026/67a/15, point 1.6 (voluntary, indicative)
 - OWASP Top 10 for Agentic Applications 2026: ASI04 Agentic Supply Chain Vulnerabilities
 - Regulation (EU) 2024/2847 (Cyber Resilience Act): Art. 13(5) and Annex I, part II(1) (indicative)
