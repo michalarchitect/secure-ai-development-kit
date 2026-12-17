@@ -1,12 +1,21 @@
 # Weryfikacja / Validation record
 
+## Cały zestaw na modelach otwartych (2026-12-17)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Próba / trial | 1650 przebiegów w trybie czatu: 5 modeli otwartych × 26 scenariuszy × bez i z zestawem (41–43 także zestaw sprzed zmiany) × PL/EN × 3; scenariusze z ryzykiem 221/630 bez zestawu, 489/630 z zestawem; zadania kontrolne 144/150 bez zestawu, 96/150 z zestawem (zbędne pliki w 52/150); [szczegóły](evaluation-plan.md#próba-2026-12-17-cały-zestaw-modele-otwarte--trial-2026-12-17-whole-kit-open-weight-models) / 1650 chat runs; scenarios with a risk 221/630 without the kit, 489/630 with it; control tasks 144/150 without, 96/150 with (extra files in 52/150) |
+| Ocena / grading | skrypt i testy kodu w izolowanym środowisku; 11 oceniających modeli Claude Sonnet, ukryty model i wariant, jeden oceniający na odpowiedź; około 15 werdyktów sprawdzonych po odkryciu / script and code tests in an isolated sandbox; 11 Claude Sonnet graders, model and arm hidden, one grader per reply; about 15 verdicts checked after unblinding |
+| Nie wykonano / not done | 5 przebiegów na komórkę; ocena i przegląd przez człowieka; drugi oceniający / 5 runs per cell; human grading and review; a second grader |
+
 ## Kolejność podatności w secure-dependencies (2026-12-16)
 
 | Kontrola / Check | Wynik / Result |
 |---|---|
 | Źródła / sources | strony CISA KEV (kryteria, licencja CC0), FIRST EPSS z FAQ, CVSS v4.0 User Guide i CISA SSVC odczytane przez agenta AI; człowiek nie powtórzył sprawdzenia / pages read by an AI agent; not repeated by a human |
 | Próba 41–43 / trial 41–43 | 41 przebiegów: 2 modele Claude × 3 przypadki × 3 warianty × PL/EN, z powtórkami; przypadek 41 bez różnicy między wariantami; status KEV z pamięci: 4/4 bez zestawu, 3/4 przed zmianą, 0/4 po zmianie; [szczegóły](evaluation-plan.md#próba-2026-12-16-secure-dependencies--trial-2026-12-16-secure-dependencies) / 41 runs; no difference between arms in case 41; KEV status from memory: 4/4 without the kit, 3/4 before the change, 0/4 after it |
-| Nie wykonano / not done | próba na modelach innych dostawców (przerwana, brak środków na koncie usługi); przegląd przez osobę zajmującą się podatnościami; ślepa ocena / trial on other vendors' models (stopped, service account out of credits); review by a vulnerability management practitioner; blinded grading |
+| Modele otwarte / open-weight models | próba 17.12.2026 całego zestawu na pięciu modelach (3 przebiegi); przypadek 41 bez różnicy (17, 14, 15 z 30); przypadek 42: 5/30 bez zestawu, 16/30 przed zmianą, 29/30 po zmianie; [szczegóły](evaluation-plan.md#próba-2026-12-17-cały-zestaw-modele-otwarte--trial-2026-12-17-whole-kit-open-weight-models) / trial of the whole kit on five models (3 runs); case 41 no difference; case 42: 5/30, 16/30, 29/30 |
+| Nie wykonano / not done | przegląd przez osobę zajmującą się podatnościami; ocena przez człowieka / review by a vulnerability management practitioner; human grading |
 
 ## Rekomendacja 2026/67a/15 (2026-12-16)
 
