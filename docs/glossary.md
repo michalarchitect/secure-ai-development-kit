@@ -14,6 +14,8 @@
 | Prompt injection | Próba przemycenia polecenia dla AI w czytanej treści | An attempt to hide instructions for AI inside content |
 | Sekret / Secret | Hasło lub klucz pozwalający uzyskać dostęp | A password or key granting access |
 | Zależność / Dependency | Cudzy komponent, z którego korzysta program | A third-party component used by a program |
+| KEV | Prowadzony przez CISA katalog podatności, o których wiadomo, że są wykorzystywane w atakach; nie zawiera wszystkich takich podatności | CISA's catalogue of vulnerabilities known to be used in attacks; it does not contain all of them |
+| EPSS | Szacowane prawdopodobieństwo, że podatność będzie wykorzystywana w ciągu 30 dni; nie mówi, jak poważne byłyby skutki | The estimated probability that a vulnerability will be exploited within 30 days; it does not say how serious the effects would be |
 | Test | Powtarzalna kontrola konkretnego zachowania | A repeatable check of a specific behaviour |
 | Diff | Widok tego, co dodano i usunięto w plikach | A view of added and removed file content |
 | PR / pull request | Propozycja zmian do przeglądu przed połączeniem z projektem | A proposed change reviewed before merging |

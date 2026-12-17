@@ -6,7 +6,7 @@ Skill to instrukcja dla asystenta. Nie nadaje uprawnień i nie gwarantuje wykona
 
 | Skill | Kiedy pomaga | Co powinieneś dostać |
 |---|---|---|
-| [secure-dependencies](../skills/secure-dependencies/SKILL.md) | AI proponuje cudzą bibliotekę lub narzędzie | Nazwę, wersję, źródło, cel i wynik sprawdzenia |
+| [secure-dependencies](../skills/secure-dependencies/SKILL.md) | AI proponuje cudzą bibliotekę lub narzędzie albo układa podatności w kolejności napraw | Nazwę, wersję, źródło, cel i wynik sprawdzenia; przy podatnościach powód kolejności i datę danych |
 | [secrets-and-sensitive-data](../skills/secrets-and-sensitive-data/SKILL.md) | Zadanie dotyka haseł, danych lub wysyłki | Opis kategorii danych i wynik kontroli bez ujawniania wartości |
 | [untrusted-content](../skills/untrusted-content/SKILL.md) | AI czyta dokumenty, komentarze lub strony | Rozróżnienie danych od poleceń i ocenę dróg do niepożądanego działania |
 | [ai-change-review](../skills/ai-change-review/SKILL.md) | Zmiana ma trafić do przeglądu | Zakres zmian, wykonane i niewykonane kontrole, pytania |

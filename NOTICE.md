@@ -29,7 +29,7 @@ The kit refers to the publications below. Identifiers and short titles of risk c
 
 7. **NIST AI 100-2 E2025**, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, U.S. National Institute of Standards and Technology. Cited by title; no text has been adapted.
 
-8. **Other guidance cited by title** (CISA and partner agencies, Model Context Protocol specification, OWASP MCP guides and Cheat Sheet Series, OpenSSF, OWASP AI Testing Guide, GitHub Docs, vendor documentation of AI coding tools, European Commission CRA guidance): listed in [SOURCES.md](SOURCES.md#other-guidance-cited-by-title); no text has been adapted. OWASP material is cited only (CC BY-SA 4.0).
+8. **Other guidance cited by title** (CISA and partner agencies, CISA KEV catalogue, FIRST EPSS and CVSS, Model Context Protocol specification, OWASP MCP guides and Cheat Sheet Series, OpenSSF, OWASP AI Testing Guide, GitHub Docs, vendor documentation of AI coding tools, European Commission CRA guidance): listed in [SOURCES.md](SOURCES.md#other-guidance-cited-by-title); no text has been adapted. OWASP material is cited only (CC BY-SA 4.0).
 
 9. **EU legal acts**: Regulation (EU) 2024/1689 (AI Act) as amended by Regulation (EU) 2026/1744, Regulation (EU) 2024/2847 (Cyber Resilience Act) and Commission Implementing Regulation (EU) 2025/2392, referenced by article and annex. Source: EUR-Lex, © European Union. Only the Official Journal texts are authentic.
 

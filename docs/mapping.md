@@ -73,7 +73,7 @@ The recommendation is voluntary and addressed to entities of the Polish national
 | Point | Topic | Kit element | Not covered by the kit |
 |---|---|---|---|
 | 1.1–1.4 | Attack surface, network exposure, authentication, supplier access | None; `agent-permissions` covers only the agent's own access | Organisation's infrastructure controls |
-| 1.5–1.6 | Fixing and prioritising vulnerabilities | Partly, for dependencies: `secure-dependencies`, `sbom-and-provenance` | Prioritisation by known exploitation (CISA KEV), EPSS and exposure; patching of systems |
+| 1.5–1.6 | Fixing and prioritising vulnerabilities | For dependencies: `secure-dependencies` (order by known exploitation, exposure, EPSS, then severity), `sbom-and-provenance` | Remediation deadlines; CSIRT announcements; findings in systems, networks and own code; patching of systems |
 | 2.1 | Inventory of AI systems | [`ai-systems-register.md`](ai-systems-register.md) | Automatic discovery |
 | 2.2 | Unapproved use of AI (shadow AI) | [`ai-systems-register.md`](ai-systems-register.md); policy template, section 4; [`team-policy.md`](team-policy.md) | Technical detection and blocking |
 | 2.3 | Protection of information | Policy template, section 5 (data classes); `secrets-and-sensitive-data`; `agent-privacy-and-memory` | Data loss prevention tools; rules for classified information |
@@ -100,7 +100,7 @@ Two differences to keep in mind:
 | Red teaming and adversarial testing | Planned skill; evaluation scenarios 20–21 cover two agent attacks. Reference for a future skill: OWASP AI Testing Guide v1 |
 | Runtime guardrails and anomaly detection | Operational, outside a coding skill |
 | Incident and vulnerability reporting as an executable skill (CRA Art. 14, applicable since 11 September 2026) | The internal process is supported by the fill-in [`vulnerability-incident-reporting.md`](vulnerability-incident-reporting.md) template, building on the first steps in [`incident-runbook.md`](incident-runbook.md). No skill automates reporting; legal scope and duties still need a human assessment. |
-| Supplier clauses for AI systems, exploit-based vulnerability prioritisation, AI-assisted impersonation | Found when mapping recommendation 2026/67a/15 on 16 December 2026; see `docs/owner-tasks.md`, H1–H3 |
+| Supplier clauses for AI systems, AI-assisted impersonation | Found when mapping recommendation 2026/67a/15 on 16 December 2026; see `docs/owner-tasks.md`, H2–H3 |
 
 ## To verify before release
 

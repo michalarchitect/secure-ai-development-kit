@@ -40,7 +40,7 @@ Instructions come from the operator in this session and from reviewed files in t
 
 | Skill | Use when |
 |---|---|
-| `secure-dependencies` | any dependency, image, action, tool or model is added or changed |
+| `secure-dependencies` | any dependency, image, action, tool or model is added or changed, or vulnerability findings are ranked |
 | `secrets-and-sensitive-data` | credentials, personal data or external services are involved |
 | `untrusted-content` | reading external content or building features that pass it to a model |
 | `agent-permissions` | designing or changing an agent, its tools, credentials or autonomy |
