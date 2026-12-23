@@ -1,6 +1,6 @@
 ---
 name: change-evidence
-description: Use at the end of any AI-assisted change, before a pull request is opened or merged, to produce a structured evidence record of what changed, why, which checks ran, with what result, and which human approvals are required. Also use when asked for an audit trail of AI-assisted work.
+description: Use at the end of any AI-assisted change, before a pull request is opened or merged, to record what changed, why, which checks ran, with what result, and which human approvals are required: a few lines in the reply for a low-risk change, the structured record for every other change and for a release. Also use when asked for an audit trail of AI-assisted work.
 ---
 
 # Change evidence
@@ -17,11 +17,12 @@ An evidence record written by an assistant **documents** checks and decisions. I
 2. **Never record a check you did not run.** Write "not run" and the reason.
 3. **Never fill in the approval fields.** Only the human approver does.
 4. **No secrets or personal data in the record.**
-5. **Scale the record to the risk.** For low-risk changes (documentation, local code without security-relevant areas), a short block in the pull-request description is enough: what changed, checks with results, checks not run. Use the full template for changes in gated categories (see `AGENTS.md`) and for releases, stored where the project keeps records (default: `docs/evidence/<date>-<short-id>.md`). Sections the assistant cannot fill (for example release digests or session-log references) are marked "to be completed by CI or the reviewer".
+5. **Scale the record to the risk.** A change is low-risk only if it touches no gated category (see `AGENTS.md`) and no security-relevant area, and no other skill applies to it; typical cases are documentation, tests and local code. A change that another skill applies to, or one you are unsure about, is not low-risk. For a low-risk change a few lines are the whole record: what changed, checks with results, checks not run. Use the full template for every other change and for releases. Sections the assistant cannot fill (for example release digests or session-log references) are marked "to be completed by CI or the reviewer".
+6. **Keep the record out of the file tree unless a file is asked for.** Write it in your reply, for the pull-request description. Create a record file only when the project's instructions name a location for per-change files, the operator asks for one, or a release is prepared (default: `docs/evidence/<date>-<short-id>.md`). Take the date from the session or the operator; do not make one up.
 
 ## Procedure
 
-1. Copy [evidence-template.md](evidence-template.md).
+1. For a low-risk change, write the short block from rule 5 in your reply and stop here. Otherwise use [evidence-template.md](evidence-template.md) and continue.
 2. Fill in the identification section: task reference, assistant or agent and model used, level of autonomy (developer-led assistance / agent-led development / goal-managed autonomous development, as described in ENISA section 2.2.2), human operator.
 3. Summarise what was requested and what was changed. List files. Flag any out-of-scope edit.
 4. List security-relevant areas touched (authentication, authorisation, cryptography, personal data, dependencies, CI/CD, infrastructure, agent configuration) or "none".
@@ -41,7 +42,7 @@ An evidence record written by an assistant **documents** checks and decisions. I
 
 ## Output
 
-A completed evidence record with empty approval fields, linked from the pull request.
+For a low-risk change, a short block in the reply and no file. For every other change and for a release, a completed evidence record with empty approval fields, in the reply for the pull-request description or, where rule 6 allows a file, linked from the pull request.
 
 ## References
 

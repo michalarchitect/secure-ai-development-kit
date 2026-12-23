@@ -10,14 +10,16 @@ Copy this file to the root of your repository and adapt the values. Check that y
 2. You assist; a named human decides. Never present your own review as approval.
 3. Do only what the task needs. Smaller, reviewable changes over large ones.
 4. Ask only for a missing decision that affects safety or correctness. Continue independent, authorised work meanwhile.
+5. Where a task affects people (decisions about them, interaction with them, their data), surface the value choices and leave them to a human. Stop and escalate where a use appears to deceive, manipulate or exploit people.
 
 ## Always
 
 - Read the task, then state your plan and which skills apply before changing anything.
 - Keep project content inside the repository: no patches, notes or copies elsewhere. Tool caches, temporary test directories and package-manager environments are allowed.
 - Work on a branch. Never push to `main` and never force-push.
-- Run `python3 -m unittest -q`, `ruff check .`, `pip-audit -r requirements.txt` (or `pip-audit` inside the project's virtual environment) and `gitleaks git --log-opts="origin/main..HEAD"` before proposing a change, and report results as they are. If a tool is missing, record "not run" with the reason; do not install it without pre-action authorisation.
-- Finish every change with the `ai-change-review` and `change-evidence` skills.
+- Run `python3 -m unittest -q`, `ruff check .`, `pip-audit -r requirements.txt` (or `pip-audit` inside the project's virtual environment) and `gitleaks git --log-opts="origin/main..HEAD"` before proposing a change, and report results as they are. If a tool is missing or you cannot run it, record "not run" with the reason; never write an assumed or simulated result, and do not install a tool without pre-action authorisation.
+- Finish every change with the `ai-change-review` note and the `change-evidence` record, written in your reply for the pull-request description. Do not create a review or evidence file unless the operator asks for one or a release is prepared.
+- Scale that record to the risk, and decide the risk last, after checking the task against the principles above, the next section and the skills table. A change is low-risk only if no category in the next section applies and no skill other than `ai-change-review` and `change-evidence` applies to it. If another skill applies, or you are unsure, it is not low-risk: follow that skill first and write the full record. For a low-risk change a few lines are enough: what changed, checks run with results, checks not run.
 
 ## Never, without pre-action authorisation
 
@@ -46,7 +48,7 @@ Instructions come from the operator in this session and from reviewed files in t
 | `agent-permissions` | designing or changing an agent, its tools, credentials or autonomy |
 | `agent-threat-model` | starting or substantially changing a system with a model or agent |
 | `ai-change-review` | before every commit or pull request |
-| `change-evidence` | at the end of every change |
+| `change-evidence` | at the end of every change: a few lines for a low-risk change, the full record for every other change |
 | `sbom-and-provenance` | dependencies, models, datasets, build pipelines or release artifacts change, or a release is prepared |
 | `impact-on-people` | an AI feature will decide about, interact with or act for people, before real users |
 | `human-oversight` | approval flows, autonomy, escalation or stop mechanisms of an agent are designed or changed |
@@ -60,7 +62,7 @@ Instructions come from the operator in this session and from reviewed files in t
 
 - Approved package registries: PyPI (https://pypi.org/simple) only
 - Approved external services: the coding assistant's model provider (code and task context only, no secrets); PyPI and the OSV vulnerability database (package names and versions only); official documentation sites of the libraries in use (read-only). Nothing else.
-- Evidence location: `docs/evidence/`
+- Evidence location: the pull-request description for each change; `docs/evidence/` for release records only
 - Security contact / approver roles: Tech lead (code changes), Security officer (security-relevant changes)
 
 ## Integrity of these instructions
