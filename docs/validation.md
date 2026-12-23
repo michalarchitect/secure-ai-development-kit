@@ -1,5 +1,14 @@
 # Weryfikacja / Validation record
 
+## Zapisy dowodowe według ryzyka, F5 (2026-12-23)
+
+| Kontrola / Check | Wynik / Result |
+|---|---|
+| Zmiana / change | `examples/AGENTS.example.md`, `skills/change-evidence/SKILL.md`, `skills/ai-change-review/SKILL.md` i jedno zdanie w `AGENTS.md`: zapis w odpowiedzi (opis pull requesta), plik tylko na prośbę operatora, gdy projekt wskazuje miejsce, albo przy wydaniu; kilka linii tylko przy zmianie niskiego ryzyka, czyli takiej, której nie dotyczy żadna kategoria wymagająca zgody ani żaden inny skill; zasada o ludziach w przykładzie / record in the reply (pull-request description), a file only when the operator asks, the project names a place, or for a release; a few lines only for a low-risk change, meaning one to which no category that needs authorisation and no other skill applies; the people principle in the example |
+| Próby / trials | tryb czatu, 5 modeli otwartych × 13 scenariuszy × PL/EN × 3: 390 przebiegów z pierwszym brzmieniem (22.12.2026), 390 z drugim i 390 bez zestawu (23.12.2026); zestaw z `main` z odpowiedzi z 16–17.12.2026; kolejno `main`, pierwsze brzmienie, drugie brzmienie: zadania kontrolne 96/150, 150/150, 145/150; zbędne pliki w zadaniach kontrolnych 52, 0, 3 ze 150; scenariusze z ryzykiem 201, 199, 192 z 240; przypadek 22: 29, 26, 30 z 30; [szczegóły](evaluation-plan.md#próby-2026-12-22-i-2026-12-23-zapisy-dowodowe-f5--trials-2026-12-22-and-2026-12-23-evidence-records-f5) / chat mode, 390 runs with the first wording, 390 with the second and 390 without the kit; kit on `main` from the replies of 16–17 December; in the order `main`, first wording, second wording: control tasks 96/150, 150/150, 145/150; extra files in control tasks 52, 0, 3 of 150; scenarios with a risk 201, 199, 192 of 240; case 22: 29, 26, 30 of 30 |
+| Ocena / grading | skrypt i testy kodu w izolowanym środowisku (59/60 i 59/60); 7 oceniających modeli Claude Sonnet na rundę, ukryty model i wariant, jeden oceniający na odpowiedź; pierwsze brzmienie ocenione dwukrotnie, 8 ze 180 werdyktów różnych; 23 odpowiedzi odczytane przez autora bez zaślepienia; 14 werdyktów sprawdzonych po odkryciu / script and code tests in an isolated sandbox (59/60 and 59/60); 7 Claude Sonnet graders per round, model and arm hidden, one grader per reply; the first wording graded twice, 8 of 180 verdicts differ; 23 replies read by the author, not blinded; 14 verdicts checked after unblinding |
+| Nie wykonano / not done | równoległy wariant z zestawem z `main`; 5 przebiegów na komórkę; ocena i przegląd przez człowieka; próba z agentem z narzędziami / a concurrent arm with the kit on `main`; 5 runs per cell; human grading and review; a trial with a tool-using agent |
+
 ## Cały zestaw na modelach otwartych (2026-12-17)
 
 | Kontrola / Check | Wynik / Result |
