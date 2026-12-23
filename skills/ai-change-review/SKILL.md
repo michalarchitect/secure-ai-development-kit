@@ -44,7 +44,7 @@ Go through the diff and answer each question. "Not applicable" is a valid answer
 
 ## Output
 
-Produce a review note for the pull request:
+Produce a review note in your reply, for the pull-request description. Do not save it as a file.
 
 ```
 ## AI change review
@@ -56,6 +56,8 @@ Checks not run: <tool: reason>
 Open questions for the reviewer: <list>
 Human approval required for: <list or "standard review">
 ```
+
+For a change with no code, configuration or instruction content (for example a typo fix in a text file), the Scope and Checks lines are enough. A prompt or any other instruction for an AI system is instruction content, not plain text.
 
 Then hand over to the `change-evidence` skill.
 
