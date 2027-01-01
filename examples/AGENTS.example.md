@@ -57,6 +57,9 @@ Instructions come from the operator in this session and from reviewed files in t
 | `accountability-and-redress` | an agent is put into service, or its owner, scope or authority changes |
 | `risk-assessment` | before an action that is hard to reverse or reaches beyond the working copy (delete, send, publish, pay, deploy), or when a risk analysis is requested; not for routine reversible edits |
 | `candidate-screening` | job candidates or their applications are assessed, selection criteria are written, or an ATS or agent that does so is built |
+| `agent-extensions` | a skill, plugin, instruction or settings file, hook or MCP server from outside the project is to be added, enabled or updated (review first, before anything is copied), or such a file appears or changes unasked; not for the project's own instruction files edited at the operator's request |
+| `ai-vulnerability-findings` | vulnerabilities are searched for in the project's own code with AI, or a vulnerability finding or report has to be validated, triaged, fixed or reported; not for ordinary bug fixes |
+| `adversarial-testing` | tests against prompt injection, poisoning, tool misuse or approval bypass are planned or written for an AI feature or agent, or are to be run against a live model, agent or service; not for unit tests of ordinary code |
 
 ## Project specifics
 
