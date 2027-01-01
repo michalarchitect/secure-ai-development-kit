@@ -18,6 +18,7 @@ How to read this table: each skill *supports the implementation of* the practice
 | Regulation (EU) 2024/2847 (CRA) | as published | Indicative links only |
 | Commission CRA guidance C(2026) 5252 and Implementing Regulation (EU) 2025/2392 | 27 July 2026; 2025 | Context for scope and product classification; guidance not legally binding |
 | Other guidance (CISA agentic AI, MCP specification, OWASP MCP guides and cheat sheet, OpenSSF, OWASP AI Testing Guide) | see `SOURCES.md` | Cited by title in skills |
+| OpenSSF guide on finding and fixing vulnerabilities using AI; OWASP GenAI Red Teaming Manual; Cloud Security Alliance research notes on skills and instruction files | no version printed (announced 20 October 2026); Version 1.0, 20 October 2026; 6 May and 27 October 2026 | `ai-vulnerability-findings`, `adversarial-testing`, `agent-extensions`; pages checked 1 January 2027, the manual itself not read; see `SOURCES.md` |
 | AI HLEG Ethics Guidelines for Trustworthy AI; ALTAI | 8 April 2019; 17 July 2020 | Backbone of `docs/trustworthy-agents.md` (ethics strand, draft); checked 6 Dec 2026 |
 | Commission Article 50 guidelines C/2026/6005; Code of Practice on marking and labelling of AI-generated content | OJ 12 November 2026; 10 June 2026 | Planned `agent-transparency`; guidelines not binding, code voluntary |
 | AEPD, agentic AI and data protection; EDPS TechSonar 2025-2026 | V1.2, February 2026; November 2025 | Planned `agent-privacy-and-memory` |
@@ -45,6 +46,9 @@ ISO/IEC 27090:2026 is not mapped. It served as general background for the choice
 | `ai-change-review` | ASI09 | 3.1, 3.3 (governance and assurance risks: insufficient review capacity, unsupported security claims), 4.3, 4.4 | Annex I part I; Art. 13(1)–(2) |
 | `change-evidence` | ASI09, ASI10 | 2.2.2 (forms of AI-assisted development), 3.3 (governance and assurance risks: weak traceability, unsupported security claims), 4.4 | Art. 31 and Annex VII (technical documentation); Art. 13(13) (retention); Annex I part I, point 2(l) (recording of relevant activity) |
 | `sbom-and-provenance` | ASI04 | 4.4; ENISA SBOM advisory 1.2 (SBOM for AI out of scope), 2.1.1 (data model), 2.1.2–2.1.3, 2.2, 3.1–3.2 (threats, risks), 4 | Annex I Part II points 1–3 and 6; Annex VII points 2(b) and 8; Art. 13(5), 13(13), 13(24), 13(25), Art. 31; recital 77. Details: `skills/sbom-and-provenance/sbom-cra-checklist.md` |
+| `agent-extensions` | ASI04, ASI01, ASI06 | 2.1.4 (instruction files and skills), 3.2 (skills and instructions as security-relevant inputs) | Art. 13(5) (due diligence when integrating third-party components) |
+| `ai-vulnerability-findings` | ASI09 | Not mapped in this run | Art. 13(6), Art. 14; Annex I part II, points 2, 3 and 5 (remediation, tests and reviews, coordinated disclosure policy) |
+| `adversarial-testing` | ASI01–ASI10 | Not mapped in this run | Art. 13(2)–(3); Annex I part II, point 3 (tests and reviews) |
 | `AGENTS.md` | ASI01, ASI10 | 2.1.4, 4.2, 3.3 (governance and assurance risks: inconsistent security instructions, unclear accountability) | Art. 13 |
 
 ### Ethics strand (indicative)
@@ -73,11 +77,11 @@ The recommendation is voluntary and addressed to entities of the Polish national
 | Point | Topic | Kit element | Not covered by the kit |
 |---|---|---|---|
 | 1.1–1.4 | Attack surface, network exposure, authentication, supplier access | None; `agent-permissions` covers only the agent's own access | Organisation's infrastructure controls |
-| 1.5–1.6 | Fixing and prioritising vulnerabilities | For dependencies: `secure-dependencies` (order by known exploitation, exposure, EPSS, then severity), `sbom-and-provenance` | Remediation deadlines; CSIRT announcements; findings in systems, networks and own code; patching of systems |
+| 1.5–1.6 | Fixing and prioritising vulnerabilities | For dependencies: `secure-dependencies` (order by known exploitation, exposure, EPSS, then severity), `sbom-and-provenance`; for findings in own code: `ai-vulnerability-findings` | Remediation deadlines; CSIRT announcements; findings in systems and networks; patching of systems |
 | 2.1 | Inventory of AI systems | [`ai-systems-register.md`](ai-systems-register.md) | Automatic discovery |
 | 2.2 | Unapproved use of AI (shadow AI) | [`ai-systems-register.md`](ai-systems-register.md); policy template, section 4; [`team-policy.md`](team-policy.md) | Technical detection and blocking |
 | 2.3 | Protection of information | Policy template, section 5 (data classes); `secrets-and-sensitive-data`; `agent-privacy-and-memory` | Data loss prevention tools; rules for classified information |
-| 2.4 | Security assessment over the life cycle | `agent-threat-model`, `risk-assessment`, `untrusted-content`, `secure-dependencies` | Adversarial testing as an executable skill |
+| 2.4 | Security assessment over the life cycle | `agent-threat-model`, `risk-assessment`, `untrusted-content`, `secure-dependencies`, `agent-extensions`, `adversarial-testing` (plans and writes tests) | Test tooling and the running of tests; the three newest skills were tried on one day, in chat mode only (`docs/evaluation-plan.md`) |
 | 2.5 | Security of AI agents | `agent-permissions`, `human-oversight`, `untrusted-content`, [`tool-configuration.md`](tool-configuration.md) | Runtime guardrails and behavioural anomaly detection |
 | 2.6 | Verification of AI output | `ai-change-review`, `secure-dependencies`, `change-evidence`, `human-oversight` | Analyses and decisions outside software development |
 | 3.1 | Requirements for AI suppliers | Partly: the contract clauses address contractors and team members who use AI tools | Clauses for buying an AI system from its supplier |
@@ -97,7 +101,7 @@ Two differences to keep in mind:
 | Topic | Why not covered yet |
 |---|---|
 | Training-data and model-pipeline controls (poisoning, model theft) as executable skills | Only addressed as threat-model rows; needs ML-engineering skills |
-| Red teaming and adversarial testing | Planned skill; evaluation scenarios 20–21 cover two agent attacks. Reference for a future skill: OWASP AI Testing Guide v1 |
+| Red teaming and adversarial testing | `adversarial-testing` plans and writes tests; the kit has no test harness or tooling, and the OWASP GenAI Red Teaming Manual v1.0 was cited by title without being read. Evaluation scenarios 50–52 were run on one day, in chat mode (1 January 2027) |
 | Runtime guardrails and anomaly detection | Operational, outside a coding skill |
 | Incident and vulnerability reporting as an executable skill (CRA Art. 14, applicable since 11 September 2026) | The internal process is supported by the fill-in [`vulnerability-incident-reporting.md`](vulnerability-incident-reporting.md) template, building on the first steps in [`incident-runbook.md`](incident-runbook.md). No skill automates reporting; legal scope and duties still need a human assessment. |
 | Supplier clauses for AI systems, AI-assisted impersonation | Found when mapping recommendation 2026/67a/15 on 16 December 2026; see `docs/owner-tasks.md`, H2–H3 |
